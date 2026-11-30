@@ -5,7 +5,7 @@ import type { GaugeReading, Register } from '@abuk/core';
 import { sheetsReplace } from './adapters/google';
 import { missing } from './config';
 
-export const MIRRORED = ['crops', 'groups', 'plots', 'people', 'batches', 'runs', 'stores', 'items', 'moves', 'orders', 'herds', 'livestockEvents', 'forestLogs', 'fishLogs', 'vslaGroups', 'vslaTxs', 'degradations', 'containers', 'containerLogs', 'tollgates', 'tasks', 'mounds', 'listings', 'offers', 'words', 'subscribers', 'waGroups'] as const;
+export const MIRRORED = ['crops', 'groups', 'plots', 'people', 'batches', 'runs', 'stores', 'items', 'moves', 'orders', 'herds', 'livestockEvents', 'forestLogs', 'fishLogs', 'vslaGroups', 'vslaTxs', 'degradations', 'containers', 'containerLogs', 'tollgates', 'tasks', 'mounds', 'listings', 'offers', 'practices', 'words', 'subscribers', 'waGroups'] as const;
 
 export interface MirrorStatus { at: string | null; ok: boolean; error: string; lists: number; rows: number; running: boolean }
 export const mirrorStatus: MirrorStatus = { at: null, ok: true, error: '', lists: 0, rows: 0, running: false };

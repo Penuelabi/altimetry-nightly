@@ -40,7 +40,7 @@ function Ledger() {
   const { today: todayAll, open } = useTasks(), today = todayAll.slice(0, 4), zones = useZoneRows();
   const BTN: [string, () => void, boolean, string?][] = [
     ['Log harvest', () => go('harvest'), true], ['Map a plot', () => tab('map'), true], ['Processing', () => go('process'), false],
-    ['Flood model', () => go('flood'), false], ['Crop check', () => go('monitor'), true], ['Data sources', () => go('sources'), false],
+    ['Flood model', () => go('flood'), false], ['Crop check', () => go('monitor'), true], ['Field practices', () => go('practices'), true], ['Data sources', () => go('sources'), false],
     ['VSLA savings & loans', () => go('vsla'), true], ['Land assessment', () => go('degradation'), true],
     ['Container farming', () => go('container'), true], ['Satellite indices', () => go('satellite'), true], ['Water stations', () => go('stations'), true],
     ['Finance readiness', () => go('readiness'), true], ['Livestock & fish', () => go('herd'), false],

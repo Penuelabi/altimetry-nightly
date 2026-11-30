@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ZONES, autoTasks, basinDepth, fitModel, greeting, haversineKm, MOUNDS, T, zoneDepths, zoneSummary, type FarmTask, type Model, type PullResult, type ZoneKey } from '@abuk/core';
+import { ZONES, autoTasks, basinDepth, fitModel, greeting, haversineKm, MOUNDS, seasonalReminders, T, wwalkOverdue, zoneDepths, zoneSummary, type FarmTask, type Model, type PullResult, type ZoneKey } from '@abuk/core';
 import { api } from '../api';
 import { useOnline, usePlace } from '../net';
 import { fetchWeather, lastWeather, type Weather } from '../weather';
@@ -85,8 +85,11 @@ export function useTasks(): { items: TaskItem[]; today: TaskItem[]; open: number
     key: x.id, title: x.title, zone: x.zone, who: x.who, due: x.due, done: x.done, auto: false, why: `added by ${x.by}`, reg: x,
     tick: () => farmChange({ op: 'upsert', kind: 'task', item: { ...x, done: !x.done, ...(x.done ? { doneAt: undefined, doneBy: undefined } : { doneAt: new Date().toISOString(), doneBy: s.session?.user.id ?? '' }) } })
   }));
-  const go2 = (id: string) => (id === 'auto-gauge' ? () => go('gauge') : id === 'auto-depth' ? () => go('depth') : () => go('monitor'));
-  const auto = autoTasks({ now: new Date(), plots: s.farm.plots, checks: allChecks(s), gauge: s.gauge ?? [], depthMeasured: model.measured })
+  const go2 = (id: string) => (id === 'auto-gauge' ? () => go('gauge') : id === 'auto-depth' ? () => go('depth') : id.startsWith('auto-prac') || id.startsWith('auto-wwalk') ? () => go('practices') : () => go('monitor'));
+  const now = new Date(), checks = allChecks(s);
+  const wwalk = wwalkOverdue(s.farm, [...new Set(checks.map(c => c.plot))], now).slice(0, 3)
+    .map(o => ({ id: `auto-wwalk-${o.plot}`, title: `Do the weekly W-walk pest count on ${o.plot}`, zone: 'All', why: o.since == null ? 'no W-walk recorded yet' : `last W-walk ${o.since} days ago` }));
+  const auto = [...autoTasks({ now, plots: s.farm.plots, checks, gauge: s.gauge ?? [], depthMeasured: model.measured }), ...wwalk, ...seasonalReminders(s.farm, now)]
     .map(a => ({ key: a.id, title: a.title, zone: a.zone, who: 'anyone', due: day, done: false, auto: true, why: a.why, tick: go2(a.id) }));
   const items: TaskItem[] = [...reg.sort((a, b) => a.due.localeCompare(b.due)), ...auto];
   // Today: everything due today or earlier that is open, and what was ticked today.

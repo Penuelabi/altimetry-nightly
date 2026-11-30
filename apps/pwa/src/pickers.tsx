@@ -65,6 +65,10 @@ export function PersonFields({ value, onChange }: { value: Person; onChange: (p:
         <Field label="Phone"><input className="input num" inputMode="tel" placeholder="+211 912 345 678" value={value.phone} onChange={e => set({ phone: e.target.value })} /></Field>
         <Field label="Second phone"><input className="input num" inputMode="tel" placeholder="optional" value={value.phone2} onChange={e => set({ phone2: e.target.value })} /></Field>
       </div>
+      <div className="grid2">
+        <Field label="Sex"><select className="input" value={value.sex ?? ''} onChange={e => set({ sex: (e.target.value || undefined) as Person['sex'] })}><option value="">Not recorded</option><option value="female">Female</option><option value="male">Male</option></select></Field>
+        <Field label="Youth (under 35)"><select className="input" value={value.youth ? 'yes' : 'no'} onChange={e => set({ youth: e.target.value === 'yes' })}><option value="no">No</option><option value="yes">Yes</option></select></Field>
+      </div>
       <AdminPicker value={value.admin} onChange={admin => set({ admin })} label="Lives in" />
       {value.kin.map((k, i) => (
         <div key={i} className="col g8" style={{ borderTop: '1px solid var(--color-divider)', paddingTop: 8 }}>

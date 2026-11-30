@@ -1,7 +1,9 @@
 import { useState } from 'react';
-import { DEGRADATION_INDICATORS, adminLabel, newId, plotLabel, type AdminLoc, type DegradationAssessment } from '@abuk/core';
+import { DEGRADATION_INDICATORS, adminLabel, newId, plotLabel, whereAt, type AdminLoc, type DegradationAssessment } from '@abuk/core';
 import { farmChange, useApp } from '../store';
 import { AdminPicker, useHereAdmin } from '../pickers';
+import { GpsLine, PhotoPick, gpsStamp, useFix } from '../evidence';
+import { savePhoto } from '../photos';
 import { Field } from '../ui';
 
 const SEVERITY = [
@@ -20,17 +22,21 @@ export function Degradation() {
   const [form, setForm] = useState({ site: '', plotId: plots[0]?.id ?? '', note: '' });
   const [saved, setSaved] = useState(false);
   const [err, setErr] = useState('');
+  const g = useFix();
+  const [photos, setPhotos] = useState<Blob[]>([]);
+  const plotNow = plots.find(p => p.id === form.plotId);
 
-  const set = (id: string, v: number) => { setScores(s => ({ ...s, [id]: v })); setErr(''); setSaved(false); };
+  const set =(id: string, v: number) => { setScores(s => ({ ...s, [id]: v })); setErr(''); setSaved(false); };
 
-  const save = () => {
+  const save = async () => {
     if (!form.site.trim()) return setErr('Enter a site name.');
     if (!admin.state || !admin.county || !admin.payam) return setErr('Choose the state, county and payam.');
     const filled = Object.entries(scores).filter(([, v]) => v > 0);
     if (filled.length === 0) return setErr('Score at least one indicator.');
-    const a: DegradationAssessment = { id: newId('deg'), date: new Date().toISOString().slice(0, 10), site: form.site, plotId: form.plotId, by: s.session?.user.id ?? '', scores, photos: [], note: form.note, admin };
+    const keys = await Promise.all(photos.map(b => savePhoto(b, 'degradation')));
+    const a: DegradationAssessment = { id: newId('deg'), date: new Date().toISOString().slice(0, 10), site: form.site, plotId: form.plotId, by: s.session?.user.id ?? '', scores, photos: keys, note: form.note, admin, gps: gpsStamp(g.fix), where: whereAt(g.fix, plotNow) };
     farmChange({ op: 'upsert', kind: 'degradation', item: a });
-    setScores({}); setSaved(true); setErr('');
+    setScores({}); setPhotos([]); setSaved(true); setErr('');
   };
 
   const avg = (a: DegradationAssessment) => { const vals = Object.values(a.scores); return vals.length ? (vals.reduce((s, v) => s + v, 0) / vals.length).toFixed(1) : '—'; };
@@ -65,6 +71,8 @@ export function Degradation() {
         ))}
       </div>
 
+      <PhotoPick blobs={photos} onChange={b => { setPhotos(b); setSaved(false); }} label="Photos of the site, from the same spot each time" />
+      <GpsLine g={g} where={g.fix ? whereAt(g.fix, plotNow) : undefined} />
       <textarea className="input" rows={2} placeholder="Notes (optional)" value={form.note} onChange={e => { setForm({ ...form, note: e.target.value }); setSaved(false); }} />
       {err && <div className="msg" style={{ fontSize: 12 }}>{err}</div>}
       <button className="btn lg" onClick={save}>{saved ? 'Saved ✓' : 'Save assessment'}</button>

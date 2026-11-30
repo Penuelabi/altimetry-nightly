@@ -2,6 +2,7 @@
 // One JSON document shared by every phone (server keeps it in the access repo); phones apply
 // edits locally first and send the same ops to the server, which applies them in order.
 import { BATCHES, MEMBERS, MON_CROPS, PROC, STORE } from './seed';
+import { practiceError, type Gps, type PracticeRecord, type PracticeWhere } from './practice';
 
 export type Zone = 'ridge' | 'slope' | 'basin';
 // pests: names workers added under "Other" in the pest check, offered next time for this crop.
@@ -21,7 +22,8 @@ export const adminLabel = (a?: AdminLoc | null) => a ? [a.village, a.payam, a.co
 // next of kin live here once and every form that picks the person reads them from here.
 export interface NextOfKin { name: string; name2: string; phone: string; relation: string; village: string }
 export const BLANK_KIN: NextOfKin = { name: '', name2: '', phone: '', relation: '', village: '' };
-export interface Person { id: string; name: string; name2: string; phone: string; phone2: string; admin: AdminLoc; kin: NextOfKin[]; note: string }
+// sex and youth (15 to 25) are optional: they let adoption of the field practices be reported for women, men and youth.
+export interface Person { id: string; name: string; name2: string; phone: string; phone2: string; admin: AdminLoc; kin: NextOfKin[]; note: string; sex?: 'female' | 'male'; youth?: boolean }
 export const personName = (p?: Pick<Person, 'name' | 'name2'> | null) => p ? [p.name, p.name2].filter(Boolean).join(' ') : '';
 export const blankPerson = (id: string, admin: AdminLoc = NO_ADMIN): Person => ({ id, name: '', name2: '', phone: '', phone2: '', admin, kin: [{ ...BLANK_KIN }, { ...BLANK_KIN }], note: '' });
 // A South Sudan mobile number: +211 then nine digits; spaces, dashes and a leading 0 are tolerated.
@@ -162,14 +164,14 @@ export const DEGRADATION_INDICATORS = [
   { id: 'drying', label: 'Drying of water sources in dry season' },
 ] as const;
 export type DegradationId = typeof DEGRADATION_INDICATORS[number]['id'];
-export interface DegradationAssessment { id: string; date: string; site: string; plotId: string; by: string; scores: Record<string, number>; photos: string[]; note: string; admin?: AdminLoc }
+export interface DegradationAssessment { id: string; date: string; site: string; plotId: string; by: string; scores: Record<string, number>; photos: string[]; note: string; admin?: AdminLoc; gps?: Gps | null; where?: PracticeWhere }
 
 // Container/bag farming — vegetable pilot for fishing communities.
 export const CONTAINER_TYPES = ['sack', 'bag', 'bucket', 'tire', 'raised-bed'] as const;
 export type ContainerType = typeof CONTAINER_TYPES[number];
 // ownerId is the Person id of the member who looks after the unit; groupId and plotId say which group and plot it belongs to.
-export interface ContainerUnit { id: string; code: string; type: ContainerType; crop: string; plantedDate: string; location: string; ownerId: string; ownerName: string; note: string; groupId?: string; plotId?: string; admin?: AdminLoc }
-export interface ContainerLog { id: string; unitId: string; date: string; action: 'water' | 'fertilize' | 'pest-check' | 'harvest' | 'note'; qty: number | null; unit: string; pest: string; photo: string; by: string; note: string }
+export interface ContainerUnit { id: string; code: string; type: ContainerType; crop: string; plantedDate: string; location: string; ownerId: string; ownerName: string; note: string; groupId?: string; plotId?: string; admin?: AdminLoc; gps?: Gps | null; where?: PracticeWhere }
+export interface ContainerLog { id: string; unitId: string; date: string; action: 'water' | 'fertilize' | 'pest-check' | 'harvest' | 'note'; qty: number | null; unit: string; pest: string; photo: string; by: string; note: string; gps?: Gps | null }
 
 // A word for the pictures & voice screen in the three project languages (name = the English word, for lists).
 export interface Word { id: string; name: string; ar: string; din: string; icon: string; by: string }
@@ -199,9 +201,10 @@ export interface Register {
   containers?: ContainerUnit[]; containerLogs?: ContainerLog[];
   tollgates?: TollgateRecord[];
   tasks?: FarmTask[]; mounds?: Mound[]; listings?: Listing[]; offers?: Offer[];
+  practices?: PracticeRecord[];
 }
 
-export type Kind = 'crop' | 'group' | 'plot' | 'batch' | 'run' | 'store' | 'item' | 'move' | 'order' | 'herd' | 'livestockEvent' | 'forestLog' | 'fishLog' | 'vslaGroup' | 'vslaTx' | 'degradation' | 'container' | 'containerLog' | 'tollgate' | 'person' | 'word' | 'subscriber' | 'waGroup' | 'task' | 'mound' | 'listing' | 'offer';
+export type Kind = 'crop' | 'group' | 'plot' | 'batch' | 'run' | 'store' | 'item' | 'move' | 'order' | 'herd' | 'livestockEvent' | 'forestLog' | 'fishLog' | 'vslaGroup' | 'vslaTx' | 'degradation' | 'container' | 'containerLog' | 'tollgate' | 'person' | 'word' | 'subscriber' | 'waGroup' | 'task' | 'mound' | 'listing' | 'offer' | 'practice';
 export type FarmOp =
   | { op: 'upsert'; kind: 'crop'; item: Crop } | { op: 'upsert'; kind: 'group'; item: Group } | { op: 'upsert'; kind: 'plot'; item: Plot }
   | { op: 'upsert'; kind: 'batch'; item: OilBatch } | { op: 'upsert'; kind: 'run'; item: ProcessRun }
@@ -217,15 +220,16 @@ export type FarmOp =
   | { op: 'upsert'; kind: 'subscriber'; item: Subscriber } | { op: 'upsert'; kind: 'waGroup'; item: WaGroup }
   | { op: 'upsert'; kind: 'task'; item: FarmTask } | { op: 'upsert'; kind: 'mound'; item: Mound }
   | { op: 'upsert'; kind: 'listing'; item: Listing } | { op: 'upsert'; kind: 'offer'; item: Offer }
+  | { op: 'upsert'; kind: 'practice'; item: PracticeRecord }
   | { op: 'remove'; kind: Kind; id: string }
   | { op: 'workdays'; groupId: string; memberIds: string[]; date?: string };
 
-type ListKey = 'crops' | 'groups' | 'plots' | 'batches' | 'runs' | 'stores' | 'items' | 'moves' | 'orders' | 'herds' | 'livestockEvents' | 'forestLogs' | 'fishLogs' | 'vslaGroups' | 'vslaTxs' | 'degradations' | 'containers' | 'containerLogs' | 'tollgates' | 'people' | 'words' | 'subscribers' | 'waGroups' | 'tasks' | 'mounds' | 'listings' | 'offers';
+type ListKey = 'crops' | 'groups' | 'plots' | 'batches' | 'runs' | 'stores' | 'items' | 'moves' | 'orders' | 'herds' | 'livestockEvents' | 'forestLogs' | 'fishLogs' | 'vslaGroups' | 'vslaTxs' | 'degradations' | 'containers' | 'containerLogs' | 'tollgates' | 'people' | 'words' | 'subscribers' | 'waGroups' | 'tasks' | 'mounds' | 'listings' | 'offers' | 'practices';
 const LIST: Record<Kind, ListKey> = {
   crop: 'crops', group: 'groups', plot: 'plots', batch: 'batches', run: 'runs', store: 'stores', item: 'items', move: 'moves', order: 'orders',
   herd: 'herds', livestockEvent: 'livestockEvents', forestLog: 'forestLogs', fishLog: 'fishLogs',
   vslaGroup: 'vslaGroups', vslaTx: 'vslaTxs', degradation: 'degradations', container: 'containers', containerLog: 'containerLogs', tollgate: 'tollgates',
-  person: 'people', word: 'words', subscriber: 'subscribers', waGroup: 'waGroups', task: 'tasks', mound: 'mounds', listing: 'listings', offer: 'offers'
+  person: 'people', word: 'words', subscriber: 'subscribers', waGroup: 'waGroups', task: 'tasks', mound: 'mounds', listing: 'listings', offer: 'offers', practice: 'practices'
 };
 
 export const newId = (prefix: string) => `${prefix}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
@@ -255,7 +259,7 @@ export const editAllowed = (role: string) => role === 'Admin' || role === 'Group
 export function opAllowed(role: string, o: FarmOp, reg: Register): boolean {
   if (o.op === 'remove') return removeAllowed(role);
   if (editAllowed(role)) return true;
-  if (o.op === 'upsert' && (o.kind === 'move' || o.kind === 'order' || o.kind === 'livestockEvent' || o.kind === 'forestLog' || o.kind === 'fishLog' || o.kind === 'vslaTx' || o.kind === 'degradation' || o.kind === 'containerLog' || o.kind === 'tollgate' || o.kind === 'person' || o.kind === 'word' || o.kind === 'task')) return true;
+  if (o.op === 'upsert' && (o.kind === 'move' || o.kind === 'order' || o.kind === 'livestockEvent' || o.kind === 'forestLog' || o.kind === 'fishLog' || o.kind === 'vslaTx' || o.kind === 'degradation' || o.kind === 'containerLog' || o.kind === 'tollgate' || o.kind === 'person' || o.kind === 'word' || o.kind === 'task' || o.kind === 'practice')) return true;
   if (o.op === 'upsert' && o.kind === 'crop') { const cur = reg.crops.find(c => c.id === o.item.id); return !!cur && cur.name === o.item.name; }
   return false;
 }
@@ -278,7 +282,8 @@ export function opError(o: FarmOp): string {
   if (o.op === 'upsert' && o.kind === 'containerLog') return (o.item as ContainerLog).unitId?.trim() ? '' : 'a container unit is required';
   if (o.op === 'upsert' && o.kind === 'tollgate') return (o.item as TollgateRecord).vslaId?.trim() && (o.item as TollgateRecord).gate >= 1 && (o.item as TollgateRecord).gate <= 5 ? '' : 'a VSLA group and valid gate (1-5) are required';
   if (o.op === 'upsert' && o.kind === 'person') return personError(o.item) ? 'a person needs two names, a valid phone, an admin location and two next of kin' : '';
-  if (o.op === 'upsert' && o.kind === 'task') return o.item.title?.trim() && /^d{4}-d{2}-d{2}$/.test(o.item.due) ? '' : 'a task needs a title and a due date';
+  if (o.op === 'upsert' && o.kind === 'task') return o.item.title?.trim() && /^\d{4}-\d{2}-\d{2}$/.test(o.item.due) ? '' : 'a task needs a title and a due date';
+  if (o.op === 'upsert' && o.kind === 'practice') return practiceError(o.item).replace(/\.$/, '');
   if (o.op === 'upsert' && o.kind === 'mound') return o.item.crest > 0 && o.item.crest <= 3 && o.item.id?.trim() ? '' : 'a mound needs a name and a crest height between 0 and 3 m';
   if (o.op === 'upsert' && o.kind === 'listing') return o.item.name?.trim() && o.item.qty > 0 && o.item.price >= 0 && (LISTING_STATUS as readonly string[]).includes(o.item.status) ? '' : 'a listing needs a name, a quantity above 0 and a price';
   if (o.op === 'upsert' && o.kind === 'offer') return o.item.buyer?.trim() && o.item.qty > 0 && o.item.price > 0 && (OFFER_STATUS_MARKET as readonly string[]).includes(o.item.status) ? '' : 'an offer needs a buyer, a quantity and a price above 0';

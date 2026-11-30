@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { SPECIES } from '@abuk/core';
+import { PRACTICES, SPECIES } from '@abuk/core';
 import { go, openSpecies, useApp } from '../store';
 import { Chevron, Seg } from '../ui';
 import { CONCEPTS, FIELD_GUIDE, MANUAL, type ManualEntry } from '../manual';
@@ -42,7 +42,7 @@ function Figure({ file, caption }: { file: string; caption: string }) {
   );
 }
 
-const SCREEN_NAME: Record<string, string> = { monitor: 'crop check', harvest: 'harvest log', store: 'seed and input store', container: 'container farming', herd: 'livestock, forest and fish', degradation: 'land assessment', process: 'processing', market: 'market', tasks: 'tasks', map: 'map and plots', vsla: 'VSLA savings and loans' };
+const SCREEN_NAME: Record<string, string> = { monitor: 'crop check', harvest: 'harvest log', store: 'seed and input store', container: 'container farming', herd: 'livestock, forest and fish', degradation: 'land assessment', process: 'processing', market: 'market', tasks: 'tasks', map: 'map and plots', vsla: 'VSLA savings and loans', practices: 'field practices' };
 
 // Step-by-step entries: one block per topic, with an optional picture and a button that opens the matching screen.
 function Manual({ entries, intro, dataLabel }: { entries: ManualEntry[]; intro: string; dataLabel: string }) {
@@ -65,6 +65,7 @@ function Manual({ entries, intro, dataLabel }: { entries: ManualEntry[]; intro: 
               <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                 <button className="btn plain md" onClick={() => go(m.open)}>Open {entries === MANUAL ? m.title.toLowerCase() : (SCREEN_NAME[m.open] ?? 'the screen')}</button>
                 {m.open2 && <button className="btn plain md" onClick={() => go(m.open2![0])}>{m.open2[1]}</button>}
+                {entries !== MANUAL && m.open !== 'practices' && PRACTICES.some(p => p.guide === m.key) && <button className="btn plain md" onClick={() => go('practices')}>Record a practice</button>}
               </div>
             </div>
           )}

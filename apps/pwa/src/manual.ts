@@ -29,6 +29,10 @@ export const MANUAL: ManualEntry[] = [
     use: 'A quick look at how a plot is doing: growth stage, water, pests and a photo.',
     steps: ['Open Crop check from Home.', 'Pick the plot and fill in what you see.', 'For pests, walk a W through the field and stop at 5 places. At each stop look at 10 plants (leaves, stem, funnel, heads): 50 plants in all. More than 10 of the 50 (20%) damaged means act now.', 'Add a photo if you can.', 'Save. The check appears on the plot and in flood alerts for that group.', 'Do the walk every week so the group sees the trend. See Farming > Pests, diseases and safe remedies.'],
     data: 'Saved as a record (Drive sheet). Photos go to the project\'s cloud storage. Checks that include water depth also feed the flood model.' },
+  { key: 'practices', title: 'Field practices', open: 'practices',
+    use: 'Record the farming practices from the Farming guide as they are done (basins, mulch, half-moons, tree planting, fire breaks, seed tests and more), and see what each plot and group has adopted.',
+    steps: ['Open Field practices from Home. Wait for the GPS line to show a position: the plot is chosen for you when you are standing in it.', 'Choose the practice and the household that did it. Enter the number (basins dug, trees planted) or, for a test, the result: the screen tells you straight away what it means.', 'For a stone line, swale, live fence or fire break, tap Start walking and walk along it. The length is measured from the GPS points.', 'Take photos of the work. To show change, choose an earlier record to repeat its photo: the screen tells you how far to walk to the same spot.', 'Save. Records made without signal are kept on the phone and sent when it is back online.', 'On the Plots tab see what each plot has adopted and which W-walks are overdue. Group leads and admins also see the Adoption tab: households using two or more practices, split by women, men and youth, a plot map, and a download of the table.', 'Home reminds you of the jobs of the season (basins in the dry season, trees with the rains, fire breaks before the dry season) until they are recorded.'],
+    data: 'Farm register and the register_practices tab in the Drive sheet. Each record keeps the GPS position, whether it was inside the plot boundary, the date, who recorded it and the photos. A household counts as adopting when it has two or more different practices recorded.' },
   { key: 'harvest', title: 'Harvest log', open: 'harvest',
     use: 'Write down what was harvested, from which plot and by whom.',
     steps: ['Open Harvest log from Home.', 'Tap to add a harvest, choose the crop, plot and weight in kg.', 'Weigh it after drying, not before. Dry grain is safe to store at about 12-13% moisture (sorghum, maize), 8-9% (groundnut in the shell) and 6% or less (sesame): check with the bite, sound and salt tests in Farming > Drying, threshing and grain storage.', 'Leave out mouldy, shrivelled or discoloured grain and nuts: they carry aflatoxin.', 'Save. It is added to the list and to the traceable batch for that product.'],
@@ -51,7 +55,7 @@ export const MANUAL: ManualEntry[] = [
     data: 'Saved in the project\'s private GitHub repository and copied to readable tabs (register_plots, register_crops …) in the Drive sheet, so anyone with the sheet can read or print it.' },
   { key: 'people', title: 'People', open: 'register',
     use: 'Everyone who works with the project: name, phone, group, role.',
-    steps: ['Open Farm register, then People.', 'Tap + and enter the name and phone number (+211 followed by 9 digits).', 'Choose the group and the place.', 'To use them elsewhere (herd owner, store keeper, group member) pick them from the People list in that form.'],
+    steps: ['Open Farm register, then People.', 'Tap + and enter the name and phone number (+211 followed by 9 digits).', 'Say whether the person is female or male and whether they are youth (under 35). This is only used to count who is adopting the practices.', 'Choose the group and the place.', 'To use them elsewhere (herd owner, store keeper, group member) pick them from the People list in that form.'],
     data: 'Farm register (GitHub) and the register_people tab in the Drive sheet.' },
   { key: 'vsla', title: 'VSLA savings and loans', open: 'vsla',
     use: 'The savings group\'s book: who saved, who borrowed, who repaid, and the pot for share-out.',
@@ -59,7 +63,7 @@ export const MANUAL: ManualEntry[] = [
     data: 'Farm register and the register_vslaTxs tab. The savings history is what the Finance readiness screen counts.' },
   { key: 'degradation', title: 'Land assessment', open: 'degradation',
     use: 'Judge the state of the land at a place: erosion, bare ground, flooding, plant cover.',
-    steps: ['Open Land assessment.', 'Choose the place and answer the questions.', 'Check the ground with the colour, feel, jar, water and life tests (Farming > Know your soil), and look for the four common damages: cracking clay, topsoil loss, gullies and waterlogging.', 'Add a photo of the spot.', 'Save. The result shows under that payam in Satellite indices.', 'Assess again after building water-catching works or healing a gully, to see if the land improved.'],
+    steps: ['Open Land assessment.', 'Choose the place and answer the questions.', 'Check the ground with the colour, feel, jar, water and life tests (Farming > Know your soil), and look for the four common damages: cracking clay, topsoil loss, gullies and waterlogging.', 'Add photos of the spot, taken from the same place each time. The phone stamps its GPS position on the assessment.', 'Save. The result shows under that payam in Satellite indices.', 'Assess again after building water-catching works or healing a gully, to see if the land improved.'],
     data: 'Farm register and the Drive sheet.' },
   { key: 'container', title: 'Container farming', open: 'container',
     use: 'Record what is grown in containers (sacks, drums, tyres): crop, count, watering and yield.',
@@ -240,6 +244,8 @@ export const FIELD_GUIDE: ManualEntry[] = [
 ];
 
 export const CONCEPTS: [string, string][] = [
+  ['Adopting a practice', 'A household counts as adopting when it has two or more different practices from the Farming guide recorded in Field practices. A soil moisture comparison does not count.'],
+  ['Before and after photo', 'Two photos of the same spot, taken from the same place and direction at different times. Field practices tells you how far you are from the first spot.'],
   ['Payam, county, state', 'South Sudan\'s three levels of local area. A state holds counties and a county holds payams. The app picks places from these three lists.'],
   ['Zones: ridge, slope, basin', 'The Abuk land rises in three steps. The ridge is the dry high ground, the slope is between, and the basin is the low floodplain that fills each year.'],
   ['Water depth', 'How many metres of water stand over the basin floor. It is measured with a stick on a plot. The slope depth is the basin depth minus 0.70 m.'],

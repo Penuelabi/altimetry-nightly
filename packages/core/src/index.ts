@@ -6,6 +6,7 @@ export * from './geo';
 export * from './api';
 export * from './admin';
 export * from './farm';
+export * from './practice';
 export * from './condition';
 export * from './briefing';
 export * from './bulletin';

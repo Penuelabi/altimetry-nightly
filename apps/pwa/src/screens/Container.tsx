@@ -1,7 +1,9 @@
 import { useState } from 'react';
-import { CONTAINER_TYPES, adminLabel, groupPeople, newId, personById, personName, plotLabel, type AdminLoc, type ContainerLog, type ContainerType, type ContainerUnit } from '@abuk/core';
+import { CONTAINER_TYPES, adminLabel, groupPeople, newId, personById, personName, plotLabel, whereAt, type AdminLoc, type ContainerLog, type ContainerType, type ContainerUnit } from '@abuk/core';
 import { farmChange, useApp } from '../store';
 import { AdminPicker, PersonSelect, useHereAdmin } from '../pickers';
+import { GpsLine, PhotoPick, gpsStamp, useFix } from '../evidence';
+import { savePhoto } from '../photos';
 import { Field } from '../ui';
 
 const ACTIONS = [
@@ -24,6 +26,8 @@ export function Container() {
   const [uf, setUf] = useState({ code: '', type: 'sack' as ContainerType, crop: VEGETABLES[0], location: '', note: '', groupId: '', personId: '', plotId: '', admin: here as AdminLoc });
   const [lf, setLf] = useState({ action: 'water' as ContainerLog['action'], qty: '', unit: '', pest: '', note: '' });
   const [err, setErr] = useState('');
+  const g = useFix();
+  const [lphotos, setLphotos] = useState<Blob[]>([]);
 
   const unit = units.find(u => u.id === sel);
   const history = logs.filter(l => l.unitId === sel).sort((a, b) => b.date.localeCompare(a.date));
@@ -36,16 +40,17 @@ export function Container() {
     if (!uf.plotId) return setErr('Choose the plot it belongs to.');
     if (!uf.admin.state || !uf.admin.county || !uf.admin.payam) return setErr('Choose the state, county and payam.');
     const owner = personById(s.farm, uf.personId);
-    const u: ContainerUnit = { id: newId('ctn'), code: uf.code, type: uf.type, crop: uf.crop, plantedDate: new Date().toISOString().slice(0, 10), location: uf.location, ownerId: uf.personId, ownerName: personName(owner), note: uf.note, groupId: uf.groupId, plotId: uf.plotId, admin: uf.admin };
+    const u: ContainerUnit = { id: newId('ctn'), code: uf.code, type: uf.type, crop: uf.crop, plantedDate: new Date().toISOString().slice(0, 10), location: uf.location, ownerId: uf.personId, ownerName: personName(owner), note: uf.note, groupId: uf.groupId, plotId: uf.plotId, admin: uf.admin, gps: gpsStamp(g.fix), where: whereAt(g.fix, s.farm.plots.find(p => p.id === uf.plotId)) };
     farmChange({ op: 'upsert', kind: 'container', item: u });
     setSel(u.id); setAddUnit(false); setErr('');
   };
 
-  const saveLog = () => {
+  const saveLog = async () => {
     if (!unit) return;
-    const l: ContainerLog = { id: newId('cl'), unitId: unit.id, date: new Date().toISOString().slice(0, 10), action: lf.action, qty: lf.qty ? Number(lf.qty) : null, unit: lf.unit || (lf.action === 'harvest' ? 'g' : 'L'), pest: lf.pest, photo: '', by: s.session?.user.id ?? '', note: lf.note };
+    const photo = lphotos[0] ? await savePhoto(lphotos[0], 'container') : '';
+    const l: ContainerLog = { id: newId('cl'), unitId: unit.id, date: new Date().toISOString().slice(0, 10), action: lf.action, qty: lf.qty ? Number(lf.qty) : null, unit: lf.unit || (lf.action === 'harvest' ? 'g' : 'L'), pest: lf.pest, photo, by: s.session?.user.id ?? '', note: lf.note, gps: gpsStamp(g.fix) };
     farmChange({ op: 'upsert', kind: 'containerLog', item: l });
-    setLf({ action: 'water', qty: '', unit: '', pest: '', note: '' }); setAddLog(false); setErr('');
+    setLf({ action: 'water', qty: '', unit: '', pest: '', note: '' }); setLphotos([]); setAddLog(false); setErr('');
   };
 
   return (
@@ -82,6 +87,8 @@ export function Container() {
           )}
           {lf.action === 'pest-check' && <Field label="Pest or disease"><input className="input" value={lf.pest} placeholder="e.g. aphids, whitefly" onChange={e => setLf({ ...lf, pest: e.target.value })} /></Field>}
           <textarea className="input" rows={2} placeholder="Note (optional)" value={lf.note} onChange={e => setLf({ ...lf, note: e.target.value })} />
+          <PhotoPick blobs={lphotos.slice(0, 1)} onChange={setLphotos} label="Photo of the container (optional)" />
+          <GpsLine g={g} />
           {err && <div className="msg" style={{ fontSize: 12 }}>{err}</div>}
           <div className="grid2">
             <button className="btn plain" onClick={() => { setAddLog(false); setErr(''); }}>Cancel</button>
@@ -131,7 +138,8 @@ export function Container() {
           {uf.groupId && <PersonSelect label="Member who looks after it" value={uf.personId} only={groupPeople(s.farm, uf.groupId).length ? groupPeople(s.farm, uf.groupId).map(p => p.id) : undefined} onChange={id => { setUf({ ...uf, personId: id }); setErr(''); }} />}
           <Field label="Plot"><select className="input" value={uf.plotId} onChange={e => { setUf({ ...uf, plotId: e.target.value }); setErr(''); }}><option value="">Choose…</option>{s.farm.plots.map(p => <option key={p.id} value={p.id}>{plotLabel(p, s.farm)}</option>)}</select></Field>
           <AdminPicker value={uf.admin} onChange={admin => setUf({ ...uf, admin })} label="Where" />
-          {err && <div className="msg" style={{ fontSize: 12 }}>{err}</div>}
+          <GpsLine g={g} where={g.fix ? whereAt(g.fix, s.farm.plots.find(p => p.id === uf.plotId)) : undefined} />
+          {err &&<div className="msg" style={{ fontSize: 12 }}>{err}</div>}
           <div className="grid2">
             <button className="btn plain" onClick={() => { setAddUnit(false); setErr(''); }}>Cancel</button>
             <button className="btn" onClick={saveUnit}>Register</button>
