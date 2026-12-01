@@ -23,6 +23,8 @@ FORECAST_BUCKET = 's3://geoglows-v2-forecasts'
 RETURN_PERIODS_URI = 's3://geoglows-v2/retrospective/return-periods.zarr'
 RIVERID_API = 'https://geoglows.ecmwf.int/api/v2/getriverid'   # lat/lon -> GEOGLOWS reach id (LINKNO)
 API_WORKERS = 4
+BBOX = (22.0, -3.0, 37.0, 14.0)         # lon_min, lat_min, lon_max, lat_max (Nile headwaters to the Sudd)
+PROBE_DEG = 0.02                        # ~2 km: extra look-up points around each station (centre, N, S, E, W)
 RP_LIST = (2, 5, 10, 25)
 TREND_PCT = 15.0                        # peak vs now beyond +/- this share = rising / falling
 
@@ -47,20 +49,38 @@ def _reach_for(lat, lon, tries=3):
 
 
 def snap_stations(stations, lookup=_reach_for, workers=API_WORKERS):
-    """Reach id per station. GEOGLOWS no longer publishes lat/lon in its model table, so each coordinate is matched by
-    the GEOGLOWS web service (getriverid). Stations with no match are dropped. snap_km is not provided any more."""
+    """Candidate reaches per station: one row per (station, reach). GEOGLOWS no longer publishes lat/lon in its model
+    table, so coordinates are matched by the GEOGLOWS web service (getriverid), which returns only the NEAREST reach,
+    often a small tributary at a confluence. So the centre point plus four points ~2 km around it are looked up, and
+    build() keeps the candidate with the largest river (2-year flow) - the old 'prefer the larger river' rule.
+    Stations outside BBOX are skipped."""
     from concurrent.futures import ThreadPoolExecutor
     st = stations.reset_index(drop=True).copy()
+    st = st[st['longitude'].between(BBOX[0], BBOX[2]) & st['latitude'].between(BBOX[1], BBOX[3])]
+    jobs = []
+    for uid, lat, lon in zip(st['station_uid'], st['latitude'], st['longitude']):
+        for dlat, dlon in ((0, 0), (PROBE_DEG, 0), (-PROBE_DEG, 0), (0, PROBE_DEG), (0, -PROBE_DEG)):
+            jobs.append((uid, lat + dlat, lon + dlon))
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        ids = list(ex.map(lambda t: lookup(t[0], t[1]), zip(st['latitude'], st['longitude'])))
-    st['river_id'] = ids
-    n_ok = int(st['river_id'].notna().sum())
-    if n_ok == 0 or n_ok < 0.5 * len(st):
+        ids = list(ex.map(lambda j: lookup(j[1], j[2]), jobs))
+    cand = pd.DataFrame({'station_uid': [j[0] for j in jobs], 'river_id': ids}).dropna().drop_duplicates()
+    n_ok = cand['station_uid'].nunique()
+    if len(st) and (n_ok == 0 or n_ok < 0.5 * len(st)):
         raise RuntimeError(f'GEOGLOWS reach lookup answered for only {n_ok} of {len(st)} stations')
-    st = st[st['river_id'].notna()].copy()
-    st['river_id'] = st['river_id'].astype('int64')
-    st['snap_km'] = np.nan
-    return st
+    cand['river_id'] = cand['river_id'].astype('int64')
+    cand['snap_km'] = np.nan
+    return cand
+
+
+def pick_largest(cand, summ):
+    """One reach per station: the candidate with the largest 2-year return flow (else the largest current flow)."""
+    m = cand.merge(summ, on='river_id', how='inner')
+    if m.empty:
+        return m
+    size = m['rp2_m3s'] if 'rp2_m3s' in m else pd.Series(np.nan, index=m.index)
+    m['_size'] = size.fillna(-1).where(size.notna(), m['flow_now_m3s'].fillna(-1))
+    m = m.sort_values(['station_uid', '_size'], ascending=[True, False], kind='stable')
+    return m.drop_duplicates('station_uid').drop(columns='_size').reset_index(drop=True)
 
 
 # --------------------------------------------------------------------------- #
@@ -174,12 +194,12 @@ def build(stations, cache_dir):
     Returns (table, message). Never raises."""
     try:
         st = stations.dropna(subset=['latitude', 'longitude']).copy()
-        st = snap_stations(st)
-        if st.empty:
+        cand = snap_stations(st)
+        if cand.empty:
             return pd.DataFrame(), 'no station could be matched to a GEOGLOWS reach'
-        ids, q_arr, times, rps, day = fetch(st['river_id'])
+        ids, q_arr, times, rps, day = fetch(cand['river_id'])
         summ = summarise(ids, q_arr, times, rps)
-        out = st[['station_uid', 'river_id', 'snap_km']].merge(summ, on='river_id', how='inner')
+        out = pick_largest(cand, summ)
         return out, f'GEOGLOWS forecast {day:%Y-%m-%d} 00 UTC: {len(out)} stations on {out["river_id"].nunique()} reaches'
     except Exception as e:                                                    # optional product
         return pd.DataFrame(), f'river outlook skipped: {type(e).__name__}: {str(e)[:200]}'
