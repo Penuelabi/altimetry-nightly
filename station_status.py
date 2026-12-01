@@ -53,8 +53,14 @@ try:
     import ee
     import ee_util
     ee_util.init_ee()
+    # The app hides stations with no observation for HIDE_STALE_DAYS days (the CSV keeps every station).
+    HIDE_STALE_DAYS = int(os.environ.get('HIDE_STALE_DAYS', '120'))
+    age = pd.to_numeric(status['days_since_obs'], errors='coerce')
+    visible = status[~(age > HIDE_STALE_DAYS)]
+    print(f"App table: hiding {len(status) - len(visible)} station(s) with no observation for more than "
+          f"{HIDE_STALE_DAYS} days; {len(visible)} shown")
     feats = []
-    for rec in status.to_dict('records'):
+    for rec in visible.to_dict('records'):
         lat, lon = rec.get('latitude'), rec.get('longitude')
         if pd.isna(lat) or pd.isna(lon):
             continue
