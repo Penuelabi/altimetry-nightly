@@ -23,12 +23,18 @@ Everything here is plain functions; Earth Engine calls stay in merge_dahiti_hydr
 """
 import os
 import tempfile
+import time
 
 import numpy as np
 import pandas as pd
 
 CYCLES = (0, 6, 12, 18)
 SOURCES = ('aws', 'ecmwf')
+# The ecmwf-opendata client retries every failed request 500 times, 120 s apart (about 17 hours on a 503). This
+# gap-fill is optional, so give up fast and let the pipeline carry on without it.
+MAX_RETRIES = 2
+RETRY_WAIT_S = 15
+TIME_BUDGET_S = 600           # the whole IFS download step never takes longer than this
 LAT_RANGE, LON_RANGE = (-5.0, 17.0), (24.0, 38.0)        # sub-grid searched for the nearest cell
 MIN_PAIR_DAYS = 10
 ADAPT_WINDOW_DAYS = 60
@@ -106,7 +112,8 @@ def _retrieve(date, time_, step, params, workdir, sources):
     target = os.path.join(workdir, f"ifs_{date:%Y%m%d}_{time_:02d}_{step}.grib2")
     for src in sources:
         try:
-            Client(source=src, model='ifs', resol='0p25').retrieve(
+            Client(source=src, model='ifs', resol='0p25', maximum_retries=MAX_RETRIES, retry_after=RETRY_WAIT_S,
+                   use_server_retry_after=False).retrieve(
                 date=int(f"{date:%Y%m%d}"), time=time_, step=step, type='fc',
                 param=list(params), target=target)
             if os.path.exists(target) and os.path.getsize(target) > 0:
@@ -160,7 +167,11 @@ def update_ifs_cache(stations, path, today, lookback_days=40, max_days=40, workd
     lat, lon = stations['latitude'].to_numpy(float), stations['longitude'].to_numpy(float)
     uids = stations['station_uid'].to_numpy()
     new_rows, tried, got_days, dry = [], 0, 0, 0
+    t_start = time.time()
     for k in range(1, lookback_days + 1):
+        if time.time() - t_start > TIME_BUDGET_S:
+            log(f"  IFS: time budget of {TIME_BUDGET_S} s used up; the remaining days are tried on the next run")
+            break
         d = today - pd.Timedelta(days=k)
         ds = f"{d:%Y-%m-%d}"
         if ds in have_ok:
