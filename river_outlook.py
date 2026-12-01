@@ -21,9 +21,8 @@ import pandas as pd
 
 FORECAST_BUCKET = 's3://geoglows-v2-forecasts'
 RETURN_PERIODS_URI = 's3://geoglows-v2/retrospective/return-periods.zarr'
-METADATA_URL = 'https://geoglows-v2.s3-us-west-2.amazonaws.com/tables/v2-model-table.parquet'
-BBOX = (22.0, -3.0, 37.0, 14.0)         # lon_min, lat_min, lon_max, lat_max (Nile headwaters to the Sudd)
-SNAP_MAX_KM = 15.0                      # stations further than this from any reach are skipped
+RIVERID_API = 'https://geoglows.ecmwf.int/api/v2/getriverid'   # lat/lon -> GEOGLOWS reach id (LINKNO)
+API_WORKERS = 4
 RP_LIST = (2, 5, 10, 25)
 TREND_PCT = 15.0                        # peak vs now beyond +/- this share = rising / falling
 
@@ -31,46 +30,37 @@ TREND_PCT = 15.0                        # peak vs now beyond +/- this share = ri
 # --------------------------------------------------------------------------- #
 # reach lookup                                                                #
 # --------------------------------------------------------------------------- #
-def load_metadata(cache_dir):
-    """LINKNO, lat, lon (+ upstream area if present) for reaches inside BBOX."""
-    import pyarrow.parquet as pq
+def _reach_for(lat, lon, tries=3):
+    """GEOGLOWS reach id for one coordinate from the GEOGLOWS web service, or None."""
+    import time
     import requests
-    path = os.path.join(cache_dir, 'v2-model-table.parquet')
-    if not os.path.exists(path):
-        with requests.get(METADATA_URL, stream=True, timeout=300) as r:
-            r.raise_for_status()
-            with open(path, 'wb') as fh:
-                for chunk in r.iter_content(1 << 22):
-                    fh.write(chunk)
-    names = pq.read_schema(path).names
-    area = next((c for c in names if c.lower() in ('uparea', 'usconarea', 'upstream_area', 'drainagearea',
-                                                    'dscontarea', 'drainage_area')), None)
-    cols = ['LINKNO', 'lat', 'lon'] + ([area] if area else [])
-    m = pd.read_parquet(path, columns=cols)
-    m = m[(m['lon'].between(BBOX[0], BBOX[2])) & (m['lat'].between(BBOX[1], BBOX[3]))].reset_index(drop=True)
-    m = m.rename(columns={area: 'area'} if area else {})
-    return m
+    for k in range(tries):
+        try:
+            r = requests.get(RIVERID_API, params={'lat': round(float(lat), 5), 'lon': round(float(lon), 5)}, timeout=30)
+            if r.status_code == 200:
+                rid = r.json().get('river_id')
+                return int(rid) if rid is not None else None
+        except Exception:
+            pass
+        time.sleep(2 * (k + 1))
+    return None
 
 
-def snap_stations(stations, meta):
-    """Nearest reach per station (prefers the larger river among near-equal candidates)."""
-    lat, lon = meta['lat'].to_numpy(), meta['lon'].to_numpy()
-    area = meta['area'].to_numpy() if 'area' in meta.columns else None
-    ids, dist_km = [], []
-    for _, s in stations.iterrows():
-        dlat = lat - s['latitude']
-        dlon = (lon - s['longitude']) * np.cos(np.radians(s['latitude']))
-        d = np.sqrt(dlat ** 2 + dlon ** 2) * 111.0
-        i = int(np.argmin(d))
-        if area is not None:
-            near = np.where(d <= d[i] + 2.0)[0]            # within 2 km of the closest reach
-            i = int(near[np.argmax(area[near])])
-        ids.append(int(meta['LINKNO'].iloc[i]))
-        dist_km.append(float(d[i]))
-    out = stations.copy()
-    out['river_id'] = ids
-    out['snap_km'] = np.round(dist_km, 1)
-    return out
+def snap_stations(stations, lookup=_reach_for, workers=API_WORKERS):
+    """Reach id per station. GEOGLOWS no longer publishes lat/lon in its model table, so each coordinate is matched by
+    the GEOGLOWS web service (getriverid). Stations with no match are dropped. snap_km is not provided any more."""
+    from concurrent.futures import ThreadPoolExecutor
+    st = stations.reset_index(drop=True).copy()
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        ids = list(ex.map(lambda t: lookup(t[0], t[1]), zip(st['latitude'], st['longitude'])))
+    st['river_id'] = ids
+    n_ok = int(st['river_id'].notna().sum())
+    if n_ok == 0 or n_ok < 0.5 * len(st):
+        raise RuntimeError(f'GEOGLOWS reach lookup answered for only {n_ok} of {len(st)} stations')
+    st = st[st['river_id'].notna()].copy()
+    st['river_id'] = st['river_id'].astype('int64')
+    st['snap_km'] = np.nan
+    return st
 
 
 # --------------------------------------------------------------------------- #
@@ -95,6 +85,10 @@ def fetch(river_ids, chunk=100):
     import xarray as xr
     ids = sorted(set(int(i) for i in river_ids))
     ds, day = open_latest_forecast(xr)
+    have = set(ds['rivid'].to_numpy().tolist())
+    ids = [i for i in ids if i in have]                       # drop reaches the forecast lacks
+    if not ids:
+        raise RuntimeError('none of the matched reaches are in the GEOGLOWS forecast')
     q_all, times = [], None
     for k in range(0, len(ids), chunk):
         part = ids[k:k + chunk]
@@ -108,9 +102,11 @@ def fetch(river_ids, chunk=100):
 
     rp = xr.open_zarr(RETURN_PERIODS_URI, zarr_format=2, storage_options={'anon': True})
     rps = {}
+    rp_ids = set(rp['river_id'].to_numpy().tolist())
+    ids_rp = [i for i in ids if i in rp_ids]
     for dist in ('logpearson3', 'gumbel'):
         if dist in rp:
-            frame = rp[dist].sel(river_id=ids).to_dataframe().reset_index() \
+            frame = rp[dist].sel(river_id=ids_rp).to_dataframe().reset_index() \
                 .pivot(columns='river_id', index='return_period', values=dist)
             rps[dist] = frame
     return ids, q_arr, times, rps, day
@@ -178,11 +174,9 @@ def build(stations, cache_dir):
     Returns (table, message). Never raises."""
     try:
         st = stations.dropna(subset=['latitude', 'longitude']).copy()
-        meta = load_metadata(cache_dir)
-        st = snap_stations(st, meta)
-        st = st[st['snap_km'] <= SNAP_MAX_KM]
+        st = snap_stations(st)
         if st.empty:
-            return pd.DataFrame(), 'no station within the snap distance of a GEOGLOWS reach'
+            return pd.DataFrame(), 'no station could be matched to a GEOGLOWS reach'
         ids, q_arr, times, rps, day = fetch(st['river_id'])
         summ = summarise(ids, q_arr, times, rps)
         out = st[['station_uid', 'river_id', 'snap_km']].merge(summ, on='river_id', how='inner')
