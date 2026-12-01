@@ -43,7 +43,7 @@ try:
 except Exception as e:                                          # never break the nightly run
     print(f"river outlook unavailable: {type(e).__name__}: {str(e)[:200]}")
 
-status['updated_utc'] = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M')
+status['updated_utc'] = pd.Timestamp.now('UTC').strftime('%Y-%m-%d %H:%M')
 csv_path = os.path.join(OUT_DIR, 'station_status.csv')
 status.to_csv(csv_path, index=False)
 print(f"-> {csv_path} ({len(status)} rows)")
