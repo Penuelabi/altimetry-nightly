@@ -977,6 +977,15 @@ raw = raw[(raw.date_dt.dt.year >= START_YEAR) & (raw.date_dt < END_EXCL)].copy()
 raw['station_id'] = raw['station_id'].astype(int)
 raw['station_uid'] = raw['source'].str.lower() + ':' + raw['station_id'].astype(str)
 raw['river_key'] = raw.groupby('station_uid')['river_key'].transform('first')
+
+# Countries left out of the platform (default Sudan + DR Congo; see country_filter.py). Applied to the combined
+# observation stream, which includes the saved rows, so these stations vanish from every table, GEE layer and report.
+import country_filter
+EXCLUDED_UIDS = country_filter.excluded_uids(raw[['station_uid', 'latitude', 'longitude']])
+if EXCLUDED_UIDS:
+    _n_rows = int(raw['station_uid'].isin(EXCLUDED_UIDS).sum())
+    raw = raw[~raw['station_uid'].isin(EXCLUDED_UIDS)].copy()
+    print(f"Country filter: removed {_n_rows} observation(s) of {len(EXCLUDED_UIDS)} station(s) from this run")
 raw['_day'] = raw['date_dt'].dt.normalize()
 raw = raw.drop_duplicates(['station_uid', '_day'], keep='first').drop(columns='_day')
 df = raw.sort_values(['station_uid', 'date_dt']).reset_index(drop=True)
@@ -1567,11 +1576,17 @@ req_cols = ['station_uid', 'type', 'latitude', 'longitude', 'date_key']
 requests_ = [df.loc[is_new, req_cols]]
 
 master_full, master_sel, refresh_keys = None, None, set()
+N_PURGED_MASTER = 0
 if os.path.exists(MASTER_CSV):
     master_full = pd.read_csv(MASTER_CSV)
     master_full['station_uid'] = (master_full['source'].str.lower() + ':'
                                   + master_full['station_id'].astype(int).astype(str))
     master_full['date'] = master_full['date'].astype(str)
+    _excl_mask = master_full['station_uid'].isin(EXCLUDED_UIDS)
+    N_PURGED_MASTER = int(_excl_mask.sum())
+    if N_PURGED_MASTER:
+        master_full = master_full[~_excl_mask].reset_index(drop=True)
+        print(f"Country filter: {N_PURGED_MASTER} saved row(s) of excluded stations removed from the master table")
     for c in CLIMATE_COLS_OUT:
         if c not in master_full:
             master_full[c] = np.nan
@@ -1826,6 +1841,9 @@ held_back = int((hold & ~obs_key(final).isin(old_keys)).sum())
 master_changed, n_backfilled, n_derived = False, 0, 0
 structural_change = False          # new columns / derived-column changes: GEE table must be rebuilt
 changed_rows = None                # rows whose climate values were back-filled tonight
+if N_PURGED_MASTER:                 # rows of excluded stations were taken out: rewrite files, rebuild the GEE table
+    master_changed = True
+    structural_change = True
 if master_full is not None:
     file_cols = pd.read_csv(MASTER_CSV, nrows=0).columns
     if any(col not in file_cols for col in final.columns):
