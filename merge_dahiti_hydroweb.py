@@ -978,14 +978,14 @@ raw['station_id'] = raw['station_id'].astype(int)
 raw['station_uid'] = raw['source'].str.lower() + ':' + raw['station_id'].astype(str)
 raw['river_key'] = raw.groupby('station_uid')['river_key'].transform('first')
 
-# Countries left out of the platform (default Sudan + DR Congo; see country_filter.py). Applied to the combined
+# Only stations that flow into South Sudan are kept (see country_filter.py). Applied to the combined
 # observation stream, which includes the saved rows, so these stations vanish from every table, GEE layer and report.
 import country_filter
 EXCLUDED_UIDS = country_filter.excluded_uids(raw[['station_uid', 'latitude', 'longitude']])
 if EXCLUDED_UIDS:
     _n_rows = int(raw['station_uid'].isin(EXCLUDED_UIDS).sum())
     raw = raw[~raw['station_uid'].isin(EXCLUDED_UIDS)].copy()
-    print(f"Country filter: removed {_n_rows} observation(s) of {len(EXCLUDED_UIDS)} station(s) from this run")
+    print(f"Flow filter: removed {_n_rows} observation(s) of {len(EXCLUDED_UIDS)} station(s) from this run")
 raw['_day'] = raw['date_dt'].dt.normalize()
 raw = raw.drop_duplicates(['station_uid', '_day'], keep='first').drop(columns='_day')
 df = raw.sort_values(['station_uid', 'date_dt']).reset_index(drop=True)
@@ -1586,7 +1586,7 @@ if os.path.exists(MASTER_CSV):
     N_PURGED_MASTER = int(_excl_mask.sum())
     if N_PURGED_MASTER:
         master_full = master_full[~_excl_mask].reset_index(drop=True)
-        print(f"Country filter: {N_PURGED_MASTER} saved row(s) of excluded stations removed from the master table")
+        print(f"Flow filter: {N_PURGED_MASTER} saved row(s) of excluded stations removed from the master table")
     for c in CLIMATE_COLS_OUT:
         if c not in master_full:
             master_full[c] = np.nan
