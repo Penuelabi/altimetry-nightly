@@ -87,7 +87,7 @@ def pick_largest(cand, summ):
 # data access                                                                 #
 # --------------------------------------------------------------------------- #
 def open_latest_forecast(xr, today=None, tries=5):
-    today = today or datetime.datetime.utcnow().date()
+    today = today or datetime.datetime.now(datetime.timezone.utc).date()
     last_err = None
     for k in range(tries):
         day = today - datetime.timedelta(days=k)
