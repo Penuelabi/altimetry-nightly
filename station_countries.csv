@@ -1,0 +1,750 @@
+station_uid,country,flows_to_ss
+dahiti:11635,Ethiopia,True
+dahiti:11683,South Sudan,True
+dahiti:11750,Ethiopia,True
+dahiti:11761,South Sudan,True
+dahiti:11815,South Sudan,True
+dahiti:11900,Uganda,True
+dahiti:12138,South Sudan,True
+dahiti:12178,South Sudan,True
+dahiti:12258,Sudan,False
+dahiti:14196,South Sudan,True
+dahiti:15192,Uganda,True
+dahiti:15556,South Sudan,True
+dahiti:15557,South Sudan,True
+dahiti:15710,Uganda,True
+dahiti:16098,Uganda,True
+dahiti:16099,Uganda,True
+dahiti:16323,South Sudan,True
+dahiti:16686,Sudan,False
+dahiti:16846,Uganda,True
+dahiti:16985,Uganda,True
+dahiti:17741,Sudan,False
+dahiti:17743,South Sudan,True
+dahiti:17749,South Sudan,True
+dahiti:17750,South Sudan,True
+dahiti:17752,South Sudan,True
+dahiti:17753,South Sudan,True
+dahiti:17754,South Sudan,True
+dahiti:18043,South Sudan,True
+dahiti:18741,South Sudan,True
+dahiti:18743,South Sudan,True
+dahiti:19747,Ethiopia,True
+dahiti:19749,South Sudan,True
+dahiti:19751,South Sudan,True
+dahiti:19752,South Sudan,True
+dahiti:2,Tanzania,True
+dahiti:213,Uganda,True
+dahiti:2264,Uganda,True
+dahiti:23333,Ethiopia,True
+dahiti:23334,Ethiopia,True
+dahiti:23336,South Sudan,True
+dahiti:23337,South Sudan,True
+dahiti:23338,South Sudan,True
+dahiti:23341,South Sudan,True
+dahiti:23342,South Sudan,True
+dahiti:23343,South Sudan,True
+dahiti:23344,South Sudan,True
+dahiti:23353,South Sudan,True
+dahiti:23354,South Sudan,True
+dahiti:23357,South Sudan,True
+dahiti:23358,South Sudan,True
+dahiti:23359,South Sudan,True
+dahiti:2686,South Sudan,True
+dahiti:2687,South Sudan,True
+dahiti:2688,South Sudan,True
+dahiti:3246,South Sudan,True
+dahiti:3247,South Sudan,True
+dahiti:3764,Ethiopia,True
+dahiti:38456,Uganda,True
+dahiti:38468,Uganda,True
+dahiti:39376,South Sudan,True
+dahiti:5959,South Sudan,True
+dahiti:8313,South Sudan,True
+dahiti:85,Dem Rep of the Congo,True
+dahiti:967,South Sudan,True
+hydroweb:100134,Uganda,True
+hydroweb:100135,Uganda,True
+hydroweb:100136,Uganda,True
+hydroweb:100137,Uganda,True
+hydroweb:100255,Dem Rep of the Congo,False
+hydroweb:100457,Dem Rep of the Congo,True
+hydroweb:100458,Sudan,False
+hydroweb:100459,Sudan,False
+hydroweb:100730,Dem Rep of the Congo,False
+hydroweb:100731,Dem Rep of the Congo,False
+hydroweb:100732,Dem Rep of the Congo,False
+hydroweb:100733,Dem Rep of the Congo,False
+hydroweb:100734,Dem Rep of the Congo,False
+hydroweb:100903,Uganda,True
+hydroweb:100905,Uganda,True
+hydroweb:101002,Dem Rep of the Congo,False
+hydroweb:101003,Dem Rep of the Congo,False
+hydroweb:101004,Dem Rep of the Congo,False
+hydroweb:101180,Uganda,True
+hydroweb:101181,Uganda,True
+hydroweb:101182,Uganda,True
+hydroweb:101183,Uganda,True
+hydroweb:101184,Uganda,True
+hydroweb:101185,Uganda,True
+hydroweb:101187,South Sudan,True
+hydroweb:101452,Dem Rep of the Congo,False
+hydroweb:101453,Dem Rep of the Congo,False
+hydroweb:101454,Dem Rep of the Congo,False
+hydroweb:101618,Uganda,True
+hydroweb:101619,Uganda,True
+hydroweb:101620,Uganda,True
+hydroweb:101698,Dem Rep of the Congo,False
+hydroweb:101699,Dem Rep of the Congo,False
+hydroweb:101700,South Sudan,True
+hydroweb:101865,Uganda,True
+hydroweb:101866,Uganda,True
+hydroweb:101867,Uganda,True
+hydroweb:101868,Uganda,True
+hydroweb:101869,Uganda,True
+hydroweb:101872,South Sudan,True
+hydroweb:101873,Sudan,False
+hydroweb:102142,Dem Rep of the Congo,False
+hydroweb:102143,South Sudan,True
+hydroweb:102319,Ethiopia,True
+hydroweb:102404,Dem Rep of the Congo,False
+hydroweb:102405,Dem Rep of the Congo,False
+hydroweb:102549,Uganda,True
+hydroweb:102552,Uganda,True
+hydroweb:102553,Ethiopia,True
+hydroweb:102827,Burundi,True
+hydroweb:102828,Dem Rep of the Congo,False
+hydroweb:102829,Dem Rep of the Congo,False
+hydroweb:102830,South Sudan,True
+hydroweb:103014,Ethiopia,True
+hydroweb:103097,Dem Rep of the Congo,False
+hydroweb:103098,Dem Rep of the Congo,False
+hydroweb:103099,South Sudan,True
+hydroweb:103100,South Sudan,True
+hydroweb:103101,South Sudan,True
+hydroweb:103259,Uganda,True
+hydroweb:103260,Uganda,True
+hydroweb:103261,Uganda,True
+hydroweb:103262,Uganda,True
+hydroweb:103263,Uganda,True
+hydroweb:103264,Uganda,True
+hydroweb:103265,Uganda,True
+hydroweb:103266,Uganda,True
+hydroweb:103267,Uganda,True
+hydroweb:103268,Uganda,True
+hydroweb:103543,Uganda,True
+hydroweb:103544,Dem Rep of the Congo,True
+hydroweb:103545,Dem Rep of the Congo,False
+hydroweb:103546,South Sudan,True
+hydroweb:103547,South Sudan,True
+hydroweb:103739,Ethiopia,True
+hydroweb:103740,Ethiopia,True
+hydroweb:103840,Dem Rep of the Congo,False
+hydroweb:103841,Dem Rep of the Congo,False
+hydroweb:103842,Dem Rep of the Congo,False
+hydroweb:103843,South Sudan,True
+hydroweb:103988,Tanzania,True
+hydroweb:104094,Central African Rep,False
+hydroweb:104255,Uganda,True
+hydroweb:104256,Uganda,True
+hydroweb:104259,South Sudan,True
+hydroweb:104260,South Sudan,True
+hydroweb:104261,South Sudan,True
+hydroweb:104262,South Sudan,True
+hydroweb:104445,Ethiopia,False
+hydroweb:104446,Sudan,False
+hydroweb:104537,Dem Rep of the Congo,False
+hydroweb:104538,Dem Rep of the Congo,False
+hydroweb:104796,Dem Rep of the Congo,False
+hydroweb:104797,Central African Rep,False
+hydroweb:104798,Central African Rep,False
+hydroweb:104799,Central African Rep,False
+hydroweb:104987,Uganda,True
+hydroweb:104988,Uganda,True
+hydroweb:104989,Uganda,True
+hydroweb:104990,Uganda,True
+hydroweb:104992,South Sudan,True
+hydroweb:105227,Ethiopia,False
+hydroweb:105228,Ethiopia,False
+hydroweb:105229,Sudan,False
+hydroweb:105342,South Sudan,True
+hydroweb:105677,Dem Rep of the Congo,False
+hydroweb:105678,Dem Rep of the Congo,False
+hydroweb:105679,Dem Rep of the Congo,False
+hydroweb:105850,Tanzania,True
+hydroweb:105851,Uganda,True
+hydroweb:105852,Uganda,True
+hydroweb:105853,Uganda,True
+hydroweb:105854,Uganda,True
+hydroweb:105855,Uganda,True
+hydroweb:105856,Uganda,True
+hydroweb:105857,South Sudan,True
+hydroweb:105858,South Sudan,True
+hydroweb:105859,South Sudan,True
+hydroweb:105860,South Sudan,True
+hydroweb:106079,Sudan,False
+hydroweb:106188,Rwanda,True
+hydroweb:106190,Uganda,True
+hydroweb:106191,Uganda,True
+hydroweb:106192,Dem Rep of the Congo,True
+hydroweb:106193,South Sudan,True
+hydroweb:106194,South Sudan,True
+hydroweb:106516,Dem Rep of the Congo,False
+hydroweb:106517,Dem Rep of the Congo,False
+hydroweb:106711,Tanzania,True
+hydroweb:106712,Uganda,True
+hydroweb:106713,Uganda,True
+hydroweb:106714,Uganda,True
+hydroweb:106715,Uganda,True
+hydroweb:106716,Uganda,True
+hydroweb:106717,Uganda,True
+hydroweb:106718,Uganda,True
+hydroweb:106719,South Sudan,True
+hydroweb:106720,South Sudan,True
+hydroweb:107027,Burundi,True
+hydroweb:107028,Tanzania,True
+hydroweb:107029,Tanzania,True
+hydroweb:107030,Uganda,True
+hydroweb:107031,Uganda,True
+hydroweb:107032,Uganda,True
+hydroweb:107033,Uganda,True
+hydroweb:107356,Dem Rep of the Congo,False
+hydroweb:107357,South Sudan,True
+hydroweb:107358,South Sudan,True
+hydroweb:107563,Uganda,True
+hydroweb:107564,Uganda,True
+hydroweb:107565,Uganda,True
+hydroweb:107566,South Sudan,True
+hydroweb:107674,Dem Rep of the Congo,False
+hydroweb:107675,South Sudan,True
+hydroweb:107868,Tanzania,True
+hydroweb:107869,Tanzania,True
+hydroweb:107870,Uganda,True
+hydroweb:107871,Uganda,True
+hydroweb:107872,Uganda,True
+hydroweb:107873,Uganda,True
+hydroweb:107874,Uganda,True
+hydroweb:107875,Uganda,True
+hydroweb:107876,Uganda,True
+hydroweb:107877,Uganda,True
+hydroweb:107878,Uganda,True
+hydroweb:107879,Uganda,True
+hydroweb:107880,Uganda,True
+hydroweb:107881,Ethiopia,True
+hydroweb:108187,Rwanda,True
+hydroweb:108188,Dem Rep of the Congo,True
+hydroweb:108189,Dem Rep of the Congo,False
+hydroweb:108190,Dem Rep of the Congo,False
+hydroweb:108191,South Sudan,True
+hydroweb:108192,South Sudan,True
+hydroweb:108418,Ethiopia,True
+hydroweb:108533,Dem Rep of the Congo,False
+hydroweb:108534,Dem Rep of the Congo,False
+hydroweb:108720,Uganda,True
+hydroweb:108721,Uganda,True
+hydroweb:108722,Uganda,True
+hydroweb:108723,Uganda,True
+hydroweb:108725,Ethiopia,True
+hydroweb:109057,Uganda,True
+hydroweb:109059,Dem Rep of the Congo,True
+hydroweb:109275,Kenya,False
+hydroweb:109276,Ethiopia,True
+hydroweb:109363,Dem Rep of the Congo,False
+hydroweb:109364,Dem Rep of the Congo,False
+hydroweb:109365,Dem Rep of the Congo,False
+hydroweb:109366,Dem Rep of the Congo,False
+hydroweb:109367,South Sudan,True
+hydroweb:109368,South Sudan,True
+hydroweb:109552,Uganda,True
+hydroweb:109553,Uganda,True
+hydroweb:109554,Uganda,True
+hydroweb:109678,Dem Rep of the Congo,False
+hydroweb:109679,Dem Rep of the Congo,False
+hydroweb:109680,Central African Rep,False
+hydroweb:109896,Uganda,True
+hydroweb:109897,Uganda,True
+hydroweb:109898,Uganda,True
+hydroweb:109899,South Sudan,True
+hydroweb:109993,Central African Rep,False
+hydroweb:110091,Ethiopia,False
+hydroweb:110092,Sudan,False
+hydroweb:110093,Sudan,False
+hydroweb:110094,Sudan,False
+hydroweb:110218,Dem Rep of the Congo,False
+hydroweb:110219,Dem Rep of the Congo,False
+hydroweb:110220,Dem Rep of the Congo,False
+hydroweb:110221,South Sudan,True
+hydroweb:110389,Tanzania,True
+hydroweb:110390,Ethiopia,False
+hydroweb:110486,Dem Rep of the Congo,False
+hydroweb:110764,Sudan,False
+hydroweb:110765,Sudan,False
+hydroweb:110917,Tanzania,True
+hydroweb:111152,Dem Rep of the Congo,False
+hydroweb:111153,Dem Rep of the Congo,False
+hydroweb:111154,South Sudan,True
+hydroweb:111155,South Sudan,True
+hydroweb:111156,South Sudan,True
+hydroweb:111294,Dem Rep of the Congo,False
+hydroweb:111295,Dem Rep of the Congo,False
+hydroweb:111296,South Sudan,True
+hydroweb:111297,South Sudan,True
+hydroweb:111298,South Sudan,True
+hydroweb:111299,South Sudan,True
+hydroweb:111300,South Sudan,True
+hydroweb:112209,Uganda,True
+hydroweb:112210,Uganda,True
+hydroweb:112211,South Sudan,True
+hydroweb:112212,South Sudan,True
+hydroweb:112357,Dem Rep of the Congo,False
+hydroweb:112358,South Sudan,True
+hydroweb:112359,South Sudan,True
+hydroweb:112360,Sudan,False
+hydroweb:112548,Dem Rep of the Congo,False
+hydroweb:112549,Dem Rep of the Congo,False
+hydroweb:112706,Central African Rep,False
+hydroweb:113241,Ethiopia,True
+hydroweb:113242,South Sudan,True
+hydroweb:113243,South Sudan,True
+hydroweb:113376,Ethiopia,True
+hydroweb:113377,Ethiopia,False
+hydroweb:113595,Dem Rep of the Congo,False
+hydroweb:113596,Dem Rep of the Congo,False
+hydroweb:113743,Dem Rep of the Congo,False
+hydroweb:113744,South Sudan,True
+hydroweb:12756,Dem Rep of the Congo,False
+hydroweb:12757,Dem Rep of the Congo,False
+hydroweb:12762,Dem Rep of the Congo,False
+hydroweb:12763,Dem Rep of the Congo,False
+hydroweb:1300000000016,Tanzania,True
+hydroweb:1300000000158,Kenya,False
+hydroweb:1300000000159,Dem Rep of the Congo,True
+hydroweb:1300000000161,Uganda,True
+hydroweb:1300000000162,Dem Rep of the Congo,True
+hydroweb:1300000000163,Dem Rep of the Congo,False
+hydroweb:1300000001543,Sudan,False
+hydroweb:1300000001586,Uganda,True
+hydroweb:1300000001591,Kenya,False
+hydroweb:1300000001604,Tanzania,False
+hydroweb:1300000015790,Sudan,False
+hydroweb:1300000015925,Uganda,True
+hydroweb:1300000015943,Kenya,False
+hydroweb:1300000015949,Uganda,True
+hydroweb:1300000015950,Kenya,False
+hydroweb:1300000015951,Kenya,False
+hydroweb:1300000015960,Uganda,True
+hydroweb:1300000180423,South Sudan,True
+hydroweb:1300000180584,Uganda,True
+hydroweb:200025,Dem Rep of the Congo,False
+hydroweb:200026,Dem Rep of the Congo,False
+hydroweb:200029,Dem Rep of the Congo,False
+hydroweb:200038,Ethiopia,False
+hydroweb:200080,Dem Rep of the Congo,False
+hydroweb:200082,Dem Rep of the Congo,False
+hydroweb:200083,Dem Rep of the Congo,False
+hydroweb:200084,Dem Rep of the Congo,False
+hydroweb:200088,South Sudan,True
+hydroweb:200411,Dem Rep of the Congo,False
+hydroweb:200412,Dem Rep of the Congo,False
+hydroweb:200414,Dem Rep of the Congo,False
+hydroweb:200547,Dem Rep of the Congo,False
+hydroweb:200566,Sudan,False
+hydroweb:200567,Ethiopia,True
+hydroweb:200568,Ethiopia,True
+hydroweb:200569,Ethiopia,False
+hydroweb:200601,Dem Rep of the Congo,False
+hydroweb:200662,Dem Rep of the Congo,False
+hydroweb:200663,Dem Rep of the Congo,False
+hydroweb:200664,Dem Rep of the Congo,False
+hydroweb:201171,Dem Rep of the Congo,False
+hydroweb:201172,Dem Rep of the Congo,False
+hydroweb:201173,Dem Rep of the Congo,False
+hydroweb:201176,Dem Rep of the Congo,False
+hydroweb:201327,South Sudan,True
+hydroweb:201328,South Sudan,True
+hydroweb:201329,South Sudan,True
+hydroweb:201330,South Sudan,True
+hydroweb:201331,South Sudan,True
+hydroweb:201332,South Sudan,True
+hydroweb:201333,South Sudan,True
+hydroweb:201334,South Sudan,True
+hydroweb:201335,Tanzania,True
+hydroweb:201336,South Sudan,True
+hydroweb:201337,South Sudan,True
+hydroweb:201471,Dem Rep of the Congo,False
+hydroweb:201487,Dem Rep of the Congo,False
+hydroweb:201706,South Sudan,True
+hydroweb:201707,South Sudan,True
+hydroweb:201743,Dem Rep of the Congo,False
+hydroweb:201767,South Sudan,True
+hydroweb:201840,Rwanda,True
+hydroweb:202025,South Sudan,True
+hydroweb:202026,South Sudan,True
+hydroweb:202062,Ethiopia,True
+hydroweb:202063,Ethiopia,True
+hydroweb:202100,Dem Rep of the Congo,False
+hydroweb:202506,Dem Rep of the Congo,False
+hydroweb:202509,Dem Rep of the Congo,False
+hydroweb:202510,Dem Rep of the Congo,False
+hydroweb:202859,Ethiopia,False
+hydroweb:202861,Ethiopia,False
+hydroweb:202890,Dem Rep of the Congo,False
+hydroweb:202894,Dem Rep of the Congo,False
+hydroweb:202895,Dem Rep of the Congo,False
+hydroweb:202982,Dem Rep of the Congo,False
+hydroweb:203105,Dem Rep of the Congo,False
+hydroweb:203106,Dem Rep of the Congo,False
+hydroweb:203222,Dem Rep of the Congo,True
+hydroweb:203243,Dem Rep of the Congo,False
+hydroweb:203244,Dem Rep of the Congo,False
+hydroweb:203245,Dem Rep of the Congo,False
+hydroweb:203360,South Sudan,True
+hydroweb:203361,South Sudan,True
+hydroweb:203363,Burundi,False
+hydroweb:203366,Dem Rep of the Congo,False
+hydroweb:203476,Dem Rep of the Congo,False
+hydroweb:203688,Dem Rep of the Congo,False
+hydroweb:203689,Dem Rep of the Congo,False
+hydroweb:203690,Dem Rep of the Congo,False
+hydroweb:203691,Dem Rep of the Congo,False
+hydroweb:203692,Dem Rep of the Congo,False
+hydroweb:203695,South Sudan,True
+hydroweb:203696,South Sudan,True
+hydroweb:203697,Dem Rep of the Congo,False
+hydroweb:203704,Ethiopia,True
+hydroweb:203765,South Sudan,True
+hydroweb:203768,Dem Rep of the Congo,False
+hydroweb:203769,Dem Rep of the Congo,False
+hydroweb:203770,Dem Rep of the Congo,False
+hydroweb:203771,Dem Rep of the Congo,False
+hydroweb:203774,Dem Rep of the Congo,False
+hydroweb:203775,Dem Rep of the Congo,False
+hydroweb:203777,South Sudan,True
+hydroweb:203958,Tanzania,True
+hydroweb:204065,Sudan,False
+hydroweb:204211,Dem Rep of the Congo,False
+hydroweb:204212,Dem Rep of the Congo,False
+hydroweb:204213,Dem Rep of the Congo,False
+hydroweb:204214,Dem Rep of the Congo,False
+hydroweb:204215,Dem Rep of the Congo,False
+hydroweb:204216,Dem Rep of the Congo,False
+hydroweb:204229,Ethiopia,True
+hydroweb:204230,Ethiopia,True
+hydroweb:204348,Dem Rep of the Congo,False
+hydroweb:204376,Dem Rep of the Congo,False
+hydroweb:204524,Uganda,True
+hydroweb:204525,South Sudan,True
+hydroweb:204668,Tanzania,True
+hydroweb:204669,Tanzania,True
+hydroweb:204670,Dem Rep of the Congo,True
+hydroweb:3430,Dem Rep of the Congo,False
+hydroweb:3431,Dem Rep of the Congo,False
+hydroweb:3432,Dem Rep of the Congo,False
+hydroweb:3433,Dem Rep of the Congo,False
+hydroweb:3434,Dem Rep of the Congo,False
+hydroweb:3435,Dem Rep of the Congo,False
+hydroweb:3436,Dem Rep of the Congo,False
+hydroweb:3437,Dem Rep of the Congo,False
+hydroweb:3438,Dem Rep of the Congo,False
+hydroweb:3439,Dem Rep of the Congo,False
+hydroweb:3440,Dem Rep of the Congo,False
+hydroweb:3441,Dem Rep of the Congo,False
+hydroweb:3442,Dem Rep of the Congo,False
+hydroweb:3443,Dem Rep of the Congo,False
+hydroweb:3444,Dem Rep of the Congo,False
+hydroweb:3445,Dem Rep of the Congo,False
+hydroweb:3454,Dem Rep of the Congo,False
+hydroweb:3455,Dem Rep of the Congo,False
+hydroweb:3456,Dem Rep of the Congo,False
+hydroweb:3464,Dem Rep of the Congo,False
+hydroweb:3465,Dem Rep of the Congo,False
+hydroweb:3466,Dem Rep of the Congo,False
+hydroweb:3467,Dem Rep of the Congo,False
+hydroweb:3468,Dem Rep of the Congo,False
+hydroweb:3469,Dem Rep of the Congo,False
+hydroweb:3470,Dem Rep of the Congo,False
+hydroweb:3476,Central African Rep,False
+hydroweb:3477,Central African Rep,False
+hydroweb:3519,Dem Rep of the Congo,False
+hydroweb:3522,Dem Rep of the Congo,False
+hydroweb:3523,Dem Rep of the Congo,False
+hydroweb:3525,Dem Rep of the Congo,False
+hydroweb:3527,Dem Rep of the Congo,False
+hydroweb:3530,Dem Rep of the Congo,False
+hydroweb:3534,Dem Rep of the Congo,False
+hydroweb:3538,Dem Rep of the Congo,False
+hydroweb:3542,Dem Rep of the Congo,False
+hydroweb:3544,Dem Rep of the Congo,False
+hydroweb:3550,Dem Rep of the Congo,False
+hydroweb:3557,Dem Rep of the Congo,False
+hydroweb:3560,Dem Rep of the Congo,False
+hydroweb:3570,Dem Rep of the Congo,False
+hydroweb:3601,Dem Rep of the Congo,False
+hydroweb:3602,Dem Rep of the Congo,False
+hydroweb:3603,Dem Rep of the Congo,False
+hydroweb:3604,Dem Rep of the Congo,False
+hydroweb:3605,Dem Rep of the Congo,False
+hydroweb:3606,Dem Rep of the Congo,False
+hydroweb:3607,Dem Rep of the Congo,False
+hydroweb:3608,Dem Rep of the Congo,False
+hydroweb:3609,Dem Rep of the Congo,False
+hydroweb:3629,Dem Rep of the Congo,False
+hydroweb:3630,Dem Rep of the Congo,False
+hydroweb:3631,Dem Rep of the Congo,False
+hydroweb:3632,Dem Rep of the Congo,False
+hydroweb:3633,Dem Rep of the Congo,False
+hydroweb:3637,Dem Rep of the Congo,False
+hydroweb:3638,Dem Rep of the Congo,False
+hydroweb:3639,Dem Rep of the Congo,False
+hydroweb:3640,Dem Rep of the Congo,False
+hydroweb:3641,Dem Rep of the Congo,False
+hydroweb:3642,Dem Rep of the Congo,False
+hydroweb:3643,Dem Rep of the Congo,False
+hydroweb:3644,Dem Rep of the Congo,False
+hydroweb:3645,Dem Rep of the Congo,False
+hydroweb:3646,Dem Rep of the Congo,False
+hydroweb:3647,Dem Rep of the Congo,False
+hydroweb:3648,Dem Rep of the Congo,False
+hydroweb:3649,Dem Rep of the Congo,False
+hydroweb:3650,Dem Rep of the Congo,False
+hydroweb:3651,Dem Rep of the Congo,False
+hydroweb:3718,Dem Rep of the Congo,False
+hydroweb:3719,Dem Rep of the Congo,False
+hydroweb:3720,Dem Rep of the Congo,False
+hydroweb:3792,Dem Rep of the Congo,False
+hydroweb:3793,Dem Rep of the Congo,False
+hydroweb:3794,Dem Rep of the Congo,False
+hydroweb:3795,Dem Rep of the Congo,False
+hydroweb:3796,Dem Rep of the Congo,False
+hydroweb:3797,Dem Rep of the Congo,False
+hydroweb:3798,Dem Rep of the Congo,False
+hydroweb:3799,Dem Rep of the Congo,False
+hydroweb:3800,Dem Rep of the Congo,False
+hydroweb:3801,Dem Rep of the Congo,False
+hydroweb:3802,Dem Rep of the Congo,False
+hydroweb:3803,Dem Rep of the Congo,False
+hydroweb:3804,Dem Rep of the Congo,False
+hydroweb:3805,Dem Rep of the Congo,False
+hydroweb:3806,Dem Rep of the Congo,False
+hydroweb:3853,Dem Rep of the Congo,False
+hydroweb:3854,Dem Rep of the Congo,False
+hydroweb:3855,Dem Rep of the Congo,False
+hydroweb:3856,Dem Rep of the Congo,False
+hydroweb:3857,Dem Rep of the Congo,False
+hydroweb:3862,Dem Rep of the Congo,False
+hydroweb:3863,Dem Rep of the Congo,False
+hydroweb:3873,Dem Rep of the Congo,False
+hydroweb:3874,Dem Rep of the Congo,False
+hydroweb:3879,Dem Rep of the Congo,False
+hydroweb:3885,Dem Rep of the Congo,False
+hydroweb:3886,Dem Rep of the Congo,False
+hydroweb:3887,Dem Rep of the Congo,False
+hydroweb:3888,Dem Rep of the Congo,False
+hydroweb:3889,Dem Rep of the Congo,False
+hydroweb:3890,Dem Rep of the Congo,False
+hydroweb:3891,Dem Rep of the Congo,False
+hydroweb:3892,Dem Rep of the Congo,False
+hydroweb:3893,Dem Rep of the Congo,False
+hydroweb:3894,Dem Rep of the Congo,False
+hydroweb:3930,Dem Rep of the Congo,False
+hydroweb:3931,Dem Rep of the Congo,False
+hydroweb:4008,Dem Rep of the Congo,False
+hydroweb:4009,Dem Rep of the Congo,False
+hydroweb:4010,Dem Rep of the Congo,False
+hydroweb:4011,Dem Rep of the Congo,False
+hydroweb:4012,Dem Rep of the Congo,False
+hydroweb:4034,Dem Rep of the Congo,False
+hydroweb:4035,Dem Rep of the Congo,False
+hydroweb:4048,Dem Rep of the Congo,False
+hydroweb:4049,Central African Rep,False
+hydroweb:4050,Central African Rep,False
+hydroweb:4051,Dem Rep of the Congo,False
+hydroweb:4052,Central African Rep,False
+hydroweb:4053,Dem Rep of the Congo,False
+hydroweb:4055,Dem Rep of the Congo,False
+hydroweb:4057,Dem Rep of the Congo,False
+hydroweb:4058,Central African Rep,False
+hydroweb:4059,Central African Rep,False
+hydroweb:4060,Central African Rep,False
+hydroweb:4061,Central African Rep,False
+hydroweb:4062,Dem Rep of the Congo,False
+hydroweb:4064,Central African Rep,False
+hydroweb:4127,Dem Rep of the Congo,False
+hydroweb:4128,Dem Rep of the Congo,False
+hydroweb:4129,Dem Rep of the Congo,False
+hydroweb:4130,Dem Rep of the Congo,False
+hydroweb:4135,Dem Rep of the Congo,False
+hydroweb:4136,Central African Rep,False
+hydroweb:4170,Central African Rep,False
+hydroweb:4171,Central African Rep,False
+hydroweb:4172,Dem Rep of the Congo,False
+hydroweb:4173,Dem Rep of the Congo,False
+hydroweb:4174,Dem Rep of the Congo,False
+hydroweb:4260,Dem Rep of the Congo,False
+hydroweb:4263,Dem Rep of the Congo,False
+hydroweb:4267,Dem Rep of the Congo,False
+hydroweb:4269,Dem Rep of the Congo,False
+hydroweb:4272,Dem Rep of the Congo,False
+hydroweb:4274,Dem Rep of the Congo,False
+hydroweb:4275,Dem Rep of the Congo,False
+hydroweb:4276,Dem Rep of the Congo,False
+hydroweb:4310,Dem Rep of the Congo,False
+hydroweb:4311,Dem Rep of the Congo,False
+hydroweb:4312,Dem Rep of the Congo,False
+hydroweb:4313,Dem Rep of the Congo,False
+hydroweb:4314,Dem Rep of the Congo,False
+hydroweb:4315,Dem Rep of the Congo,False
+hydroweb:4316,Dem Rep of the Congo,False
+hydroweb:4317,Dem Rep of the Congo,False
+hydroweb:4318,Dem Rep of the Congo,False
+hydroweb:4319,Dem Rep of the Congo,False
+hydroweb:4320,Dem Rep of the Congo,False
+hydroweb:4321,Dem Rep of the Congo,False
+hydroweb:4322,Dem Rep of the Congo,False
+hydroweb:4323,Dem Rep of the Congo,False
+hydroweb:4324,Dem Rep of the Congo,False
+hydroweb:4326,Dem Rep of the Congo,False
+hydroweb:4328,Dem Rep of the Congo,False
+hydroweb:4329,Dem Rep of the Congo,False
+hydroweb:4330,Dem Rep of the Congo,False
+hydroweb:4331,Dem Rep of the Congo,False
+hydroweb:4332,Dem Rep of the Congo,False
+hydroweb:4333,Dem Rep of the Congo,False
+hydroweb:4334,Dem Rep of the Congo,False
+hydroweb:4335,Dem Rep of the Congo,False
+hydroweb:4337,Dem Rep of the Congo,False
+hydroweb:4338,Dem Rep of the Congo,False
+hydroweb:4340,Dem Rep of the Congo,False
+hydroweb:4341,Dem Rep of the Congo,False
+hydroweb:4342,Dem Rep of the Congo,False
+hydroweb:4343,Dem Rep of the Congo,False
+hydroweb:4348,Dem Rep of the Congo,False
+hydroweb:4349,Dem Rep of the Congo,False
+hydroweb:4350,Dem Rep of the Congo,False
+hydroweb:4351,Dem Rep of the Congo,False
+hydroweb:4352,Dem Rep of the Congo,False
+hydroweb:4353,Dem Rep of the Congo,False
+hydroweb:4354,Dem Rep of the Congo,False
+hydroweb:4355,Central African Rep,False
+hydroweb:7800,Tanzania,True
+hydroweb:7801,Tanzania,True
+hydroweb:7802,Tanzania,True
+hydroweb:7803,Uganda,True
+hydroweb:7804,Sudan,False
+hydroweb:7806,Sudan,False
+hydroweb:7813,South Sudan,True
+hydroweb:7814,South Sudan,True
+hydroweb:7815,South Sudan,True
+hydroweb:7816,Ethiopia,True
+hydroweb:7817,South Sudan,True
+hydroweb:7818,Ethiopia,True
+hydroweb:7819,Ethiopia,True
+hydroweb:7820,Ethiopia,True
+hydroweb:7821,Ethiopia,True
+hydroweb:7822,Ethiopia,True
+hydroweb:7823,Ethiopia,False
+hydroweb:7824,South Sudan,True
+hydroweb:7825,South Sudan,True
+hydroweb:7826,South Sudan,True
+hydroweb:7827,South Sudan,True
+hydroweb:7828,South Sudan,True
+hydroweb:7829,South Sudan,True
+hydroweb:7830,South Sudan,True
+hydroweb:7833,Ethiopia,False
+hydroweb:7835,Ethiopia,False
+hydroweb:7836,Ethiopia,False
+hydroweb:7838,Ethiopia,False
+hydroweb:7840,Sudan,False
+hydroweb:7841,Sudan,False
+hydroweb:7842,Sudan,False
+hydroweb:7843,Sudan,False
+hydroweb:7844,Sudan,False
+hydroweb:7845,Sudan,False
+hydroweb:7846,Sudan,False
+hydroweb:7847,Ethiopia,False
+hydroweb:7848,South Sudan,True
+hydroweb:7849,Tanzania,True
+hydroweb:7850,Uganda,True
+hydroweb:7851,Uganda,True
+hydroweb:7852,Uganda,True
+hydroweb:7853,South Sudan,True
+hydroweb:7854,South Sudan,True
+hydroweb:7855,South Sudan,True
+hydroweb:7856,South Sudan,True
+hydroweb:7857,South Sudan,True
+hydroweb:7874,South Sudan,True
+hydroweb:7875,South Sudan,True
+hydroweb:7876,South Sudan,True
+hydroweb:7877,South Sudan,True
+hydroweb:7878,South Sudan,True
+hydroweb:7879,South Sudan,True
+hydroweb:7880,South Sudan,True
+hydroweb:7881,South Sudan,True
+hydroweb:7882,South Sudan,True
+hydroweb:7883,South Sudan,True
+hydroweb:7884,South Sudan,True
+hydroweb:7885,Sudan,False
+hydroweb:7886,South Sudan,True
+hydroweb:7887,South Sudan,True
+hydroweb:7888,South Sudan,True
+hydroweb:7889,South Sudan,True
+hydroweb:7890,South Sudan,True
+hydroweb:7891,South Sudan,True
+hydroweb:7892,South Sudan,True
+hydroweb:7893,South Sudan,True
+hydroweb:7894,South Sudan,True
+hydroweb:7895,South Sudan,True
+hydroweb:7896,South Sudan,True
+hydroweb:7897,Sudan,False
+hydroweb:7898,Sudan,False
+hydroweb:7899,South Sudan,True
+hydroweb:7900,South Sudan,True
+hydroweb:7901,Ethiopia,False
+hydroweb:7902,Sudan,False
+hydroweb:7903,Sudan,False
+hydroweb:7904,Sudan,False
+hydroweb:7905,South Sudan,True
+hydroweb:7906,South Sudan,True
+hydroweb:7907,South Sudan,True
+hydroweb:7908,South Sudan,True
+hydroweb:7909,South Sudan,True
+hydroweb:7910,Sudan,False
+hydroweb:7911,Sudan,False
+hydroweb:7912,Sudan,False
+hydroweb:7913,Sudan,False
+hydroweb:7914,Sudan,False
+hydroweb:7915,Sudan,False
+hydroweb:7916,Sudan,False
+hydroweb:7924,Sudan,False
+hydroweb:7933,Rwanda,True
+hydroweb:7934,Rwanda,True
+hydroweb:7935,Tanzania,True
+hydroweb:7936,South Sudan,True
+hydroweb:7937,South Sudan,True
+hydroweb:7938,South Sudan,True
+hydroweb:7946,Tanzania,True
+hydroweb:7947,Dem Rep of the Congo,True
+hydroweb:7948,Dem Rep of the Congo,True
+hydroweb:7949,Dem Rep of the Congo,True
+hydroweb:7950,Dem Rep of the Congo,True
+hydroweb:7951,Dem Rep of the Congo,True
+hydroweb:7952,South Sudan,True
+hydroweb:7953,South Sudan,True
+hydroweb:7954,South Sudan,True
+hydroweb:7955,South Sudan,True
+hydroweb:7956,South Sudan,True
+hydroweb:7957,Uganda,True
+hydroweb:7958,Uganda,True
+hydroweb:7959,Uganda,True
+hydroweb:7960,South Sudan,True
+hydroweb:7961,South Sudan,True
+hydroweb:7962,Uganda,True
+hydroweb:7963,Sudan,False
+hydroweb:7964,South Sudan,True
+hydroweb:7965,South Sudan,True
+hydroweb:7966,South Sudan,True
+hydroweb:7967,South Sudan,True
+hydroweb:7968,South Sudan,True
+hydroweb:7969,South Sudan,True
+hydroweb:7970,South Sudan,True
+hydroweb:7971,South Sudan,True
