@@ -158,6 +158,56 @@ def now_stage(calendar, zone, month):
     return sorted(out)
 
 
+STAGE_CODE = {'land prep': 'L', 'sowing': 'S', 'weeding': 'W', 'harvest/thresh.': 'H'}
+MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+
+def compact_calendar(calendar, zone):
+    """{row: 12-char string} for the farming rows of a zone: L land prep, S sowing, W weeding, H harvest,
+    x = on (rainy / lean season), . = nothing. Used by the GEE app, which can only read table properties."""
+    z = calendar.get(zone)
+    if not z:
+        return {}
+    out = {}
+    for row, cells in z['seasonal'].items():
+        chars = ['.'] * 12
+        staged = False
+        for m, h, st in cells:
+            code = STAGE_CODE.get(str(st).strip().lower())
+            if code:
+                chars[m] = code if chars[m] in ('.', code) else chars[m]
+                staged = True
+            elif row in ('Rainy season', 'Lean season'):
+                chars[m] = 'x'
+        if staged or row in ('Rainy season', 'Lean season'):
+            out[row] = ''.join(chars)
+    return out
+
+
+def months_text(ms):
+    ms = sorted(set(ms))
+    if len(ms) >= 12:
+        return 'any month'
+    runs, cur = [], [ms[0]]
+    for m in ms[1:]:
+        if m == (cur[-1] + 1) % 12:
+            cur.append(m)
+        else:
+            runs.append(cur)
+            cur = [m]
+    runs.append(cur)
+    return ', '.join(MON[r[0]] if len(r) == 1 else f'{MON[r[0]]}-{MON[r[-1]]}' for r in runs)
+
+
+def nbs_text(hazards):
+    parts = []
+    for h in hazards:
+        if h in NBS:
+            items = '; '.join(f"{p['label']} ({months_text(p['months'])})" for p in NBS[h]['practices'][:3])
+            parts.append(f"{NBS[h]['label']}: {items}")
+    return ' || '.join(parts)
+
+
 def build_county(calendar):
     risk = read('aa_out/p1_county_risk_profile.csv')
     zones = read('aa_config/county_livelihood_zones.csv')
@@ -208,6 +258,9 @@ def build_county(calendar):
             'zones': zlist, 'primary_zone': primary,
             'hazards': hazards,
             'nbs': sorted({pr['id'] for h in hazards if h in NBS for pr in NBS[h]['practices']}),
+            'nbs_text': nbs_text(hazards),
+            'primary_zone_name': calendar.get(primary, {}).get('name', ''),
+            'cal': json.dumps(compact_calendar(calendar, primary), separators=(',', ':')),
             'lean_season': p.get('lean_season', ''), 'flood_pattern': p.get('flood_pattern', ''),
             'gauges': [{'uid': g.station_uid, 'name': g.station_name, 'relation': g.relation,
                         'confidence': g.confidence, 'km': g.distance_km} for g in gauges.itertuples()],
@@ -308,8 +361,10 @@ def main():
         'hazards': ';'.join(c['hazards']), 'nbs': ';'.join(c['nbs']),
         'gauge_uid': c['gauges'][0]['uid'] if c['gauges'] else '',
         'gauge_relation': c['gauges'][0]['relation'] if c['gauges'] else '',
-        'lean_season': c['lean_season'],
+        'lean_season': c['lean_season'], 'primary_zone_name': c['primary_zone_name'],
+        'nbs_text': c['nbs_text'], 'cal': c['cal'],
         'rain_30d_pct_normal': c.get('rain_30d_pct_normal'), 'dry_pentads_running': c.get('dry_pentads_running'),
+        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'),
     } for c in counties])
     flat.to_csv(os.path.join(OUT, 'county_cdrd.csv'), index=False)
 
