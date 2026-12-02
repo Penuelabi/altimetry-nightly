@@ -1,0 +1,347 @@
+{
+ "gcf_result_areas": {
+  "food": "Health, food and water security",
+  "livelihoods": "Livelihoods of people and communities",
+  "infra": "Infrastructure and built environment",
+  "eco": "Ecosystems and ecosystem services"
+ },
+ "hazards": {
+  "flood": {
+   "label": "River and flash flood",
+   "practices": [
+    {
+     "id": "raised-beds",
+     "label": "Raised beds and drains",
+     "months": [
+      2,
+      3,
+      4
+     ],
+     "gcf": [
+      "food",
+      "livelihoods"
+     ]
+    },
+    {
+     "id": "check-dams",
+     "label": "Gully check dams",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "infra",
+      "eco"
+     ]
+    },
+    {
+     "id": "live-fence",
+     "label": "Live fence and riverbank planting",
+     "months": [
+      4,
+      5,
+      6
+     ],
+     "gcf": [
+      "eco",
+      "infra"
+     ]
+    },
+    {
+     "id": "hermetic",
+     "label": "Airtight (hermetic) grain storage above flood level",
+     "months": [
+      8,
+      9,
+      10
+     ],
+     "gcf": [
+      "food"
+     ]
+    }
+   ],
+   "note": "Plant by water, not by date: sow recession crops as the flood falls."
+  },
+  "drought": {
+   "label": "Dry spell and drought",
+   "practices": [
+    {
+     "id": "half-moons",
+     "label": "Half-moons",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "food",
+      "eco"
+     ]
+    },
+    {
+     "id": "zai",
+     "label": "Zai pits",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "food",
+      "eco"
+     ]
+    },
+    {
+     "id": "basins",
+     "label": "Planting basins",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "food",
+      "livelihoods"
+     ]
+    },
+    {
+     "id": "mulch",
+     "label": "Mulch on the soil",
+     "months": [
+      3,
+      4,
+      5
+     ],
+     "gcf": [
+      "food",
+      "eco"
+     ]
+    },
+    {
+     "id": "fmnr",
+     "label": "Farmer-managed natural regeneration (FMNR)",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "eco",
+      "livelihoods"
+     ]
+    }
+   ],
+   "note": "Catch and hold water in the dry months so the first rains are not lost."
+  },
+  "erosion": {
+   "label": "Soil erosion and gullies",
+   "practices": [
+    {
+     "id": "stone-line",
+     "label": "Stone lines on the contour",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "eco",
+      "infra"
+     ]
+    },
+    {
+     "id": "swale",
+     "label": "Swales",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "eco",
+      "food"
+     ]
+    },
+    {
+     "id": "check-dams",
+     "label": "Gully check dams",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "infra",
+      "eco"
+     ]
+    },
+    {
+     "id": "trees-planted",
+     "label": "Trees planted on slopes",
+     "months": [
+      4,
+      5,
+      6
+     ],
+     "gcf": [
+      "eco"
+     ]
+    }
+   ],
+   "note": "Slow the water on the slope before it reaches the gully."
+  },
+  "fire": {
+   "label": "Bush fire",
+   "practices": [
+    {
+     "id": "fire-break",
+     "label": "Fire breaks cleared",
+     "months": [
+      9,
+      10,
+      11
+     ],
+     "gcf": [
+      "eco",
+      "livelihoods"
+     ]
+    },
+    {
+     "id": "live-fence",
+     "label": "Live fence",
+     "months": [
+      4,
+      5,
+      6
+     ],
+     "gcf": [
+      "eco"
+     ]
+    }
+   ],
+   "note": "Clear breaks at the end of the rains, before the grass dries."
+  },
+  "pests": {
+   "label": "Crop pests and post-harvest loss",
+   "practices": [
+    {
+     "id": "w-walk",
+     "label": "Weekly W-walk pest count",
+     "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "gcf": [
+      "food"
+     ]
+    },
+    {
+     "id": "weeding",
+     "label": "Early weeding",
+     "months": [
+      4,
+      5,
+      6
+     ],
+     "gcf": [
+      "food"
+     ]
+    },
+    {
+     "id": "grain-dry",
+     "label": "Grain dried to safe moisture",
+     "months": [
+      9,
+      10,
+      11
+     ],
+     "gcf": [
+      "food"
+     ]
+    },
+    {
+     "id": "hermetic",
+     "label": "Airtight (hermetic) storage",
+     "months": [
+      9,
+      10,
+      11
+     ],
+     "gcf": [
+      "food"
+     ]
+    }
+   ],
+   "note": "Count first, act on the count."
+  },
+  "fertility": {
+   "label": "Poor soil fertility",
+   "practices": [
+    {
+     "id": "compost",
+     "label": "Compost or manure",
+     "months": [
+      11,
+      0,
+      1,
+      2
+     ],
+     "gcf": [
+      "food",
+      "eco"
+     ]
+    },
+    {
+     "id": "mulch",
+     "label": "Mulch on the soil",
+     "months": [
+      3,
+      4,
+      5
+     ],
+     "gcf": [
+      "food",
+      "eco"
+     ]
+    },
+    {
+     "id": "small-garden",
+     "label": "Sack, keyhole or container garden",
+     "months": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "gcf": [
+      "food",
+      "livelihoods"
+     ]
+    }
+   ],
+   "note": "Feed the soil first; seed and labour pay back more."
+  }
+ },
+ "practice_ids": "match PRACTICES in packages/core/src/practice.ts (Abuk app)"
+}

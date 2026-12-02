@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""
+Shared county data package (CDRD, all 79 counties) for the GEE app and the Abuk app.
+
+One build, three files in shared/, both apps read the same numbers:
+  shared/crop_calendar_by_zone.json   FEWS NET livelihood-zone calendars (SS01-SS12), month index 0 = January
+  shared/nbs_practices.json           hazard -> nature-based practices, ids match packages/core/src/practice.ts in Abuk
+  shared/county_cdrd.json / .csv      one row per county: risk (hazard, exposure, vulnerability, lack of coping),
+                                      livelihood zones, hazards, practices to promote, gauge link, calendar keys
+
+Inputs (all already in the repo, nothing is fetched):
+  shared/source/livelihood_calendars_parsed.csv   parsed from waniyesu_Livelihood_Zone_Calendars.idml
+  aa_out/p1_county_risk_profile.csv               risk score and components per county
+  aa_config/county_livelihood_zones.csv           FEWS NET zone shares per county
+  aa_config/county_livelihood_profile.csv         hazards, lean season, flood pattern text per county
+  aa_config/county_vulnerability.csv              IPC phase
+  county_station_link.csv                         river gauge per county
+  data/ssd_county_population_2025.csv             population
+
+Run:  python3 build_shared_data.py        (no Earth Engine, no network; a few seconds)
+"""
+import json, os, re, sys
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, 'shared')
+MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+# GCF adaptation result areas (the Fund's four adaptation outcomes), used to tag each practice for reporting.
+GCF = {
+    'food': 'Health, food and water security',
+    'livelihoods': 'Livelihoods of people and communities',
+    'infra': 'Infrastructure and built environment',
+    'eco': 'Ecosystems and ecosystem services',
+}
+DRY = [11, 0, 1, 2]
+
+# Hazard -> practices. ids are the Abuk practice ids (packages/core/src/practice.ts); months are 0 = January.
+NBS = {
+    'flood': {
+        'label': 'River and flash flood',
+        'practices': [
+            {'id': 'raised-beds', 'label': 'Raised beds and drains', 'months': [2, 3, 4], 'gcf': ['food', 'livelihoods']},
+            {'id': 'check-dams', 'label': 'Gully check dams', 'months': DRY, 'gcf': ['infra', 'eco']},
+            {'id': 'live-fence', 'label': 'Live fence and riverbank planting', 'months': [4, 5, 6], 'gcf': ['eco', 'infra']},
+            {'id': 'hermetic', 'label': 'Airtight (hermetic) grain storage above flood level', 'months': [8, 9, 10], 'gcf': ['food']},
+        ],
+        'note': 'Plant by water, not by date: sow recession crops as the flood falls.',
+    },
+    'drought': {
+        'label': 'Dry spell and drought',
+        'practices': [
+            {'id': 'half-moons', 'label': 'Half-moons', 'months': DRY, 'gcf': ['food', 'eco']},
+            {'id': 'zai', 'label': 'Zai pits', 'months': DRY, 'gcf': ['food', 'eco']},
+            {'id': 'basins', 'label': 'Planting basins', 'months': DRY, 'gcf': ['food', 'livelihoods']},
+            {'id': 'mulch', 'label': 'Mulch on the soil', 'months': [3, 4, 5], 'gcf': ['food', 'eco']},
+            {'id': 'fmnr', 'label': 'Farmer-managed natural regeneration (FMNR)', 'months': DRY, 'gcf': ['eco', 'livelihoods']},
+        ],
+        'note': 'Catch and hold water in the dry months so the first rains are not lost.',
+    },
+    'erosion': {
+        'label': 'Soil erosion and gullies',
+        'practices': [
+            {'id': 'stone-line', 'label': 'Stone lines on the contour', 'months': DRY, 'gcf': ['eco', 'infra']},
+            {'id': 'swale', 'label': 'Swales', 'months': DRY, 'gcf': ['eco', 'food']},
+            {'id': 'check-dams', 'label': 'Gully check dams', 'months': DRY, 'gcf': ['infra', 'eco']},
+            {'id': 'trees-planted', 'label': 'Trees planted on slopes', 'months': [4, 5, 6], 'gcf': ['eco']},
+        ],
+        'note': 'Slow the water on the slope before it reaches the gully.',
+    },
+    'fire': {
+        'label': 'Bush fire',
+        'practices': [
+            {'id': 'fire-break', 'label': 'Fire breaks cleared', 'months': [9, 10, 11], 'gcf': ['eco', 'livelihoods']},
+            {'id': 'live-fence', 'label': 'Live fence', 'months': [4, 5, 6], 'gcf': ['eco']},
+        ],
+        'note': 'Clear breaks at the end of the rains, before the grass dries.',
+    },
+    'pests': {
+        'label': 'Crop pests and post-harvest loss',
+        'practices': [
+            {'id': 'w-walk', 'label': 'Weekly W-walk pest count', 'months': [4, 5, 6, 7, 8, 9], 'gcf': ['food']},
+            {'id': 'weeding', 'label': 'Early weeding', 'months': [4, 5, 6], 'gcf': ['food']},
+            {'id': 'grain-dry', 'label': 'Grain dried to safe moisture', 'months': [9, 10, 11], 'gcf': ['food']},
+            {'id': 'hermetic', 'label': 'Airtight (hermetic) storage', 'months': [9, 10, 11], 'gcf': ['food']},
+        ],
+        'note': 'Count first, act on the count.',
+    },
+    'fertility': {
+        'label': 'Poor soil fertility',
+        'practices': [
+            {'id': 'compost', 'label': 'Compost or manure', 'months': DRY, 'gcf': ['food', 'eco']},
+            {'id': 'mulch', 'label': 'Mulch on the soil', 'months': [3, 4, 5], 'gcf': ['food', 'eco']},
+            {'id': 'small-garden', 'label': 'Sack, keyhole or container garden', 'months': list(range(12)), 'gcf': ['food', 'livelihoods']},
+        ],
+        'note': 'Feed the soil first; seed and labour pay back more.',
+    },
+}
+
+# Words in the county hazard text that switch a hazard on.
+HAZARD_WORDS = {
+    'flood': r'flood|river rise|inundat|waterlog',
+    'drought': r'drought|dry spell|dry-spell',
+    'erosion': r'erosion|gully|gullies|landslide',
+    'fire': r'\bfire\b|bush fire|burning',
+    'pests': r'pest|armyworm|locust|weevil|post-harvest',
+}
+
+
+def read(path, **kw):
+    full = os.path.join(HERE, path)
+    if not os.path.exists(full):
+        sys.exit(f'Missing input: {path}')
+    return pd.read_csv(full, **kw)
+
+
+def key(s):
+    return re.sub(r'[^a-z0-9]', '', str(s).lower())
+
+
+def build_calendar():
+    d = read('shared/source/livelihood_calendars_parsed.csv').fillna('')
+    d['m'] = d['month'].map({m: i for i, m in enumerate(MONTHS)})
+    d['h'] = d['half'].map({'1st half': 1, '2nd half': 2})
+    bad = d[d['m'].isna() | d['h'].isna()]
+    if len(bad):
+        sys.exit(f'{len(bad)} calendar rows have an unknown month or half')
+    out = {}
+    for (zone, name), g in d.groupby(['zone', 'zone_name']):
+        z = {'name': name, 'seasonal': {}, 'consumption': {}}
+        for (cal, row), r in g.groupby(['calendar', 'row']):
+            cells = sorted({(int(a), int(b), s) for a, b, s in zip(r['m'], r['h'], r['stage_or_source'])})
+            z[cal][row] = [list(c) for c in cells]
+        out[zone] = z
+    return out
+
+
+def zone_code(z):
+    m = re.match(r'(SS\d{2})', str(z))
+    return m.group(1) if m else ''
+
+
+def now_stage(calendar, zone, month):
+    """Rows of the zone's seasonal calendar that are active in a month (0 = January), for a quick 'now' line."""
+    z = calendar.get(zone)
+    if not z:
+        return []
+    out = []
+    for r, cells in z['seasonal'].items():
+        here = [c for c in cells if c[0] == month]
+        if r in ('Rainy season', 'Lean season'):
+            if here:
+                out.append(r)
+        else:
+            stages = sorted({c[2] for c in here if c[2]})
+            if stages:
+                out.append(f"{r}: {'/'.join(stages)}")
+    return sorted(out)
+
+
+def build_county(calendar):
+    risk = read('aa_out/p1_county_risk_profile.csv')
+    zones = read('aa_config/county_livelihood_zones.csv')
+    prof = read('aa_config/county_livelihood_profile.csv')
+    vul = read('aa_config/county_vulnerability.csv')
+    link = read('county_station_link.csv')
+    pop = read('data/ssd_county_population_2025.csv')
+
+    for df in (risk, zones, prof, vul, link, pop):
+        df['k'] = df['county'].map(key)
+    zones['code'] = zones['livelihood_zone'].map(zone_code)
+    pop_by = pop.set_index('k')['pop_2025'].to_dict()
+    vul_by = vul.set_index('k').to_dict('index')
+    prof_by = prof.set_index('k').to_dict('index')
+
+    # best gauges per county: high confidence first, upstream before local before downstream
+    order = {'upstream': 0, 'local': 1, 'audit-override': 1, 'nearest': 2, 'downstream': 3}
+    conf = {'high': 0, 'medium': 1, 'indicative': 2}
+    link['o'] = link['relation'].map(order).fillna(4)
+    link['c'] = link['confidence'].map(conf).fillna(3)
+    link = link.sort_values(['k', 'c', 'o', 'distance_km'])
+
+    rows = []
+    for _, r in risk.sort_values('risk_rank').iterrows():
+        k = r['k']
+        z = zones[(zones['k'] == k) & zones['code'].ne('')].sort_values('share', ascending=False)
+        zlist = [{'code': c, 'name': calendar.get(c, {}).get('name', ''), 'share': round(float(s), 3)}
+                 for c, s in zip(z['code'], z['share'])]
+        primary = zlist[0]['code'] if zlist else ''
+        p = prof_by.get(k, {})
+        text = ' '.join(str(p.get(f, '')) for f in ('main_hazards', 'flood_pattern')).lower()
+        hazards = [h for h, pat in HAZARD_WORDS.items() if re.search(pat, text)]
+        # the county's own risk drivers decide the first hazard: strong hazard component -> flood first
+        if float(r.get('hazard') or 0) >= 6 and 'flood' not in hazards:
+            hazards.insert(0, 'flood')
+        if not hazards:
+            hazards = ['flood', 'drought']
+        gauges = link[link['k'] == k].head(3)
+        v = vul_by.get(k, {})
+        rows.append({
+            'county': r['county'], 'state': r['state'], 'pcode': r['pcode'],
+            'population': int(pop_by.get(k, r.get('pop_total') or 0) or 0),
+            'risk_rank': int(r['risk_rank']), 'risk_score': float(r['risk_score']), 'risk_class': r['risk_class'],
+            'hazard': r.get('hazard'), 'exposure': r.get('exposure'),
+            'vulnerability': r.get('vulnerability'), 'lack_of_coping': r.get('lack_of_coping'),
+            'data_completeness': r.get('data_completeness'),
+            'ipc_phase': v.get('v_ipc_phase'),
+            'zones': zlist, 'primary_zone': primary,
+            'hazards': hazards,
+            'nbs': sorted({pr['id'] for h in hazards if h in NBS for pr in NBS[h]['practices']}),
+            'lean_season': p.get('lean_season', ''), 'flood_pattern': p.get('flood_pattern', ''),
+            'gauges': [{'uid': g.station_uid, 'name': g.station_name, 'relation': g.relation,
+                        'confidence': g.confidence, 'km': g.distance_km} for g in gauges.itertuples()],
+        })
+    return rows
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    calendar = build_calendar()
+    counties = build_county(calendar)
+
+    missing_zone = [c['county'] for c in counties if not c['primary_zone']]
+    unknown_zone = sorted({z['code'] for c in counties for z in c['zones'] if z['code'] not in calendar})
+    if len(counties) != 79:
+        sys.exit(f'Expected 79 counties, got {len(counties)}')
+
+    m = pd.Timestamp.utcnow().month - 1
+    for c in counties:
+        c['now'] = now_stage(calendar, c['primary_zone'], m)
+
+    stamp = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')
+    with open(os.path.join(OUT, 'crop_calendar_by_zone.json'), 'w') as f:
+        json.dump({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
+                   'cell': '[month index 0=Jan, half 1|2, stage or food source]', 'zones': calendar}, f, indent=1)
+    with open(os.path.join(OUT, 'nbs_practices.json'), 'w') as f:
+        json.dump({'gcf_result_areas': GCF, 'hazards': NBS,
+                   'practice_ids': 'match PRACTICES in packages/core/src/practice.ts (Abuk app)'}, f, indent=1)
+    with open(os.path.join(OUT, 'county_cdrd.json'), 'w') as f:
+        json.dump({'generated': stamp, 'n': len(counties), 'counties': counties}, f, indent=1)
+
+    flat = pd.DataFrame([{
+        'county': c['county'], 'state': c['state'], 'pcode': c['pcode'], 'population': c['population'],
+        'risk_rank': c['risk_rank'], 'risk_score': c['risk_score'], 'risk_class': c['risk_class'],
+        'hazard': c['hazard'], 'exposure': c['exposure'], 'vulnerability': c['vulnerability'],
+        'lack_of_coping': c['lack_of_coping'], 'ipc_phase': c['ipc_phase'],
+        'primary_zone': c['primary_zone'], 'zones': ';'.join(f"{z['code']}:{z['share']}" for z in c['zones']),
+        'hazards': ';'.join(c['hazards']), 'nbs': ';'.join(c['nbs']),
+        'gauge_uid': c['gauges'][0]['uid'] if c['gauges'] else '',
+        'gauge_relation': c['gauges'][0]['relation'] if c['gauges'] else '',
+        'lean_season': c['lean_season'],
+    } for c in counties])
+    flat.to_csv(os.path.join(OUT, 'county_cdrd.csv'), index=False)
+
+    print(f'{len(counties)} counties, {len(calendar)} zone calendars, {sum(len(c["nbs"]) for c in counties)} county-practice links')
+    print('risk classes:', flat['risk_class'].value_counts().to_dict())
+    print('counties without a livelihood zone:', missing_zone or 'none')
+    print('zones used but missing a calendar:', unknown_zone or 'none')
+    print('counties without a gauge:', [c['county'] for c in counties if not c['gauges']] or 'none')
+
+
+if __name__ == '__main__':
+    main()
