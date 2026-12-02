@@ -244,7 +244,6 @@ def build_payam(counties):
         rows.append({
             'county': r.ADM2_EN, 'state': r.ADM1_EN, 'payam': r.ADM3_EN, 'pcode': r.ADM3_PCODE,
             'area_km2': area or None, 'flood_risk_share': share,
-            'flood_hotspot': bool(share is not None and share >= 0.5),
             'schools_at_risk': (p or {}).get('schools_risk'), 'health_at_risk': (p or {}).get('health_risk'),
             'buildings_at_risk': (p or {}).get('buildings_risk'), 'roads_at_risk_km': (p or {}).get('roads_risk_km'),
             'rain_30d_mm': r.rain_30d_mm, 'rain_30d_pct_normal': r.rain_30d_pct_normal,
@@ -255,6 +254,10 @@ def build_payam(counties):
             'hazards': ';'.join(c.get('hazards', [])), 'nbs': ';'.join(c.get('nbs', [])),
         })
     df = pd.DataFrame(rows)
+    # The cache's at-risk share is high almost everywhere in the Sudd (median ~0.8), so an absolute cut-off says
+    # nothing. Rank instead: hotspot = the top fifth of payams by share (ties share a rank, so a few more can qualify).
+    df['flood_risk_pctile'] = (df['flood_risk_share'].rank(pct=True, method='average') * 100).round(0)
+    df['flood_hotspot'] = df['flood_risk_pctile'] >= 80
     df.to_csv(os.path.join(OUT, 'payam_cdrd.csv'), index=False)
     # county rain = mean of its payams (not area-weighted; payam sizes in one county are similar enough for a 30-day signal)
     g = df.groupby('county').agg(rain_30d_pct_normal=('rain_30d_pct_normal', 'mean'),
