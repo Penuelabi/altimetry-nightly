@@ -13,6 +13,8 @@ import { readJson, updateJson } from './adapters/github';
 import { photoGet, photoPut, sheetsAppend } from './adapters/google';
 import { parseInbound, sendSms } from './adapters/sms';
 import { geeSummary, pull, terrain } from './sources';
+import { sharedFile } from './shared';
+import type { SharedCalendar, SharedCounty, SharedNbs } from '@abuk/core';
 import { resolvePayam, satelliteForPayam } from './satellite';
 import { overview, recentChecks } from './dashboard';
 import { mirrorGauge, mirrorRegister, mirrorStatus } from './mirror';
@@ -269,6 +271,22 @@ app.get('/api/terrain', auth(), async c => {
 });
 
 interface ExtraSource { kind: 'GitHub' | 'Drive'; url: string; by: string; at: string }
+// Shared county data (risk, crop calendar, nature-based practices): the same files the GEE app reads.
+const normName = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+app.get('/api/shared/county', auth(), async c => {
+  const q = normName(c.req.query('name') ?? '');
+  const all = await sharedFile<{ generated: string; counties: SharedCounty[] }>('county_cdrd.json');
+  if (!q) return c.json({ generated: all.generated, counties: all.counties.map(x => x.county) });
+  const hit = all.counties.find(x => normName(x.county) === q);
+  return hit ? c.json({ generated: all.generated, county: hit }) : c.json({ error: 'county not found' }, 404);
+});
+app.get('/api/shared/calendar', auth(), async c => {
+  const cal = await sharedFile<SharedCalendar>('crop_calendar_by_zone.json');
+  const zone = c.req.query('zone');
+  return zone ? (cal.zones[zone] ? c.json({ months: cal.months, zone, ...cal.zones[zone] }) : c.json({ error: 'zone not found' }, 404)) : c.json({ months: cal.months, zones: Object.keys(cal.zones) });
+});
+app.get('/api/shared/nbs', auth(), async c => c.json(await sharedFile<SharedNbs>('nbs_practices.json')));
+
 app.get('/api/sources/extra', auth(), async c => c.json((await readJson<ExtraSource[]>('config/sources.json', [])).data));
 app.post('/api/sources/extra', auth(['Admin']), async c => {
   const { kind, url = '' } = await c.req.json<{ kind?: string; url?: string }>();
