@@ -215,6 +215,62 @@ def build_county(calendar):
     return rows
 
 
+def build_payam(counties):
+    """Payam layer: pentad rain (shared_pentad_rain.py) + flood/exposure from data/exposure_cache.json.
+    Hazard and exposure are payam-level; vulnerability, lack of coping and the risk class are the COUNTY's
+    (no payam-level source exists) and are labelled county_* so nobody reads them as payam measurements."""
+    rain_path = os.path.join(OUT, 'pentad_rain_payam.csv')
+    cache_path = os.path.join(HERE, 'data', 'exposure_cache.json')
+    if not os.path.exists(rain_path) or not os.path.exists(cache_path):
+        print('payam layer skipped (needs shared/pentad_rain_payam.csv and data/exposure_cache.json)')
+        return None
+    rain = pd.read_csv(rain_path)
+    cache = json.load(open(cache_path)).get('payams') or {}
+    by_c = {c['county']: c for c in counties}
+    kc = {key(k): k for k in by_c}
+    ex = {}
+    for county, plist in cache.items():
+        for p in plist:
+            ex[(key(county), key(p.get('payam')))] = p
+    rows, unmatched = [], 0
+    for r in rain.itertuples():
+        ck = key(r.ADM2_EN)
+        c = by_c.get(kc.get(ck, ''), {})
+        p = ex.get((ck, key(r.ADM3_EN)))
+        if p is None:
+            unmatched += 1
+        area = (p or {}).get('area_km2') or 0
+        share = round((p['area_risk_km2'] / area), 3) if p and area else None
+        rows.append({
+            'county': r.ADM2_EN, 'state': r.ADM1_EN, 'payam': r.ADM3_EN, 'pcode': r.ADM3_PCODE,
+            'area_km2': area or None, 'flood_risk_share': share,
+            'flood_hotspot': bool(share is not None and share >= 0.5),
+            'schools_at_risk': (p or {}).get('schools_risk'), 'health_at_risk': (p or {}).get('health_risk'),
+            'buildings_at_risk': (p or {}).get('buildings_risk'), 'roads_at_risk_km': (p or {}).get('roads_risk_km'),
+            'rain_30d_mm': r.rain_30d_mm, 'rain_30d_pct_normal': r.rain_30d_pct_normal,
+            'rain_last_pentad_mm': r.rain_last_pentad_mm, 'dry_pentads_running': r.dry_pentads_running,
+            'rain_newest_pentad_end': r.newest_pentad_end, 'rain_source': r.sources,
+            'county_risk_class': c.get('risk_class'), 'county_vulnerability': c.get('vulnerability'),
+            'county_lack_of_coping': c.get('lack_of_coping'), 'primary_zone': c.get('primary_zone'),
+            'hazards': ';'.join(c.get('hazards', [])), 'nbs': ';'.join(c.get('nbs', [])),
+        })
+    df = pd.DataFrame(rows)
+    df.to_csv(os.path.join(OUT, 'payam_cdrd.csv'), index=False)
+    # county rain = mean of its payams (not area-weighted; payam sizes in one county are similar enough for a 30-day signal)
+    g = df.groupby('county').agg(rain_30d_pct_normal=('rain_30d_pct_normal', 'mean'),
+                                 dry_pentads_running=('dry_pentads_running', 'max'),
+                                 rain_newest_pentad_end=('rain_newest_pentad_end', 'first'))
+    for c in counties:
+        if c['county'] in g.index:
+            x = g.loc[c['county']]
+            c['rain_30d_pct_normal'] = None if pd.isna(x.rain_30d_pct_normal) else round(float(x.rain_30d_pct_normal))
+            c['dry_pentads_running'] = int(x.dry_pentads_running)
+            c['rain_newest_pentad_end'] = x.rain_newest_pentad_end
+    print(f'payam layer: {len(df)} payams, {unmatched} without an exposure-cache match, '
+          f'{int(df.flood_hotspot.sum())} flood hotspots')
+    return df
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     calendar = build_calendar()
@@ -229,6 +285,7 @@ def main():
     for c in counties:
         c['now'] = now_stage(calendar, c['primary_zone'], m)
 
+    build_payam(counties)
     stamp = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')
     with open(os.path.join(OUT, 'crop_calendar_by_zone.json'), 'w') as f:
         json.dump({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
@@ -249,6 +306,7 @@ def main():
         'gauge_uid': c['gauges'][0]['uid'] if c['gauges'] else '',
         'gauge_relation': c['gauges'][0]['relation'] if c['gauges'] else '',
         'lean_season': c['lean_season'],
+        'rain_30d_pct_normal': c.get('rain_30d_pct_normal'), 'dry_pentads_running': c.get('dry_pentads_running'),
     } for c in counties])
     flat.to_csv(os.path.join(OUT, 'county_cdrd.csv'), index=False)
 

@@ -22,6 +22,8 @@ import datetime as dt
 import json
 import os
 
+import sys
+
 import ee
 import pandas as pd
 
@@ -40,6 +42,18 @@ RAINY_MONTHS = (5, 6, 7, 8, 9, 10)
 SCALE = 5566
 CHUNK = int(os.environ.get('PENTAD_CHUNK', '150'))
 COUNTIES = [c.strip() for c in os.environ.get('PENTAD_COUNTIES', '').split(',') if c.strip()]
+
+
+def _hook(t, v, tb):
+    line = tb.tb_lineno
+    while tb.tb_next:
+        tb = tb.tb_next
+        line = tb.tb_lineno
+    print(f"::error::{t.__name__} at line {line}: {' '.join(str(v).split())[:600]}")
+    sys.__excepthook__(t, v, tb)
+
+
+sys.excepthook = _hook
 
 
 def note(msg):
