@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 09:30 UTC",
+ "generated": "2026-12-02 09:42 UTC",
  "n": 79,
  "counties": [
   {
@@ -42,6 +42,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
    "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -106,6 +109,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
    "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS06: May-Jul",
    "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS06: Flooding every year Jul-Oct",
    "gauges": [
@@ -164,6 +170,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
    "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -228,6 +237,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -290,6 +302,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -352,6 +367,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
    "lean_season": "SS09: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS09: Floods Jul-Aug | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -408,6 +426,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -465,6 +486,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
    "lean_season": "Jun-Jul",
    "flood_pattern": "Floods Jul-Aug",
    "gauges": [
@@ -527,6 +551,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -584,6 +611,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "May-Jul",
    "flood_pattern": "Flooding every year Jul-Oct",
    "gauges": [
@@ -640,6 +670,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "SS11: May-Aug (own crops exhausted) | SS10: Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "SS11: Floods every 2-3 years, Aug-Oct | SS10: Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -696,6 +729,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -758,6 +794,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -831,6 +870,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
    "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul",
    "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -884,6 +926,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -935,6 +980,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -982,6 +1030,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -1038,6 +1089,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -1089,6 +1143,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -1136,6 +1193,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -1203,6 +1263,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "SS06: May-Jul | SS10: Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "SS06: Flooding every year Jul-Oct | SS10: Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -1254,6 +1317,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
    "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -1324,6 +1390,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
    "lean_season": "SS05: Mar-Jul (peak); purchase of sorghum most of the year | SS06: May-Jul | SS12: Mar-Jul",
    "flood_pattern": "SS05: Flooding Jul-Oct | SS06: Flooding every year Jul-Oct | SS12: Floods every year in the wet season",
    "gauges": [
@@ -1375,6 +1444,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -1432,6 +1504,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "May-Jul",
    "flood_pattern": "Flooding every year Jul-Oct",
    "gauges": [
@@ -1483,6 +1558,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -1540,6 +1618,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "May-Jul",
    "flood_pattern": "Flooding every year Jul-Oct",
    "gauges": [
@@ -1587,6 +1668,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -1643,6 +1727,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
    "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -1713,6 +1800,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "SS06: May-Jul | SS05: Mar-Jul (peak); purchase of sorghum most of the year | SS03: Jun-Aug",
    "flood_pattern": "SS06: Flooding every year Jul-Oct | SS05: Flooding Jul-Oct | SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected",
    "gauges": [
@@ -1760,6 +1850,9 @@
     "raised-beds",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "",
+   "cal": "{}",
    "lean_season": "",
    "flood_pattern": "",
    "gauges": [
@@ -1822,6 +1915,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
    "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -1869,6 +1965,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -1936,6 +2035,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
    "lean_season": "SS09: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS09: Floods Jul-Aug | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -1987,6 +2089,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
    "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -2037,6 +2142,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -2089,6 +2197,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -2161,6 +2272,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
    "lean_season": "SS03: Jun-Aug | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS02: Jun-Jul",
    "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS08: Flooding every 3-5 years plus the annual river rise | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -2219,6 +2333,9 @@
     "raised-beds",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
    "lean_season": "Mar-Jul (peak); purchase of sorghum most of the year",
    "flood_pattern": "Flooding Jul-Oct",
    "gauges": [
@@ -2270,6 +2387,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2332,6 +2452,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2389,6 +2512,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "Not stated; main harvest Oct-Nov",
    "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2445,6 +2571,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "SS11: May-Aug (own crops exhausted) | SS10: Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "SS11: Floods every 2-3 years, Aug-Oct | SS10: Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -2512,6 +2641,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2585,6 +2717,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -2632,6 +2767,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -2699,6 +2837,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul",
    "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -2756,6 +2897,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
    "lean_season": "Jun-Jul",
    "flood_pattern": "Floods Jul-Aug",
    "gauges": [
@@ -2809,6 +2953,9 @@
     "raised-beds",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "Maize, Sorghum, Fish and Natural Resources",
+   "cal": "{\"Lean season\":\"..xxxx......\",\"Maize\":\"HLSW..HHLS.H\",\"Okra\":\".LSHHHHHHHHH\",\"Rainy season\":\"..xxxxxxxxxx\",\"Sesame\":\".....SSWWHH.\",\"Sorghum\":\".LSW....H..H\",\"Vegetables\":\".LSHHHHHHHHH\"}",
    "lean_season": "Mar-Jul",
    "flood_pattern": "Floods every year in the wet season",
    "gauges": [
@@ -2877,6 +3024,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
    "lean_season": "SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2945,6 +3095,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -3012,6 +3165,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -3080,6 +3236,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
    "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul",
    "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -3142,6 +3301,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -3201,6 +3363,9 @@
     "raised-beds",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
    "lean_season": "Mar-Jul (peak); purchase of sorghum most of the year",
    "flood_pattern": "Flooding Jul-Oct",
    "gauges": [
@@ -3258,6 +3423,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "Jun-Jul",
    "flood_pattern": "Floods every year in Sep-Oct",
    "gauges": [
@@ -3315,6 +3483,9 @@
     "w-walk",
     "weeding"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
    "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
    "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
    "gauges": [
@@ -3380,6 +3551,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -3434,6 +3608,9 @@
     "live-fence",
     "raised-beds"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
    "lean_season": "May-Aug (own crops exhausted)",
    "flood_pattern": "Floods every 2-3 years, Aug-Oct",
    "gauges": [
@@ -3501,6 +3678,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -3569,6 +3749,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -3638,6 +3821,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
    "lean_season": "SS03: Jun-Aug | SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -3700,6 +3886,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
    "lean_season": "Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -3763,6 +3952,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
    "lean_season": "Jun-Aug",
    "flood_pattern": "Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected",
    "gauges": [
@@ -3825,6 +4017,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -3889,6 +4084,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
    "lean_season": "Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -3957,6 +4155,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
    "lean_season": "SS03: Jun-Aug | SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -4019,6 +4220,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -4088,6 +4292,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
    "lean_season": "SS03: Jun-Aug | SS05: Mar-Jul (peak); purchase of sorghum most of the year",
    "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS05: Flooding Jul-Oct",
    "gauges": [
@@ -4155,6 +4362,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -4224,6 +4434,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
    "gauges": [
@@ -4288,6 +4501,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
    "lean_season": "Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -4356,6 +4572,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -4425,6 +4644,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
    "lean_season": "SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar | SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic | SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -4488,6 +4710,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -4552,6 +4777,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
    "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
    "gauges": [
@@ -4621,6 +4849,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
    "lean_season": "SS05: Mar-Jul (peak); purchase of sorghum most of the year | SS03: Jun-Aug",
    "flood_pattern": "SS05: Flooding Jul-Oct | SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected",
    "gauges": [
@@ -4683,6 +4914,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -4752,6 +4986,9 @@
     "weeding",
     "zai"
    ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
    "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
