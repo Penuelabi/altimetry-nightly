@@ -129,6 +129,21 @@ for i, (s, so) in enumerate(zip(starts, src), 1):
     bands.append(obs.rename(f'p{i:02d}'))
 for i, (s, so) in enumerate(zip(starts, src), 1):
     bands.append(normal(s, so).rename(f'n{i:02d}'))
+
+# --- vegetation condition: VCI of the newest MODIS 16-day NDVI composite against the same composite in 2001..last year ---
+MODIS = 'MODIS/061/MOD13Q1'
+modis = ee.ImageCollection(MODIS).select('NDVI')
+m_last = modis.sort('system:time_start', False).first()
+m_date = ee.Date(m_last.get('system:time_start'))
+m_doy = m_date.getRelative('day', 'year').add(1)
+m_year = m_date.get('year')
+hist = (modis.filter(ee.Filter.calendarRange(m_doy, m_doy, 'day_of_year'))
+        .filter(ee.Filter.calendarRange(2001, ee.Number(m_year).subtract(1), 'year')))
+nmin, nmax = hist.min(), hist.max()
+vci = m_last.subtract(nmin).divide(nmax.subtract(nmin).max(300)).multiply(100).clamp(0, 100).rename('vci')
+VCI_DATE = dt.datetime.utcfromtimestamp(m_date.millis().getInfo() / 1000).date()
+note(f'VCI composite: {VCI_DATE} (MODIS MOD13Q1, history 2001..{VCI_DATE.year - 1}, same day of year)')
+bands.append(vci)
 stack = ee.Image.cat(bands)
 
 payam = ee.FeatureCollection(PAYAM)
@@ -187,10 +202,12 @@ df['newest_pentad_start'] = starts[-1].isoformat()
 df['newest_pentad_end'] = pentad_end(starts[-1]).isoformat()
 df['newest_source'] = src[-1]
 df['sources'] = ';'.join(sorted(set(src)))
+df['vci'] = pd.to_numeric(df.get('vci'), errors='coerce').round(0)
+df['vci_date'] = VCI_DATE.isoformat()
 
 out = df[keep + ['rain_30d_mm', 'normal_30d_mm', 'rain_30d_pct_normal', 'rain_last_pentad_mm',
                  'rain_last_pentad_pct_normal', 'dry_pentads_running', 'rainy_season_now',
-                 'newest_pentad_start', 'newest_pentad_end', 'newest_source', 'sources'] + pc + nc]
+                 'newest_pentad_start', 'newest_pentad_end', 'newest_source', 'sources', 'vci', 'vci_date'] + pc + nc]
 out.to_csv(os.path.join(OUT_DIR, 'pentad_rain_payam.csv'), index=False)
 with open(os.path.join(OUT_DIR, 'pentad_rain_meta.json'), 'w') as f:
     json.dump({'generated': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'),

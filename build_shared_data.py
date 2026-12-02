@@ -263,7 +263,9 @@ def build_county(calendar):
             'cal': json.dumps(compact_calendar(calendar, primary), separators=(',', ':')),
             'lean_season': p.get('lean_season', ''), 'flood_pattern': p.get('flood_pattern', ''),
             'gauges': [{'uid': g.station_uid, 'name': g.station_name, 'relation': g.relation,
-                        'confidence': g.confidence, 'km': g.distance_km} for g in gauges.itertuples()],
+                        'confidence': g.confidence, 'km': g.distance_km,
+                        'seasonal_pctile': None if pd.isna(g.seasonal_pctile) else float(g.seasonal_pctile),
+                        'flood_status': g.flood_status, 'last_date': g.last_date} for g in gauges.itertuples()],
         })
     return rows
 
@@ -299,6 +301,7 @@ def build_payam(counties):
             'area_km2': area or None, 'flood_risk_share': share,
             'schools_at_risk': (p or {}).get('schools_risk'), 'health_at_risk': (p or {}).get('health_risk'),
             'buildings_at_risk': (p or {}).get('buildings_risk'), 'roads_at_risk_km': (p or {}).get('roads_risk_km'),
+            'vci': getattr(r, 'vci', None), 'vci_date': getattr(r, 'vci_date', None),
             'rain_30d_mm': r.rain_30d_mm, 'rain_30d_pct_normal': r.rain_30d_pct_normal,
             'rain_last_pentad_mm': r.rain_last_pentad_mm, 'dry_pentads_running': r.dry_pentads_running,
             'rain_newest_pentad_end': r.newest_pentad_end, 'rain_source': r.sources,
@@ -315,16 +318,43 @@ def build_payam(counties):
     # county rain = mean of its payams (not area-weighted; payam sizes in one county are similar enough for a 30-day signal)
     g = df.groupby('county').agg(rain_30d_pct_normal=('rain_30d_pct_normal', 'mean'),
                                  dry_pentads_running=('dry_pentads_running', 'max'),
-                                 rain_newest_pentad_end=('rain_newest_pentad_end', 'first'))
+                                 rain_newest_pentad_end=('rain_newest_pentad_end', 'first'),
+                                 vci=('vci', 'mean'))
     for c in counties:
         if c['county'] in g.index:
             x = g.loc[c['county']]
             c['rain_30d_pct_normal'] = None if pd.isna(x.rain_30d_pct_normal) else round(float(x.rain_30d_pct_normal))
             c['dry_pentads_running'] = int(x.dry_pentads_running)
             c['rain_newest_pentad_end'] = x.rain_newest_pentad_end
+            c['vci'] = None if pd.isna(x.vci) else round(float(x.vci))
     print(f'payam layer: {len(df)} payams, {unmatched} without an exposure-cache match, '
           f'{int(df.flood_hotspot.sum())} flood hotspots')
     return df
+
+
+RIVER_HIGH_PCTILE = 75      # best gauge at or above this percentile of its own season = river high
+RAIN_HIGH_PCT = 120         # 30-day rain at or above this % of normal = local rain high
+STALE_GAUGE_DAYS = 45
+
+
+def flood_type(c):
+    """F river (fluvial), P local rain (pluvial), B both, N neither, '' when it cannot be told.
+    A transparent rule from the county's best gauge (seasonal percentile of its own record) and its 30-day rain
+    against normal. It is a screening label, not the full water-balance classification of the flood simulation."""
+    g = c['gauges'][0] if c.get('gauges') else None
+    pct = g.get('seasonal_pctile') if g else None
+    stale = False
+    if g and g.get('last_date'):
+        try:
+            stale = (pd.Timestamp.utcnow().tz_localize(None) - pd.Timestamp(g['last_date'])).days > STALE_GAUGE_DAYS
+        except Exception:
+            stale = True
+    rain = c.get('rain_30d_pct_normal')
+    if pct is None or stale or rain is None:
+        return '', 'gauge or rain missing or stale'
+    river, wet = pct >= RIVER_HIGH_PCTILE, rain >= RAIN_HIGH_PCT
+    t = 'B' if river and wet else 'F' if river else 'P' if wet else 'N'
+    return t, f'gauge at {pct:.0f}th percentile of its season, 30-day rain {rain:.0f}% of normal'
 
 
 def main():
@@ -342,6 +372,8 @@ def main():
         c['now'] = now_stage(calendar, c['primary_zone'], m)
 
     build_payam(counties)
+    for c in counties:
+        c['flood_type'], c['flood_type_note'] = flood_type(c)
     stamp = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')
     with open(os.path.join(OUT, 'crop_calendar_by_zone.json'), 'w') as f:
         json.dump({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
@@ -364,7 +396,10 @@ def main():
         'lean_season': c['lean_season'], 'primary_zone_name': c['primary_zone_name'],
         'nbs_text': c['nbs_text'], 'cal': c['cal'],
         'rain_30d_pct_normal': c.get('rain_30d_pct_normal'), 'dry_pentads_running': c.get('dry_pentads_running'),
-        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'),
+        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'), 'vci': c.get('vci'),
+        'flood_type': c.get('flood_type'), 'flood_type_note': c.get('flood_type_note'),
+        'gauge_pctile': c['gauges'][0]['seasonal_pctile'] if c['gauges'] else None,
+        'gauge_status': c['gauges'][0]['flood_status'] if c['gauges'] else None,
     } for c in counties])
     flat.to_csv(os.path.join(OUT, 'county_cdrd.csv'), index=False)
 

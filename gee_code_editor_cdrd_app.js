@@ -48,6 +48,8 @@ layers.rain = ui.Map.Layer(paint(payams, 'rain_30d_pct_normal', RAIN_PALETTE, 0,
   'Rain, last 30 days, % of normal (payam)', false, 0.8);
 layers.dry = ui.Map.Layer(paint(payams, 'dry_pentads_running', ['ffffff', 'fee08b', 'f46d43', 'a50026'], 0, 4), {},
   'Running dry pentads (payam, rainy season only)', false, 0.8);
+layers.vci = ui.Map.Layer(paint(payams, 'vci', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], 0, 100), {},
+  'Vegetation condition, VCI (payam, 0 = worst on record, 100 = best)', false, 0.8);
 layers.hot = ui.Map.Layer(paint(payams, 'flood_risk_pctile', ['f7fbff', '6baed6', '08306b'], 0, 100), {},
   'Flood-risk rank (payam, 100 = highest)', false, 0.8);
 layers.flood = ui.Map.Layer(flood, {palette: ['0b3d91']}, 'Maximum flood extent (Sentinel-1)', false, 0.85);
@@ -60,7 +62,7 @@ var map = ui.Map();
 map.setOptions('HYBRID');
 map.setCenter(30.5, 7.2, 6);
 map.style().set('cursor', 'crosshair');
-['risk', 'rain', 'dry', 'hot', 'flood', 'edges', 'payamEdges', 'stations'].forEach(function(k) { map.layers().add(layers[k]); });
+['risk', 'rain', 'dry', 'vci', 'hot', 'flood', 'edges', 'payamEdges', 'stations'].forEach(function(k) { map.layers().add(layers[k]); });
 
 // ---------- 2. side panel ----------
 var panel = ui.Panel({style: {width: '420px', padding: '8px'}});
@@ -73,11 +75,12 @@ var layerSelect = ui.Select({
     {label: 'County risk score', value: 'risk'},
     {label: 'Rain, last 30 days, % of normal', value: 'rain'},
     {label: 'Running dry pentads', value: 'dry'},
+    {label: 'Vegetation condition (VCI)', value: 'vci'},
     {label: 'Flood-risk rank (payam)', value: 'hot'}
   ],
   value: 'risk',
   onChange: function(v) {
-    ['risk', 'rain', 'dry', 'hot'].forEach(function(k) { layers[k].setShown(k === v); });
+    ['risk', 'rain', 'dry', 'vci', 'hot'].forEach(function(k) { layers[k].setShown(k === v); });
     legendBox.clear();
     legendBox.add(legendFor(v));
   },
@@ -91,6 +94,7 @@ function legendFor(k) {
     risk: ['Risk score (2 low, 8 very high)', RISK_PALETTE, '2', '8'],
     rain: ['30-day rain, % of normal', RAIN_PALETTE, '0', '150+'],
     dry: ['Dry pentads in a row', ['ffffff', 'fee08b', 'f46d43', 'a50026'], '0', '4+'],
+    vci: ['Vegetation condition index (VCI)', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], '0 worst', '100 best'],
     hot: ['Flood-risk rank among payams', ['f7fbff', '6baed6', '08306b'], '0', '100']
   }[k];
   var gradient = ee.Image.pixelLonLat().select('longitude');
@@ -173,6 +177,48 @@ function calendarPanel(calJson) {
   return box;
 }
 
+var trendBox = ui.Panel();
+function trendButton(county) {
+  return ui.Button({
+    label: 'Show rainfall trend 1981-2025',
+    onClick: function() { drawTrend(county); },
+    style: {stretch: 'horizontal', margin: '6px 0'}
+  });
+}
+
+// Annual rain (CHIRPS pentads summed per calendar year) for a county, with a straight-line trend and the two-period means.
+function drawTrend(county) {
+  trendBox.clear();
+  trendBox.add(ui.Label('Computing...', {color: '#555'}));
+  var geom = counties.filter(ee.Filter.eq('county', county)).geometry();
+  var chirps = ee.ImageCollection('UCSB-CHG/CHIRPS/PENTAD').select('precipitation');
+  var years = ee.List.sequence(1981, 2025);
+  var fc = ee.FeatureCollection(years.map(function(y) {
+    var start = ee.Date.fromYMD(y, 1, 1);
+    var total = chirps.filterDate(start, start.advance(1, 'year')).sum()
+      .reduceRegion({reducer: ee.Reducer.mean(), geometry: geom, scale: 5566, maxPixels: 1e9, tileScale: 4}).get('precipitation');
+    return ee.Feature(null, {year: y, rain_mm: total});
+  }));
+  var chart = ui.Chart.feature.byFeature(fc, 'year', 'rain_mm').setChartType('ColumnChart').setOptions({
+    title: county + ': annual rain, CHIRPS 1981-2025', legend: {position: 'none'},
+    hAxis: {title: 'Year', format: '####'}, vAxis: {title: 'mm per year'},
+    trendlines: {0: {color: '#b30000', lineWidth: 2, showR2: false}}, colors: ['#4c78a8']
+  });
+  var means = ee.Dictionary({
+    early: ee.Number(fc.filter(ee.Filter.lte('year', 2014)).aggregate_mean('rain_mm')),
+    late: ee.Number(fc.filter(ee.Filter.gte('year', 2015)).aggregate_mean('rain_mm'))
+  });
+  means.evaluate(function(m, err) {
+    trendBox.clear();
+    trendBox.add(chart);
+    if (err || !m) { trendBox.add(line('Could not compute the period means: ' + err, {color: '#b30000'})); return; }
+    var d = m.late - m.early;
+    trendBox.add(line('Mean 1981-2014: ' + fmt(m.early) + ' mm | 2015-2025: ' + fmt(m.late) + ' mm | change ' +
+      (d >= 0 ? '+' : '') + fmt(d) + ' mm (' + (d >= 0 ? '+' : '') + fmt(100 * d / m.early, 1) + '%). ' +
+      'Eleven years is a short window: read it as a signal to watch, not a proven trend.', {fontSize: '11px'}));
+  });
+}
+
 function showCounty(p) {
   resultBox.clear();
   resultBox.add(ui.Label(p.county + ' County, ' + p.state, {fontSize: '16px', fontWeight: 'bold', margin: '8px 0 0 0'}));
@@ -184,6 +230,13 @@ function showCounty(p) {
   resultBox.add(heading('Rain'));
   resultBox.add(line('Last 30 days: ' + fmt(p.rain_30d_pct_normal) + '% of normal | dry pentads running: ' +
     fmt(p.dry_pentads_running) + (p.rain_newest_pentad_end ? ' | to ' + p.rain_newest_pentad_end : '')));
+  var FT = {F: 'River flood (gauge high, local rain not)', P: 'Local rain flood (rain high, gauge not)',
+    B: 'Both river and local rain', N: 'Neither the river nor local rain is high'};
+  if (p.flood_type) { resultBox.add(line('Flood type now: ' + FT[p.flood_type] + ' | ' + p.flood_type_note)); }
+  else if (p.flood_type_note) { resultBox.add(line('Flood type now: not told (' + p.flood_type_note + ')')); }
+  if (p.vci !== undefined && p.vci !== null) { resultBox.add(line('Vegetation condition (VCI): ' + fmt(p.vci) + ' of 100')); }
+  resultBox.add(trendButton(p.county));
+  resultBox.add(trendBox);
   resultBox.add(heading('Crop calendar' + (p.primary_zone_name ? ': ' + p.primary_zone + ' ' + p.primary_zone_name : '')));
   if (p.cal) { resultBox.add(calendarPanel(p.cal)); } else { resultBox.add(line('No FEWS NET livelihood zone for this area.')); }
   if (p.lean_season) { resultBox.add(line('Lean season: ' + p.lean_season)); }

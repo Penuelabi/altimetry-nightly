@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 09:42 UTC",
+ "generated": "2026-12-02 10:01 UTC",
  "n": 79,
  "counties": [
   {
@@ -53,7 +53,10 @@
      "name": "Gulnam km 4574",
      "relation": "local",
      "confidence": "high",
-     "km": 22.2
+     "km": 22.2,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [
@@ -61,7 +64,10 @@
    ],
    "rain_30d_pct_normal": 14,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 14% of normal"
   },
   {
    "county": "Fangak",
@@ -120,7 +126,10 @@
      "name": "Bahr El Zeraf km 4110",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 43.75,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
     }
    ],
    "now": [
@@ -128,7 +137,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 44th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Leer",
@@ -181,7 +193,10 @@
      "name": "White Nile km 4371",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 21.6667,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-12"
     }
    ],
    "now": [
@@ -189,7 +204,10 @@
    ],
    "rain_30d_pct_normal": 4,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 22th percentile of its season, 30-day rain 4% of normal"
   },
   {
    "county": "Ayod",
@@ -248,13 +266,19 @@
      "name": "White Nile km 4336",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 93.2203,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-12"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 8,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "F",
+   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 8% of normal"
   },
   {
    "county": "Twic East",
@@ -313,13 +337,19 @@
      "name": "White Nile, River",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 75.0,
+     "flood_status": "Near 2-yr level (within error)",
+     "last_date": "2026-10-20"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 12,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "F",
+   "flood_type_note": "gauge at 75th percentile of its season, 30-day rain 12% of normal"
   },
   {
    "county": "Guit",
@@ -378,13 +408,19 @@
      "name": "White Nile km 4218",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 100.0,
+     "flood_status": "Above 5-yr level",
+     "last_date": "2026-11-12"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 1,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "F",
+   "flood_type_note": "gauge at 100th percentile of its season, 30-day rain 1% of normal"
   },
   {
    "county": "Mayendit",
@@ -437,13 +473,19 @@
      "name": "Bahr Al Arab Trib 02 km 4435",
      "relation": "local",
      "confidence": "high",
-     "km": 2.3
+     "km": 2.3,
+     "seasonal_pctile": 30.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 3,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 30th percentile of its season, 30-day rain 3% of normal"
   },
   {
    "county": "Rubkona",
@@ -497,13 +539,19 @@
      "name": "Bahr Al Arab km 4333",
      "relation": "upstream",
      "confidence": "high",
-     "km": 14.1
+     "km": 14.1,
+     "seasonal_pctile": 5.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 1,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 5th percentile of its season, 30-day rain 1% of normal"
   },
   {
    "county": "Duk",
@@ -562,13 +610,19 @@
      "name": "White Nile km 4500",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.1
+     "km": 0.1,
+     "seasonal_pctile": 31.6667,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-12"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 17,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 32th percentile of its season, 30-day rain 17% of normal"
   },
   {
    "county": "Canal/Pigi",
@@ -622,13 +676,19 @@
      "name": "White Nile, River",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 66.6667,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-11-08"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 67th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Panyikang",
@@ -681,7 +741,10 @@
      "name": "White Nile, River",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 92.8571,
+     "flood_status": "Above 5-yr level",
+     "last_date": "2026-09-25"
     }
    ],
    "now": [
@@ -692,7 +755,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Aweil South",
@@ -740,13 +806,19 @@
      "name": "Bahr km 4651",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-23"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Awerial",
@@ -805,7 +877,10 @@
      "name": "Nile km 4919",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-13"
     }
    ],
    "now": [
@@ -817,7 +892,10 @@
    ],
    "rain_30d_pct_normal": 7,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 7% of normal"
   },
   {
    "county": "Yirol East",
@@ -881,7 +959,10 @@
      "name": "White Nile km 4716",
      "relation": "upstream",
      "confidence": "high",
-     "km": 21.3
+     "km": 21.3,
+     "seasonal_pctile": 33.3333,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
     }
    ],
    "now": [
@@ -889,7 +970,10 @@
    ],
    "rain_30d_pct_normal": 12,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 12% of normal"
   },
   {
    "county": "Aweil East",
@@ -937,13 +1021,19 @@
      "name": "Lol km 4620",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-05"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Tonj North",
@@ -991,13 +1081,19 @@
      "name": "Unknown, River",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 68.3673,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-11"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 1,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Malakal",
@@ -1041,7 +1137,10 @@
      "name": "Sobat, River",
      "relation": "upstream",
      "confidence": "high",
-     "km": 18.0
+     "km": 18.0,
+     "seasonal_pctile": 58.6207,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-06"
     }
    ],
    "now": [
@@ -1052,7 +1151,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 59th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Tonj East",
@@ -1100,13 +1202,19 @@
      "name": "Bahr Al Arab Trib 02 km 4435",
      "relation": "local",
      "confidence": "high",
-     "km": 9.2
+     "km": 9.2,
+     "seasonal_pctile": 30.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 5,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 30th percentile of its season, 30-day rain 5% of normal"
   },
   {
    "county": "Twic",
@@ -1154,13 +1262,19 @@
      "name": "Lol Trib01 km 4417",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-27"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Fashoda",
@@ -1204,7 +1318,10 @@
      "name": "White Nile km 3905",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 54.5455,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-11-12"
     }
    ],
    "now": [
@@ -1215,7 +1332,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 55th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Akobo",
@@ -1274,13 +1394,19 @@
      "name": "Pipor, River",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-03"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 5,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 5% of normal"
   },
   {
    "county": "Luakpiny/Nasir",
@@ -1328,7 +1454,10 @@
      "name": "Baro km 4388",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-30"
     }
    ],
    "now": [
@@ -1337,7 +1466,10 @@
    ],
    "rain_30d_pct_normal": 6,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 6% of normal"
   },
   {
    "county": "Pibor",
@@ -1401,13 +1533,19 @@
      "name": "Lotilla km 4712",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 24,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 24% of normal"
   },
   {
    "county": "Aweil North",
@@ -1455,13 +1593,19 @@
      "name": "Lol km 4838",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 12.5,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-15"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Nyirol",
@@ -1515,13 +1659,19 @@
      "name": "Fulus km 4165",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Stale (last pass 110 d ago)",
+     "last_date": "2026-08-04"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 5,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Rumbek North",
@@ -1569,13 +1719,19 @@
      "name": "Gulnam km 4574",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 13,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 13% of normal"
   },
   {
    "county": "Uror",
@@ -1629,13 +1785,19 @@
      "name": "Fulus km 4188",
      "relation": "local",
      "confidence": "high",
-     "km": 25.3
+     "km": 25.3,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-26"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 11,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 11% of normal"
   },
   {
    "county": "Renk",
@@ -1679,7 +1841,10 @@
      "name": "White Nile km 3750",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 12.5,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-03"
     }
    ],
    "now": [
@@ -1690,7 +1855,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Longochuk",
@@ -1738,7 +1906,10 @@
      "name": "Baro km 4388",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 43.9
+     "km": 43.9,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-30"
     }
    ],
    "now": [
@@ -1747,7 +1918,10 @@
    ],
    "rain_30d_pct_normal": 5,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 5% of normal"
   },
   {
    "county": "Lafon",
@@ -1811,13 +1985,19 @@
      "name": "Nile km 4826",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 32.9
+     "km": 32.9,
+     "seasonal_pctile": 42.8571,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 42,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 43th percentile of its season, 30-day rain 42% of normal"
   },
   {
    "county": "Abyei Region",
@@ -1861,13 +2041,19 @@
      "name": "Bhar Al Arab km 4390",
      "relation": "downstream",
      "confidence": "high",
-     "km": 15.0
+     "km": 15.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-25"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Bor South",
@@ -1926,13 +2112,19 @@
      "name": "White Nile km 4681",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 37.5,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 11,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 38th percentile of its season, 30-day rain 11% of normal"
   },
   {
    "county": "Maban",
@@ -1976,7 +2168,10 @@
      "name": "R Adar km 3880",
      "relation": "downstream",
      "confidence": "high",
-     "km": 54.8
+     "km": 54.8,
+     "seasonal_pctile": 20.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-30"
     }
    ],
    "now": [
@@ -1987,7 +2182,10 @@
    ],
    "rain_30d_pct_normal": 4,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 20th percentile of its season, 30-day rain 4% of normal"
   },
   {
    "county": "Koch",
@@ -2046,13 +2244,19 @@
      "name": "Bhr Lgzl Trib 03 km 4333",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.5
+     "km": 0.5,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Ulang",
@@ -2100,7 +2304,10 @@
      "name": "Sobat Trib 01 km 4390",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.1
+     "km": 0.1,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-15"
     }
    ],
    "now": [
@@ -2109,7 +2316,10 @@
    ],
    "rain_30d_pct_normal": 4,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 4% of normal"
   },
   {
    "county": "Manyo",
@@ -2153,7 +2363,10 @@
      "name": "White Nile, River",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 93.75,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-10-03"
     }
    ],
    "now": [
@@ -2164,7 +2377,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Melut",
@@ -2208,7 +2424,10 @@
      "name": "R Adar km 3864",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 56.25,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-24"
     }
    ],
    "now": [
@@ -2219,7 +2438,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 56th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Juba",
@@ -2283,7 +2505,10 @@
      "name": "Nile km 5018",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
     }
    ],
    "now": [
@@ -2294,7 +2519,10 @@
    ],
    "rain_30d_pct_normal": 33,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 33% of normal"
   },
   {
    "county": "Kapoeta North",
@@ -2344,13 +2572,19 @@
      "name": "Pibor km 4625",
      "relation": "downstream",
      "confidence": "high",
-     "km": 127.0
+     "km": 127.0,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 68,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 68% of normal"
   },
   {
    "county": "Gogrial West",
@@ -2398,13 +2632,19 @@
      "name": "Lol km 4620",
      "relation": "upstream",
      "confidence": "high",
-     "km": 2.5
+     "km": 2.5,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-05"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Cueibet",
@@ -2463,7 +2703,10 @@
      "name": "Gulnam km 4631",
      "relation": "local",
      "confidence": "high",
-     "km": 25.6
+     "km": 25.6,
+     "seasonal_pctile": 71.4286,
+     "flood_status": "Stale (last pass 307 d ago)",
+     "last_date": "2026-01-19"
     }
    ],
    "now": [
@@ -2475,7 +2718,10 @@
    ],
    "rain_30d_pct_normal": 18,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Gogrial East",
@@ -2523,13 +2769,19 @@
      "name": "Nahr Al Jur km 4456",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-01"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Baliet",
@@ -2582,7 +2834,10 @@
      "name": "Sobat, River",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-03"
     }
    ],
    "now": [
@@ -2593,7 +2848,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Tonj South",
@@ -2652,7 +2910,10 @@
      "name": "Unknown, River",
      "relation": "local",
      "confidence": "high",
-     "km": 30.2
+     "km": 30.2,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-11"
     }
    ],
    "now": [
@@ -2664,7 +2925,10 @@
    ],
    "rain_30d_pct_normal": 8,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Jur River",
@@ -2728,13 +2992,19 @@
      "name": "Jur km 4780",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-23"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 3,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 3% of normal"
   },
   {
    "county": "Abiemnhom",
@@ -2778,7 +3048,10 @@
      "name": "Bhar-al-arab, River",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-28"
     }
    ],
    "now": [
@@ -2789,7 +3062,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Rumbek East",
@@ -2848,13 +3124,19 @@
      "name": "Gulnam km 4669",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 20,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 20% of normal"
   },
   {
    "county": "Mayom",
@@ -2908,13 +3190,19 @@
      "name": "Bhar El Gazal km 4278",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 50.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 1,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 50th percentile of its season, 30-day rain 1% of normal"
   },
   {
    "county": "Pochalla",
@@ -2964,7 +3252,10 @@
      "name": "Baro Trib 01 km 4483",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 14.8
+     "km": 14.8,
+     "seasonal_pctile": 17.8571,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-16"
     }
    ],
    "now": [
@@ -2976,7 +3267,10 @@
    ],
    "rain_30d_pct_normal": 9,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 18th percentile of its season, 30-day rain 9% of normal"
   },
   {
    "county": "Aweil Centre",
@@ -3035,7 +3329,10 @@
      "name": "Chel km 4862",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-13"
     }
    ],
    "now": [
@@ -3047,7 +3344,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Aweil West",
@@ -3106,13 +3406,19 @@
      "name": "Wadi Boro, River",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-30"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Terekeka",
@@ -3176,7 +3482,10 @@
      "name": "White Nile, River",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 50.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-25"
     }
    ],
    "now": [
@@ -3188,7 +3497,10 @@
    ],
    "rain_30d_pct_normal": 15,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Rumbek Centre",
@@ -3247,13 +3559,19 @@
      "name": "Gulnam km 4631",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 71.4286,
+     "flood_status": "Stale (last pass 307 d ago)",
+     "last_date": "2026-01-19"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 16,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Yirol West",
@@ -3312,7 +3630,10 @@
      "name": "Yei km 4546",
      "relation": "local",
      "confidence": "high",
-     "km": 43.7
+     "km": 43.7,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
     }
    ],
    "now": [
@@ -3324,7 +3645,10 @@
    ],
    "rain_30d_pct_normal": 17,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 17% of normal"
   },
   {
    "county": "Kapoeta East",
@@ -3374,13 +3698,19 @@
      "name": "Pibor km 4625",
      "relation": "downstream",
      "confidence": "high",
-     "km": 150.9
+     "km": 150.9,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 102,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 102% of normal"
   },
   {
    "county": "Mvolo",
@@ -3434,7 +3764,10 @@
      "name": "Gulnam km 4669",
      "relation": "local",
      "confidence": "high",
-     "km": 52.8
+     "km": 52.8,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
     }
    ],
    "now": [
@@ -3446,7 +3779,10 @@
    ],
    "rain_30d_pct_normal": 15,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 15% of normal"
   },
   {
    "county": "Maiwut",
@@ -3494,7 +3830,10 @@
      "name": "Baro km 4450",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 7.2
+     "km": 7.2,
+     "seasonal_pctile": 10.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-01"
     }
    ],
    "now": [
@@ -3503,7 +3842,10 @@
    ],
    "rain_30d_pct_normal": 3,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 10th percentile of its season, 30-day rain 3% of normal"
   },
   {
    "county": "Mundri West",
@@ -3562,7 +3904,10 @@
      "name": "Yei km 4779",
      "relation": "local",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 7.6923,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-16"
     }
    ],
    "now": [
@@ -3575,7 +3920,10 @@
    ],
    "rain_30d_pct_normal": 24,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 24% of normal"
   },
   {
    "county": "Pariang",
@@ -3619,7 +3967,10 @@
      "name": "Bahr Al Arab km 4263",
      "relation": "upstream",
      "confidence": "high",
-     "km": 17.2
+     "km": 17.2,
+     "seasonal_pctile": 18.9655,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
     }
    ],
    "now": [
@@ -3630,7 +3981,10 @@
    ],
    "rain_30d_pct_normal": 0,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 0% of normal"
   },
   {
    "county": "Wulu",
@@ -3689,7 +4043,10 @@
      "name": "Unknown, River",
      "relation": "local",
      "confidence": "high",
-     "km": 7.0
+     "km": 7.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-11"
     }
    ],
    "now": [
@@ -3701,7 +4058,10 @@
    ],
    "rain_30d_pct_normal": 20,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Mundri East",
@@ -3760,7 +4120,10 @@
      "name": "Yei km 4848",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
     }
    ],
    "now": [
@@ -3773,7 +4136,10 @@
    ],
    "rain_30d_pct_normal": 26,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Magwi",
@@ -3832,7 +4198,10 @@
      "name": "Nile km 5018",
      "relation": "downstream",
      "confidence": "high",
-     "km": 18.6
+     "km": 18.6,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
     }
    ],
    "now": [
@@ -3843,7 +4212,10 @@
    ],
    "rain_30d_pct_normal": 48,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 48% of normal"
   },
   {
    "county": "Wau",
@@ -3897,7 +4269,10 @@
      "name": "Jur km 4808",
      "relation": "upstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 10.3448,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-19"
     }
    ],
    "now": [
@@ -3909,7 +4284,10 @@
    ],
    "rain_30d_pct_normal": 4,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 10th percentile of its season, 30-day rain 4% of normal"
   },
   {
    "county": "Torit",
@@ -3963,7 +4341,10 @@
      "name": "White Nile km 4934",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 53.2
+     "km": 53.2,
+     "seasonal_pctile": 65.3061,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-11-12"
     }
    ],
    "now": [
@@ -3974,7 +4355,10 @@
    ],
    "rain_30d_pct_normal": 43,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 65th percentile of its season, 30-day rain 43% of normal"
   },
   {
    "county": "Yei",
@@ -4028,7 +4412,10 @@
      "name": "Yei km 4848",
      "relation": "local",
      "confidence": "high",
-     "km": 35.3
+     "km": 35.3,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
     }
    ],
    "now": [
@@ -4041,7 +4428,10 @@
    ],
    "rain_30d_pct_normal": 38,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Raja",
@@ -4095,7 +4485,10 @@
      "name": "Wadi Boro, River",
      "relation": "downstream",
      "confidence": "high",
-     "km": 6.9
+     "km": 6.9,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-02"
     }
    ],
    "now": [
@@ -4107,7 +4500,10 @@
    ],
    "rain_30d_pct_normal": 1,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Ikotos",
@@ -4166,7 +4562,10 @@
      "name": "Pager km 5350",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 65.9
+     "km": 65.9,
+     "seasonal_pctile": 7.1429,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
     }
    ],
    "now": [
@@ -4177,7 +4576,10 @@
    ],
    "rain_30d_pct_normal": 77,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 77% of normal"
   },
   {
    "county": "Lainya",
@@ -4231,7 +4633,10 @@
      "name": "Yei km 4848",
      "relation": "local",
      "confidence": "high",
-     "km": 33.0
+     "km": 33.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
     }
    ],
    "now": [
@@ -4244,7 +4649,10 @@
    ],
    "rain_30d_pct_normal": 37,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Budi",
@@ -4303,7 +4711,10 @@
      "name": "Pager km 5350",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 88.0
+     "km": 88.0,
+     "seasonal_pctile": 7.1429,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
     }
    ],
    "now": [
@@ -4314,7 +4725,10 @@
    ],
    "rain_30d_pct_normal": 102,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 102% of normal"
   },
   {
    "county": "Ibba",
@@ -4373,7 +4787,10 @@
      "name": "Ibba km 4410",
      "relation": "local",
      "confidence": "high",
-     "km": 70.0
+     "km": 70.0,
+     "seasonal_pctile": 4.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
     }
    ],
    "now": [
@@ -4386,7 +4803,10 @@
    ],
    "rain_30d_pct_normal": 19,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 4th percentile of its season, 30-day rain 19% of normal"
   },
   {
    "county": "Maridi",
@@ -4445,7 +4865,10 @@
      "name": "Yei km 4848",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 40.5
+     "km": 40.5,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
     }
    ],
    "now": [
@@ -4458,7 +4881,10 @@
    ],
    "rain_30d_pct_normal": 25,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Nagero",
@@ -4512,7 +4938,10 @@
      "name": "Jur km 4964",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 7.5
+     "km": 7.5,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
     }
    ],
    "now": [
@@ -4524,7 +4953,10 @@
    ],
    "rain_30d_pct_normal": 12,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 12% of normal"
   },
   {
    "county": "Yambio",
@@ -4583,7 +5015,10 @@
      "name": "Ibba km 4410",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 21.3
+     "km": 21.3,
+     "seasonal_pctile": 4.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
     }
    ],
    "now": [
@@ -4596,7 +5031,10 @@
    ],
    "rain_30d_pct_normal": 21,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 4th percentile of its season, 30-day rain 21% of normal"
   },
   {
    "county": "Tambura",
@@ -4655,7 +5093,10 @@
      "name": "Jur km 4973",
      "relation": "downstream",
      "confidence": "high",
-     "km": 0.0
+     "km": 0.0,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
     }
    ],
    "now": [
@@ -4667,7 +5108,10 @@
    ],
    "rain_30d_pct_normal": 18,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 18% of normal"
   },
   {
    "county": "Kajo-keji",
@@ -4721,7 +5165,10 @@
      "name": "Nile km 5018",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 0.3
+     "km": 0.3,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
     }
    ],
    "now": [
@@ -4734,7 +5181,10 @@
    ],
    "rain_30d_pct_normal": 38,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 38% of normal"
   },
   {
    "county": "Morobo",
@@ -4788,7 +5238,10 @@
      "name": "Nile km 5018",
      "relation": "audit-override",
      "confidence": "medium",
-     "km": 65.6
+     "km": 65.6,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
     }
    ],
    "now": [
@@ -4801,7 +5254,10 @@
    ],
    "rain_30d_pct_normal": 37,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 37% of normal"
   },
   {
    "county": "Kapoeta South",
@@ -4860,13 +5316,19 @@
      "name": "Pager km 5355",
      "relation": "nearest",
      "confidence": "indicative",
-     "km": 133.7
+     "km": 133.7,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-29"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": 94,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Ezo",
@@ -4925,7 +5387,10 @@
      "name": "Jur km 4964",
      "relation": "downstream",
      "confidence": "high",
-     "km": 0.3
+     "km": 0.3,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
     }
    ],
    "now": [
@@ -4938,7 +5403,10 @@
    ],
    "rain_30d_pct_normal": 20,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 20% of normal"
   },
   {
    "county": "Nzara",
@@ -4997,7 +5465,10 @@
      "name": "Jur km 4973",
      "relation": "downstream",
      "confidence": "high",
-     "km": 23.4
+     "km": 23.4,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
     }
    ],
    "now": [
@@ -5010,7 +5481,10 @@
    ],
    "rain_30d_pct_normal": 26,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-11-20"
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": null,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 26% of normal"
   }
  ]
 }
