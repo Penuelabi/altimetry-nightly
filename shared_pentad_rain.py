@@ -79,7 +79,7 @@ def prev_pentad(s):
 
 
 def last_date(coll):
-    t = ee.Date(coll.aggregate_max('system:time_start')).getInfo()
+    t = coll.aggregate_max('system:time_start').getInfo()
     return dt.datetime.utcfromtimestamp(t / 1000).date()
 
 
