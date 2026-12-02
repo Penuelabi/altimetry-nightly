@@ -1,20 +1,27 @@
 name: GEE test - flood exposure sources (manual, no repo writes)
+# TEMPORARY on branch shared-cdrd-data: runs the shared county/payam chain so it can be tested before merge.
+# The main-branch version of this file is restored before merge.
 on:
   workflow_dispatch:
     inputs:
       counties:
-        description: 'Comma-separated county names to limit the test to (blank = all 79)'
+        description: 'Comma-separated county names to limit the pentad step to (blank = all 79)'
         required: false
         default: ''
+      publish:
+        description: 'Export the GEE assets (yes) or only check them (no)'
+        required: false
+        default: 'no'
+permissions:
+  contents: write
 jobs:
   test:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     env:
       GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
-      GEE_TEST_OUT_DIR: ${{ github.workspace }}/gee_test_out
       PENTAD_COUNTIES: ${{ github.event.inputs.counties }}
-      PENTAD_OUT_DIR: ${{ github.workspace }}/gee_test_out
+      PUBLISH_DRY: ${{ github.event.inputs.publish == 'yes' && '0' || '1' }}
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v7
@@ -23,11 +30,12 @@ jobs:
           python-version: '3.12'
       - run: pip install earthengine-api pandas
       - run: python shared_pentad_rain.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: gee-test-exposure-sources
-          path: gee_test_out/
-# This workflow only uploads a run artifact for download -- it never commits anything to the repository,
-# never emails, and never posts to Facebook/LinkedIn. gee_test_exposure_sources.py does not touch
-# data/exposure_cache.json or any file the live app reads.
+      - run: python build_shared_data.py
+      - run: python publish_shared_gee.py
+      - name: Commit shared/ to this branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add shared
+          git diff --cached --quiet || git commit -m "Shared data rebuild [skip ci]"
+          git push
