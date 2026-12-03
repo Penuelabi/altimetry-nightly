@@ -281,14 +281,16 @@ app.get('/api/shared/county', auth(), async c => {
   return hit ? c.json({ generated: all.generated, county: hit }) : c.json({ error: 'county not found' }, 404);
 });
 app.get('/api/shared/payam', auth(), async c => {
-  const cq = normName(c.req.query('county') ?? ''), pq = normName(c.req.query('payam') ?? '');
+  const cq = normName(c.req.query('county') ?? ''), pq = normName(c.req.query('payam') ?? ''), code = (c.req.query('pcode') ?? '').trim();
   const rows = await sharedPayams() as unknown as SharedPayam[];
-  if (!pq) return c.json({ payams: rows.filter(r => !cq || normName(r.county) === cq).map(r => ({ county: r.county, payam: r.payam })) });
-  const hit = rows.find(r => normName(r.payam) === pq && (!cq || normName(r.county) === cq));
-  if (!hit) return c.json({ error: 'payam not found' }, 404);
+  if (!pq && !code) return c.json({ payams: rows.filter(r => !cq || normName(r.county) === cq).map(r => ({ county: r.county, payam: r.payam })) });
+  // The app and the shared table name some payams differently (Juba / Juba Town): the payam code first, then the name.
+  const hit = rows.find(r => code && r.pcode === code) ?? rows.find(r => normName(r.payam) === pq && (!cq || normName(r.county) === cq)) ?? null;
   const all = await sharedFile<{ generated: string; counties: SharedCounty[] }>('county_cdrd.json');
-  const cty = all.counties.find(x => normName(x.county) === normName(hit.county)) ?? null;
+  const cty = all.counties.find(x => normName(x.county) === normName(hit ? hit.county : (c.req.query('county') ?? ''))) ?? null;
+  if (!hit && !cty) return c.json({ error: 'payam not found' }, 404);
   const FT: Record<string, string> = { F: 'river flood', P: 'local rain flood', B: 'river and local rain', N: 'neither high' };
+  // payam is null when only the county is known: the app then shows the county part alone.
   return c.json({ payam: hit, county: cty ? { ...cty, flood_type_label: cty.flood_type ? FT[cty.flood_type] : undefined } : null, generated: all.generated });
 });
 app.get('/api/shared/calendar', auth(), async c => {

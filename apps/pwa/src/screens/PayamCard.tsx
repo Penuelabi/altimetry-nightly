@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
-import { PRACTICES, countyPractices, type SharedCounty, type SharedPayam } from '@abuk/core';
+import { PRACTICES, countyPractices, whereIs, type SharedCounty, type SharedPayam } from '@abuk/core';
 import { api, explain } from '../api';
 import { usePlace } from '../net';
 
-interface Reply { payam: SharedPayam; county: SharedCounty | null; generated: string }
+interface Reply { payam: SharedPayam | null; county: SharedCounty | null; generated: string }
 const KEY = (p: string) => `abuk.shared.payam.${p}`;
 const n0 = (v: number | null | undefined) => (v == null ? '—' : String(Math.round(v)));
 
@@ -19,22 +19,26 @@ export function PayamCard() {
     let live = true;
     setErr(''); setCached(false);
     try { const c = localStorage.getItem(KEY(place.payam)); setR(c ? JSON.parse(c) as Reply : null); } catch { setR(null); }
-    api<Reply>(`/api/shared/payam?county=${encodeURIComponent(place.county)}&payam=${encodeURIComponent(place.payam)}`)
+    api<Reply>(`/api/shared/payam?county=${encodeURIComponent(place.county)}&payam=${encodeURIComponent(place.payam)}&pcode=${encodeURIComponent(whereIs(place.lat, place.lon)?.pcode ?? '')}`)
       .then(x => { if (!live) return; setR(x); try { localStorage.setItem(KEY(place.payam), JSON.stringify(x)); } catch { /* storage full or off */ } })
       .catch(e => { if (!live) return; setErr(explain(e)); setCached(true); });
     return () => { live = false; };
   }, [place.county, place.payam]);
 
   const box = { border: '1px solid var(--color-divider)', borderRadius: 10, padding: '10px 12px', margin: '0 0 4px 0' } as const;
-  if (!r) return <div style={box}><div className="kick sm">{place.payam} · shared risk data</div><p className="body" style={{ fontSize: 12.5, margin: '6px 0 0' }}>{err || 'Loading…'}</p></div>;
+  // Nothing to show yet (loading, offline with no saved copy, server not set up): stay out of the way.
+  if (!r) return err ? null : <div style={box}><div className="kick sm">Shared risk data</div><p className="body" style={{ fontSize: 12.5, margin: '6px 0 0' }}>Loading…</p></div>;
 
   const p = r.payam, c = r.county;
-  const dry = p.dry_pentads_running ?? 0;
+  if (!p && !c) return null;
+  const dry = p?.dry_pentads_running ?? 0;
   const practices = c ? countyPractices(c, PRACTICES).map(id => PRACTICES.find(x => x.id === id)?.label).filter(Boolean) : [];
   const row = (k: string, v: string) => <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5, padding: '2px 0' }}><span style={{ color: 'var(--color-neutral-700)' }}>{k}</span><span className="num">{v}</span></div>;
   return (
     <div style={box}>
-      <div className="kick sm">{p.payam}, {p.county} · shared risk data</div>
+      <div className="kick sm">{p ? `${p.payam}, ${p.county}` : `${c?.county} county`} · shared risk data</div>
+      {!p && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>No payam-level figures for {place.payam}; showing the county.</p>}
+      {p && <>
       {p.flood_hotspot && <p className="body" style={{ fontSize: 12.5, margin: '6px 0 2px', fontWeight: 600 }}>Flood hotspot: this payam is in the top fifth for flood risk.</p>}
       {row('Flood-risk rank (100 = highest)', n0(p.flood_risk_pctile))}
       {row('Area at flood risk', p.flood_risk_share == null ? '—' : `${Math.round(100 * p.flood_risk_share)}%`)}
@@ -42,12 +46,13 @@ export function PayamCard() {
       {row('Rain, last 30 days', p.rain_30d_mm == null ? '—' : `${n0(p.rain_30d_mm)} mm (${n0(p.rain_30d_pct_normal)}% of normal)`)}
       {row('Dry pentads in a row', dry ? `${dry} (${dry * 5} days)` : 'none')}
       {row('Vegetation condition (0–100)', n0(p.vci))}
+      </>}
       {c && row('County risk', `${c.risk_class} (rank ${c.risk_rank} of 79)`)}
       {c?.flood_type_label && row('Flood type now', c.flood_type_label)}
       {c && c.now.length > 0 && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>On the zone calendar now: {c.now.join(', ')}.</p>}
       {practices.length > 0 && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>Practices to promote here: {practices.join(', ')}. See Guide › Farming.</p>}
       <p style={{ fontSize: 10.5, color: 'var(--color-neutral-700)', margin: '6px 0 0' }}>
-        Rain to {p.rain_newest_pentad_end ?? '—'} ({p.rain_source ?? '—'}); data built {r.generated}. Risk class, vulnerability and coping are the county's, not the payam's.
+        {p ? `Rain to ${p.rain_newest_pentad_end ?? '—'} (${p.rain_source ?? '—'}); ` : ''}data built {r.generated}. Risk class, vulnerability and coping are the county's, not the payam's.
         {cached && err ? ` Offline: showing the last copy saved on this phone.` : ''}
       </p>
     </div>

@@ -16,5 +16,7 @@ describe('sharedPayams', () => {
     expect(rows.every(x => x.flood_risk_pctile === null || typeof x.flood_risk_pctile === 'number')).toBe(true);
     expect(rows.some(x => x.flood_hotspot === true)).toBe(true);
     expect(rows.some(x => x.nbs.length > 0)).toBe(true);
+    // the app calls this payam "Juba"; the shared table says "Juba Town": the payam code is what joins them
+    expect(rows.find(x => x.pcode === 'SS010105')?.payam).toBe('Juba Town');
   });
 });
