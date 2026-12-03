@@ -1,0 +1,25 @@
+row,kind,site,months,stage,label,counties,note,source,source_ref
+Tree nursery (moringa; desert date; tamarind),tree,rainfed,1-3,Nursery,,Awerial,,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Plant out trees and moringa beds,tree,rainfed,5-7,Plant,,Awerial,,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Roselle (karkade),crop,rainfed,5-6,Sow,,Awerial,,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Roselle (karkade),crop,rainfed,10-12,Harvest,,Awerial,Harvest and dry the calyces,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Moringa leaf,tree,any,1-12,Harvest,,Awerial,Water the beds in the dry season,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Desert date (lalob) fruit and oil,tree,rainfed,2-5,Harvest,,Awerial,Collect fruit; crack and press,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Fire breaks around trees,activity,any,10-12,Work,,Awerial,,Agribusiness & Extension Guide - Awerial County,6B.8 Calendar
+Watermelon (flood recession),crop,recession,11-12,Sow,,Awerial,Plant as the flood water drops; Nile and Alel I payams,Agribusiness & Extension Guide - Awerial County,4.9 Practice notes
+Sweet potato vine plot,activity,irrigated,1-4,Work,,Awerial,Keep vines alive near water; water once or twice a week,Agribusiness & Extension Guide - Awerial County,4.9 Practice notes
+Dry-season vegetables (irrigated),crop,irrigated,11,Sow,,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Dry-season vegetables (irrigated),crop,irrigated,12-2,Grow,,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Dry-season vegetables (irrigated),crop,irrigated,3,Harvest,,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,1,Hazard,Heat; fire,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,2,Hazard,Heat; fire; late onset,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,3,Hazard,False start,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,4,Hazard,Dry spell,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,5,Hazard,Dry spell; pests,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,6,Hazard,Dry spell,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,7,Hazard,Heavy rain at harvest,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,8,Hazard,Floods,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,9,Hazard,Floods; waterlogging,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,10,Hazard,Floods,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,11,Hazard,Early cessation,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar
+Main hazards,hazard,any,12,Hazard,Fire,Juba;Torit;Yambio,,Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio,Hazards across the calendar

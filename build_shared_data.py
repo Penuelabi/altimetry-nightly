@@ -118,6 +118,11 @@ def key(s):
     return re.sub(r'[^a-z0-9]', '', str(s).lower())
 
 
+ROW_RENAME = {'Cow peas': 'Cowpeas'}
+NON_CROP = {'Agricultural labor peak', 'Wild foods'}
+CROP_STAGES = {'Land prep', 'Sowing', 'Weeding', 'Harvest/Thresh.', 'Green Cons.'}
+
+
 def build_calendar():
     d = read('shared/source/livelihood_calendars_parsed.csv').fillna('')
     d['m'] = d['month'].map({m: i for i, m in enumerate(MONTHS)})
@@ -125,12 +130,16 @@ def build_calendar():
     bad = d[d['m'].isna() | d['h'].isna()]
     if len(bad):
         sys.exit(f'{len(bad)} calendar rows have an unknown month or half')
+    # Same crop spelled two ways in the source file; rows FEWS NET marks with stages that are not crops.
+    d['row'] = d['row'].replace(ROW_RENAME)
     out = {}
     for (zone, name), g in d.groupby(['zone', 'zone_name']):
         z = {'name': name, 'seasonal': {}, 'consumption': {}}
         for (cal, row), r in g.groupby(['calendar', 'row']):
             cells = sorted({(int(a), int(b), s) for a, b, s in zip(r['m'], r['h'], r['stage_or_source'])})
             z[cal][row] = [list(c) for c in cells]
+        z['kinds'] = {row: ('crop' if row not in NON_CROP and any(c[2] in CROP_STAGES for c in cells) else 'event')
+                      for row, cells in z['seasonal'].items()}
         out[zone] = z
     return out
 
@@ -376,6 +385,56 @@ def json_safe(o):
     return o
 
 
+# Rows from the project's own guides that FEWS NET does not carry (other crops, trees, field work, hazards).
+# A row covers the counties its source covers. It is extended to a whole livelihood zone only when that is certain:
+# the source county lies at least ZONE_CERTAIN_SHARE in one zone, the row is rain-fed (not flood recession, riverside
+# or irrigated, which depend on the site), it is not a hazard row, and FEWS NET has no row for that crop in the zone.
+ZONE_CERTAIN_SHARE = 0.75
+
+
+def month_list(spec):
+    a, _, b = str(spec).partition('-')
+    a, b = int(a), int(b or a)
+    return [(m - 1) % 12 for m in (range(a, b + 1) if b >= a else list(range(a, 13)) + list(range(1, b + 1)))]
+
+
+def build_extra(calendar, counties):
+    src = read('shared/source/extra_calendar.csv').fillna('')
+    ranks = read('shared/source/crop_climate_rank.csv').fillna('')
+    zones_of = {key(c['county']): c['zones'] for c in counties}
+    rows = []
+    merged = {}
+    for r in src.itertuples():
+        k = (r.row, r.counties, r.source)
+        e = merged.setdefault(k, {'row': r.row, 'kind': r.kind, 'site': r.site, 'counties': [c.strip() for c in r.counties.split(';') if c.strip()],
+                                  'notes': [], 'source': r.source, 'source_ref': r.source_ref, 'segments': []})
+        e['segments'].append({'months': month_list(r.months), 'stage': r.stage, 'label': r.label})
+        if r.note and r.note not in e['notes']:
+            e['notes'].append(r.note)
+    extended = []
+    for e in merged.values():
+        zones = set()
+        if e['site'] == 'rainfed' and e['kind'] != 'hazard':
+            for c in e['counties']:
+                zs = zones_of.get(key(c), [])
+                if zs and zs[0]['share'] >= ZONE_CERTAIN_SHARE:
+                    z = zs[0]['code']
+                    fews_rows = ' '.join(calendar.get(z, {}).get('seasonal', {}).keys()).lower()
+                    first_word = e['row'].split(' (')[0].split()[0].lower()
+                    if first_word not in fews_rows:
+                        zones.add(z)
+        e['zones'] = sorted(zones)
+        e['note'] = '; '.join(e.pop('notes'))
+        if zones:
+            extended.append(f"{e['row']} -> {', '.join(sorted(zones))}")
+        rows.append(e)
+    rank = {}
+    for r in ranks.itertuples():
+        rank.setdefault(r.county, []).append({'crop': r.crop, 'pressure': float(r.pressure), 'threat': r.threat, 'group': r.group, 'advice': r.advice, 'source': r.source})
+    return {'rule': f'A row covers its source counties; it extends to a whole livelihood zone only when the source county is at least {int(ZONE_CERTAIN_SHARE*100)}% in that zone, the row is rain-fed, not a hazard, and FEWS NET has no row for that crop there.',
+            'rows': rows, 'climate_rank': rank}, extended
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     calendar = build_calendar()
@@ -393,10 +452,13 @@ def main():
     build_payam(counties)
     for c in counties:
         c['flood_type'], c['flood_type_note'] = flood_type(c)
+    extra, extended = build_extra(calendar, counties)
     stamp = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')
     with open(os.path.join(OUT, 'crop_calendar_by_zone.json'), 'w') as f:
         json.dump(json_safe({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
                    'cell': '[month index 0=Jan, half 1|2, stage or food source]', 'zones': calendar}), f, indent=1, allow_nan=False)
+    with open(os.path.join(OUT, 'extra_calendar.json'), 'w') as f:
+        json.dump(json_safe(extra), f, indent=1, allow_nan=False)
     with open(os.path.join(OUT, 'nbs_practices.json'), 'w') as f:
         json.dump(json_safe({'gcf_result_areas': GCF, 'hazards': NBS,
                    'practice_ids': 'match PRACTICES in packages/core/src/practice.ts (Abuk app)'}), f, indent=1, allow_nan=False)
@@ -426,6 +488,7 @@ def main():
     print('risk classes:', flat['risk_class'].value_counts().to_dict())
     print('counties without a livelihood zone:', missing_zone or 'none')
     print('zones used but missing a calendar:', unknown_zone or 'none')
+    print(f"extra calendar: {len(extra['rows'])} rows; extended to a whole zone: {extended or 'none (no row met the certainty rule)'}")
     print('counties without a gauge:', [c['county'] for c in counties if not c['gauges']] or 'none')
 
 

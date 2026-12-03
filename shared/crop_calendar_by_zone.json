@@ -2101,6 +2101,29 @@
       "Own prod."
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cassava": "crop",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Fishing (along the river)": "event",
+    "Fishing (seasonal streams)": "event",
+    "Groundnuts": "crop",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Livestock sales peak": "event",
+    "Long Sorghum": "crop",
+    "Maize": "crop",
+    "Mangoes and oranges": "crop",
+    "Medium Sorghum": "crop",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Short Sorghum": "crop"
    }
   },
   "SS02": {
@@ -2304,7 +2327,7 @@
       ""
      ]
     ],
-    "Cow peas": [
+    "Cowpeas": [
      [
       2,
       1,
@@ -3965,6 +3988,26 @@
       "Own production"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cassava": "crop",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Cowpeas": "crop",
+    "Festival season": "event",
+    "Fishing": "event",
+    "Goat sales peak": "event",
+    "Green grams": "crop",
+    "Groundnuts": "crop",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Millet": "crop",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop"
    }
   },
   "SS03": {
@@ -5709,6 +5752,27 @@
       "Own production"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cassava": "crop",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Fishing (Along the Nile)": "event",
+    "Fishing (Streams)": "event",
+    "Groundnuts": "crop",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Livestock sales peak": "event",
+    "Long Sorghum": "crop",
+    "Maize": "crop",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Short/medium Sorghum": "crop"
    }
   },
   "SS04": {
@@ -7631,6 +7695,29 @@
       "Own production"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cassava": "crop",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Cowpeas": "crop",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Fishing": "event",
+    "Goat sales peak": "event",
+    "Groundnuts": "crop",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Okra": "crop",
+    "Petty trade": "event",
+    "Pumpkin": "crop",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop",
+    "Sweet potatoes": "crop"
    }
   },
   "SS05": {
@@ -9326,6 +9413,24 @@
       "Market purchase"
      ]
     ]
+   },
+   "kinds": {
+    "Camel/cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Firewood/charcoal peak sales": "event",
+    "Goat sales peak": "event",
+    "Herding/artisanal mining": "event",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Hunting": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Livestock migration": "event",
+    "Rainy season": "event",
+    "Sorghum": "crop",
+    "Vegetables": "crop",
+    "Wild food sales": "event"
    }
   },
   "SS06": {
@@ -10902,6 +11007,24 @@
       "Own production"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Bush product sales": "event",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Goat sales peak": "event",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Millet": "crop",
+    "Petty trade": "event",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop",
+    "Vegetables": "crop"
    }
   },
   "SS07": {
@@ -12615,6 +12738,25 @@
       "Own prod."
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Fishing": "event",
+    "Goat sales peak": "event",
+    "Groundnuts": "crop",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Maize": "crop",
+    "Mango Fruits": "crop",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop",
+    "Wild foods": "event"
    }
   },
   "SS08": {
@@ -14430,6 +14572,26 @@
       "Gathering"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Beer sales": "event",
+    "Conflicts /cattle raiding": "event",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Flood": "event",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lambing /kidding/calving": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Livestock sales peak": "event",
+    "Maize": "crop",
+    "Milking": "event",
+    "Petty trade": "event",
+    "Rainy season": "event",
+    "Sorghum": "crop",
+    "Vegetable": "crop"
    }
   },
   "SS09": {
@@ -16052,6 +16214,25 @@
       "Gathering"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Goat sales peak": "event",
+    "Groundnuts": "crop",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Maize": "crop",
+    "Mango Fruits": "crop",
+    "Rainy season": "event",
+    "Sale of bush products": "event",
+    "Sale of local beer": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop"
    }
   },
   "SS10": {
@@ -17939,6 +18120,25 @@
       "Gathering"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Beans": "crop",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Fishing": "event",
+    "Flood recess-maize": "crop",
+    "Goat sales peak": "event",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Maize": "crop",
+    "Petty trade": "event",
+    "Rainy season": "event",
+    "Vegetables": "crop"
    }
   },
   "SS11": {
@@ -19886,6 +20086,26 @@
       "Gathering"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Beans": "crop",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Fishing": "event",
+    "Goat sales peak": "event",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Maize": "crop",
+    "Petty trade": "event",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop",
+    "Vegetables": "crop"
    }
   },
   "SS12": {
@@ -21712,6 +21932,24 @@
       "Own prod"
      ]
     ]
+   },
+   "kinds": {
+    "Agricultural labor peak": "event",
+    "Cattle milk peak": "event",
+    "Cattle sales peak": "event",
+    "Festival season": "event",
+    "Firewood sales": "event",
+    "Goat sales peak": "event",
+    "High staple prices": "event",
+    "Human diseases": "event",
+    "Lean season": "event",
+    "Livestock diseases": "event",
+    "Maize": "crop",
+    "Okra": "crop",
+    "Rainy season": "event",
+    "Sesame": "crop",
+    "Sorghum": "crop",
+    "Vegetables": "crop"
    }
   }
  }

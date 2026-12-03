@@ -1,0 +1,462 @@
+{
+ "rule": "A row covers its source counties; it extends to a whole livelihood zone only when the source county is at least 75% in that zone, the row is rain-fed, not a hazard, and FEWS NET has no row for that crop there.",
+ "rows": [
+  {
+   "row": "Tree nursery (moringa; desert date; tamarind)",
+   "kind": "tree",
+   "site": "rainfed",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "6B.8 Calendar",
+   "segments": [
+    {
+     "months": [
+      0,
+      1,
+      2
+     ],
+     "stage": "Nursery",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": ""
+  },
+  {
+   "row": "Plant out trees and moringa beds",
+   "kind": "tree",
+   "site": "rainfed",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "6B.8 Calendar",
+   "segments": [
+    {
+     "months": [
+      4,
+      5,
+      6
+     ],
+     "stage": "Plant",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": ""
+  },
+  {
+   "row": "Roselle (karkade)",
+   "kind": "crop",
+   "site": "rainfed",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "6B.8 Calendar",
+   "segments": [
+    {
+     "months": [
+      4,
+      5
+     ],
+     "stage": "Sow",
+     "label": ""
+    },
+    {
+     "months": [
+      9,
+      10,
+      11
+     ],
+     "stage": "Harvest",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": "Harvest and dry the calyces"
+  },
+  {
+   "row": "Moringa leaf",
+   "kind": "tree",
+   "site": "any",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "6B.8 Calendar",
+   "segments": [
+    {
+     "months": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "stage": "Harvest",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": "Water the beds in the dry season"
+  },
+  {
+   "row": "Desert date (lalob) fruit and oil",
+   "kind": "tree",
+   "site": "rainfed",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "6B.8 Calendar",
+   "segments": [
+    {
+     "months": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "stage": "Harvest",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": "Collect fruit; crack and press"
+  },
+  {
+   "row": "Fire breaks around trees",
+   "kind": "activity",
+   "site": "any",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "6B.8 Calendar",
+   "segments": [
+    {
+     "months": [
+      9,
+      10,
+      11
+     ],
+     "stage": "Work",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": ""
+  },
+  {
+   "row": "Watermelon (flood recession)",
+   "kind": "crop",
+   "site": "recession",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "4.9 Practice notes",
+   "segments": [
+    {
+     "months": [
+      10,
+      11
+     ],
+     "stage": "Sow",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": "Plant as the flood water drops; Nile and Alel I payams"
+  },
+  {
+   "row": "Sweet potato vine plot",
+   "kind": "activity",
+   "site": "irrigated",
+   "counties": [
+    "Awerial"
+   ],
+   "source": "Agribusiness & Extension Guide - Awerial County",
+   "source_ref": "4.9 Practice notes",
+   "segments": [
+    {
+     "months": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "stage": "Work",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": "Keep vines alive near water; water once or twice a week"
+  },
+  {
+   "row": "Dry-season vegetables (irrigated)",
+   "kind": "crop",
+   "site": "irrigated",
+   "counties": [
+    "Juba",
+    "Torit",
+    "Yambio"
+   ],
+   "source": "Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio",
+   "source_ref": "Hazards across the calendar",
+   "segments": [
+    {
+     "months": [
+      10
+     ],
+     "stage": "Sow",
+     "label": ""
+    },
+    {
+     "months": [
+      11,
+      0,
+      1
+     ],
+     "stage": "Grow",
+     "label": ""
+    },
+    {
+     "months": [
+      2
+     ],
+     "stage": "Harvest",
+     "label": ""
+    }
+   ],
+   "zones": [],
+   "note": ""
+  },
+  {
+   "row": "Main hazards",
+   "kind": "hazard",
+   "site": "any",
+   "counties": [
+    "Juba",
+    "Torit",
+    "Yambio"
+   ],
+   "source": "Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio",
+   "source_ref": "Hazards across the calendar",
+   "segments": [
+    {
+     "months": [
+      0
+     ],
+     "stage": "Hazard",
+     "label": "Heat; fire"
+    },
+    {
+     "months": [
+      1
+     ],
+     "stage": "Hazard",
+     "label": "Heat; fire; late onset"
+    },
+    {
+     "months": [
+      2
+     ],
+     "stage": "Hazard",
+     "label": "False start"
+    },
+    {
+     "months": [
+      3
+     ],
+     "stage": "Hazard",
+     "label": "Dry spell"
+    },
+    {
+     "months": [
+      4
+     ],
+     "stage": "Hazard",
+     "label": "Dry spell; pests"
+    },
+    {
+     "months": [
+      5
+     ],
+     "stage": "Hazard",
+     "label": "Dry spell"
+    },
+    {
+     "months": [
+      6
+     ],
+     "stage": "Hazard",
+     "label": "Heavy rain at harvest"
+    },
+    {
+     "months": [
+      7
+     ],
+     "stage": "Hazard",
+     "label": "Floods"
+    },
+    {
+     "months": [
+      8
+     ],
+     "stage": "Hazard",
+     "label": "Floods; waterlogging"
+    },
+    {
+     "months": [
+      9
+     ],
+     "stage": "Hazard",
+     "label": "Floods"
+    },
+    {
+     "months": [
+      10
+     ],
+     "stage": "Hazard",
+     "label": "Early cessation"
+    },
+    {
+     "months": [
+      11
+     ],
+     "stage": "Hazard",
+     "label": "Fire"
+    }
+   ],
+   "zones": [],
+   "note": ""
+  }
+ ],
+ "climate_rank": {
+  "Awerial": [
+   {
+    "crop": "Millet",
+    "pressure": 0.33,
+    "threat": "Heat",
+    "group": "Anchor",
+    "advice": "Most climate-safe cereal; promote for dry-spell years and sandy soils",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Cassava",
+    "pressure": 0.34,
+    "threat": "Fire",
+    "group": "Anchor",
+    "advice": "Reserve food crop; plant on higher ground and protect with fire breaks",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Sesame",
+    "pressure": 0.35,
+    "threat": "Heat",
+    "group": "Anchor",
+    "advice": "Cash crop; plant on higher ground because floods damage it",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Sorghum",
+    "pressure": 0.36,
+    "threat": "Heat",
+    "group": "Anchor",
+    "advice": "Main staple; early-maturing varieties",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Groundnut",
+    "pressure": 0.38,
+    "threat": "Drought",
+    "group": "Anchor",
+    "advice": "Plant with the first reliable rains to avoid mid-season dry spells",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Fish",
+    "pressure": 0.39,
+    "threat": "Heat",
+    "group": "Anchor",
+    "advice": "Cool handling; drying and smoking to cut spoilage",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Sweet potato",
+    "pressure": 0.38,
+    "threat": "Heat",
+    "group": "Conditional",
+    "advice": "Plant on ridges after the rains settle; keep vines alive near water in the dry season",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Watermelon",
+    "pressure": 0.4,
+    "threat": "Heat",
+    "group": "Conditional",
+    "advice": "Short-season crop on flood-recession land after the water drops",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Vegetables",
+    "pressure": 0.41,
+    "threat": "Heat",
+    "group": "Conditional",
+    "advice": "Dry-season riverside plots with irrigation; shade and mulch only",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Maize",
+    "pressure": 0.42,
+    "threat": "Heat",
+    "group": "Conditional",
+    "advice": "Early varieties at the first rains; harvested before the September flood peak; never as the only cereal",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Yams",
+    "pressure": 0.37,
+    "threat": "Heat",
+    "group": "Pilot",
+    "advice": "Small trials on fertile higher ground only",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Rice",
+    "pressure": 0.45,
+    "threat": "Heat",
+    "group": "Pilot",
+    "advice": "Only in toic basins or riverside fields where water can be controlled",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Irish potato",
+    "pressure": 0.42,
+    "threat": "Heat",
+    "group": "Not recommended",
+    "advice": "A highland crop; Awerial has about 144 days a year above 35 C",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   },
+   {
+    "crop": "Pineapple",
+    "pressure": 0.4,
+    "threat": "Heat",
+    "group": "Not recommended",
+    "advice": "Needs more rain than Awerial's 900 mm",
+    "source": "Agribusiness & Extension Guide - Awerial County 4.3a"
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 09:05 UTC",
+ "generated": "2026-12-03 09:42 UTC",
  "n": 79,
  "counties": [
   {
@@ -868,7 +868,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -885,7 +885,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
@@ -2694,7 +2694,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2711,7 +2711,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
@@ -2901,7 +2901,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -2918,7 +2918,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
@@ -3473,7 +3473,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
    "gauges": [
@@ -3490,7 +3490,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
@@ -3621,7 +3621,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
    "gauges": [
@@ -3638,7 +3638,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
@@ -3755,7 +3755,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "Jun-Jul",
    "flood_pattern": "Floods every year in Sep-Oct",
    "gauges": [
@@ -3772,7 +3772,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
@@ -4034,7 +4034,7 @@
    ],
    "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
    "primary_zone_name": "Ironstone Plateau Agropastoral",
-   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cowpeas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
    "lean_season": "SS02: Jun-Jul | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
    "flood_pattern": "SS02: Floods every year in Sep-Oct | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
    "gauges": [
@@ -4051,7 +4051,7 @@
    ],
    "now": [
     "Cassava: Harvest/Thresh.",
-    "Cow peas: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
     "Green grams: Harvest/Thresh.",
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
