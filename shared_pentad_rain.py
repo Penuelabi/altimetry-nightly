@@ -152,15 +152,33 @@ stack = ee.Image.cat(bands)
 BASELINE = 'projects/sudan-1575919084043/assets/flood_baseline_s1v6_0915_0926_2017_2025'
 FLOOD_NOW = 'projects/sudan-1575919084043/assets/maximum_flood_extent'
 MIN_VALID_YEARS = 5
+FINE_SCALE_M = 250
 base = ee.Image(BASELINE)
+# Built-up land: radar cannot see floods between buildings, and new buildings since the 2017-2019 dry reference
+# look like "flooded vegetation" while tarmac and runways look like open water. Built-up land counts as not flooded.
+WC = ee.ImageCollection('ESA/WorldCover/v200').first()
+BUILT = WC.eq(50).Or(ee.Image('JRC/GHSL/P2023A/GHS_BUILT_S/2025').select('built_surface').gt(500))   # >= 5% of a 100 m cell
+not_built = BUILT.Not().unmask(1)
+# The flood assets were exported with a MAX pyramiding policy: a coarse cell is "flooded" if any 30 m pixel in it is.
+# Averaging at 250 m from those pyramids inflates the shares, so take the true mean of the 30 m pixels instead.
+OUT_PROJ = ee.Projection('EPSG:4326').atScale(FINE_SCALE_M)
+
+
+def share_250m(img, native):
+    return (img.setDefaultProjection(native).reduceResolution(ee.Reducer.mean(), maxPixels=2048)
+            .reproject(OUT_PROJ))
+
+
 valid = base.select('n_years').unmask(0).gte(MIN_VALID_YEARS)
-freq = base.select('n_flood').unmask(0).divide(base.select('n_years').max(1)).updateMask(valid).rename('flood_freq')
-flooded_now = ee.Image(FLOOD_NOW).select(0).gt(0).unmask(0).rename('flooded_now')
-crop = ee.ImageCollection('ESA/WorldCover/v200').first().eq(40)          # WorldCover 2021 class 40 = cropland
+freq30 = base.select('n_flood').unmask(0).divide(base.select('n_years').max(1)).multiply(not_built).updateMask(valid)
+freq = share_250m(freq30, base.select('n_flood').projection()).rename('flood_freq')
+now_img = ee.Image(FLOOD_NOW).select(0)
+flooded_now = share_250m(now_img.gt(0).unmask(0).And(not_built), now_img.projection()).rename('flooded_now')
+crop = WC.eq(40)          # WorldCover 2021 class 40 = cropland
 vci_crop = vci.updateMask(crop.reduceResolution(ee.Reducer.mean(), maxPixels=1024).reproject(vci.projection()).gte(0.3)).rename('vci_crop')
 crop_share = crop.rename('crop_share')
 fine = ee.Image.cat([freq, flooded_now, vci, vci_crop, crop_share])
-FINE_SCALE = 250
+FINE_SCALE = FINE_SCALE_M
 
 payam = ee.FeatureCollection(PAYAM)
 if COUNTIES:
@@ -244,5 +262,8 @@ with open(os.path.join(OUT_DIR, 'pentad_rain_meta.json'), 'w') as f:
 empty = int(out[pc[-1]].isna().sum())
 note(f'flood frequency: median payam {out["flood_freq"].median():.0%} of area floods in a typical year; '
      f'flooded this season median {out["flooded_now"].median():.0%}; payams with no cropland mapped: {int((out["vci_crop"].isna()).sum())}')
+jt = out[out['ADM3_PCODE'] == 'SS010105']
+if len(jt):
+    note(f"Juba Town check: floods in a typical year {jt['flood_freq'].iloc[0]:.1%}, flooded this season {jt['flooded_now'].iloc[0]:.1%}")
 note(f'{len(out)} payams; empty newest pentad: {empty}; median 30-day rain {out["rain_30d_pct_normal"].median():.0f}% of normal; '
      f'payams with a dry run >=2 pentads: {int((out["dry_pentads_running"] >= 2).sum())}')
