@@ -148,7 +148,9 @@ fire_freq = ee.ImageCollection.fromImages(ee.List.sequence(RECENT[0], FIRE_END).
     lambda y: mcd.filterDate(ee.Date.fromYMD(ee.Number(y), 1, 1), ee.Date.fromYMD(ee.Number(y).add(1), 1, 1)).max().gt(0).unmask(0)
 )).mean().multiply(100).rename('fire_freq')
 
-indep = ee.Image.cat([rain_mean, rain_cv, rain_trend, r20, hot_days, tmax_trend, fire_freq])
+# Access: travel time to the nearest city (Oxford/MAP 2015, minutes), a payam-level input to vulnerability
+travel = ee.Image('Oxford/MAP/accessibility_to_cities_2015_v1_0').select('accessibility').rename('travel_min')
+indep = ee.Image.cat([rain_mean, rain_cv, rain_trend, r20, hot_days, tmax_trend, fire_freq, travel])
 
 # 250 m layers: flood frequency (v6 baseline, built-up excluded, true 30 m mean) and cropland share
 wc = ee.ImageCollection('ESA/WorldCover/v200').first()
@@ -290,7 +292,8 @@ df['H_future_drying'] = nrm('dpr_245')
 df['H_composite'] = (W['drought'] * df.H_drought + W['flood'] * df.H_flood + W['heat'] * df.H_heat
                      + W['fire'] * df.H_fire + W['future'] * df.H_future_drying)
 df['E_exposure'] = (0.5 * nrm('crop_frac') + 0.5 * nrm('pop_dens')).clip(lower=0.01)
-df['V_vulnerability'] = df['k'].map(V_COUNTY)
+df['V_county'] = df['k'].map(V_COUNTY)
+df['V_vulnerability'] = df['V_county']
 df['V_source'] = df['V_vulnerability'].map(lambda v: 'county (risk profile)' if pd.notna(v) else 'default 0.5')
 df['V_vulnerability'] = df['V_vulnerability'].fillna(0.5)
 df['R_overall'] = (df.H_composite * df.E_exposure * df.V_vulnerability) ** (1 / 3)
@@ -299,9 +302,9 @@ df['main_hazard'] = df[['H_drought', 'H_flood', 'H_heat', 'H_fire', 'H_future_dr
 df['season'] = df['season'].map(lambda s: f'{s[0]}-{s[1]}')
 
 cols = ['state', 'county', 'payam', 'pcode', 'area_km2', 'season', 'rain_mean', 'rain_cv', 'rain_trend', 'r20', 'dry_pentads',
-        'drought_freq', 'ndvi_freq', 'hot_days', 'tmax_trend', 'fire_freq', 'flood_freq', 'crop_frac', 'pop_2020', 'pop_dens',
+        'drought_freq', 'ndvi_freq', 'hot_days', 'tmax_trend', 'fire_freq', 'flood_freq', 'crop_frac', 'pop_2020', 'pop_dens', 'travel_min',
         'dpr_245', 'dtx_245', 'wet_share_245', 'dpr_585', 'dtx_585', 'wet_share_585', 'n_models_245',
-        'H_drought', 'H_flood', 'H_heat', 'H_fire', 'H_future_drying', 'H_composite', 'E_exposure', 'V_vulnerability', 'V_source',
+        'H_drought', 'H_flood', 'H_heat', 'H_fire', 'H_future_drying', 'H_composite', 'E_exposure', 'V_county', 'V_vulnerability', 'V_source',
         'R_overall', 'R_class', 'main_hazard']
 for col in cols:
     if col not in df:

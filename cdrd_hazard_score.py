@@ -70,7 +70,11 @@ def indices(df, rng, log_pop):
          for k in rng}
     h = pd.DataFrame(index=df.index)
     h['H_drought'] = (n['drought_freq'] + n['ndvi_freq'] + n['dry_pentads']) / 3
-    h['H_flood'] = 0.6 * n['flood_freq'] + 0.4 * n['r20']
+    # River floods can carry the score on their own: the larger of the observed flood frequency and the script's
+    # 0.6 flood / 0.4 heavy-rain mix. So the Sudd is no longer averaged down by its modest rain intensity, while heavy
+    # rain alone (hill counties) cannot score above the script's mix. The _eq scores keep the plain mix for comparison.
+    mix = 0.6 * n['flood_freq'] + 0.4 * n['r20']
+    h['H_flood'] = np.maximum(n['flood_freq'], mix) if log_pop else mix
     h['H_heat'] = 0.6 * n['hot_days'] + 0.4 * n['dtx_245']
     h['H_fire'] = n['fire_freq']
     h['H_future_drying'] = n['dpr_245']
@@ -78,15 +82,62 @@ def indices(df, rng, log_pop):
                         + W['future'] * h.H_future_drying)
     h['E_exposure'] = (0.5 * n['crop_frac'] + 0.5 * n['pop_dens']).clip(lower=0.01)
     h['R_overall'] = (h.H_composite * h.E_exposure * df['V_vulnerability']) ** (1 / 3)
+    h['V_vulnerability'] = df['V_vulnerability']
     h['R_class'] = pd.cut(h.R_overall, BREAKS, labels=LABELS).astype(str)
     h['main_hazard'] = h[HAZ].idxmax(axis=1).str.replace('H_', '').str.replace('_', ' ')
     return h
 
 
+def key(x):
+    return ''.join(ch for ch in str(x).lower() if ch.isalnum())
+
+
+def payam_vulnerability(df):
+    """V = 0.6 x county score + 0.4 x payam access, until the payam survey: aa_config/payam_vulnerability.csv (columns
+    pcode or county+payam, and v 0-1) replaces it payam by payam when the file exists.
+    Access (0 = good, 1 = poor) is the mean of what is available for the payam, each scaled 5th-95th percentile:
+    travel time to the nearest city (Oxford/MAP 2015), health facilities per 10,000 people and schools per 10,000
+    people (facility counts from data/exposure_cache.json, people from WorldPop 2020)."""
+    v_cty = pd.to_numeric(df.get('V_county', df.get('V_vulnerability')), errors='coerce')
+    cache = json.load(open(os.path.join(HERE, 'data', 'exposure_cache.json'))).get('payams', {})
+    fac = {(key(c), key(p.get('payam'))): p for c, ps in cache.items() for p in ps}
+    health = df.apply(lambda r: (fac.get((key(r.county), key(r.payam))) or {}).get('health'), axis=1)
+    schools = df.apply(lambda r: (fac.get((key(r.county), key(r.payam))) or {}).get('schools'), axis=1)
+    pop = pd.to_numeric(df['pop_2020'], errors='coerce').where(lambda x: x > 0)
+    parts = []
+    if 'travel_min' in df:
+        t = pd.to_numeric(df['travel_min'], errors='coerce')
+        parts.append(scale(t, np.nanpercentile(t, LO_PCT), np.nanpercentile(t, HI_PCT)).where(t.notna()))
+    for cnt in (health, schools):
+        per = pd.to_numeric(cnt, errors='coerce') / pop * 1e4
+        if per.notna().sum() > 10:
+            parts.append(scale(per, np.nanpercentile(per, HI_PCT), np.nanpercentile(per, LO_PCT)).where(per.notna()))   # fewer = poorer
+    access = pd.concat(parts, axis=1).mean(axis=1) if parts else pd.Series(np.nan, index=df.index)
+    v = (0.6 * v_cty + 0.4 * access).where(access.notna(), v_cty).fillna(0.5)
+    src = np.where(access.notna() & v_cty.notna(), 'county score (60%) adjusted by payam access (40%)',
+                   np.where(v_cty.notna(), 'county score', 'default 0.5'))
+    survey = os.path.join(HERE, 'aa_config', 'payam_vulnerability.csv')
+    if os.path.exists(survey):
+        sv = pd.read_csv(survey, dtype=str)
+        if 'pcode' in sv:
+            m = dict(zip(sv['pcode'], pd.to_numeric(sv['v'], errors='coerce')))
+            sv_v = df['pcode'].map(m)
+        else:
+            m = {(key(a), key(b)): float(c) for a, b, c in zip(sv['county'], sv['payam'], sv['v'])}
+            sv_v = df.apply(lambda r: m.get((key(r.county), key(r.payam))), axis=1)
+        sv_v = pd.to_numeric(sv_v, errors='coerce')
+        v = sv_v.where(sv_v.notna(), v)
+        src = np.where(sv_v.notna(), 'payam survey', src)
+    return v.round(3), access.round(3), health, schools, src
+
+
 def main():
     df = pd.read_csv(os.path.join(SH, 'hazard_payam.csv'), dtype={'pcode': str})
-    raw_cols = [c for c in df.columns if not (c.startswith(('H_', 'E_', 'R_')) or c in ('main_hazard',) or c.endswith('_eq'))]
-    df = df[raw_cols].copy()
+    raw_cols = [c for c in df.columns if not (c.startswith(('H_', 'E_', 'R_')) or c in ('main_hazard', 'V_vulnerability', 'V_access', 'V_source', 'health_n', 'schools_n') or c.endswith('_eq'))]
+    df = df[raw_cols + [c for c in ('V_county',) if c in df.columns and c not in raw_cols]].copy()
+    if 'V_county' not in df:
+        df['V_county'] = pd.to_numeric(pd.read_csv(os.path.join(SH, 'hazard_payam.csv'))['V_vulnerability'], errors='coerce')
+    df['V_vulnerability'], df['V_access'], df['health_n'], df['schools_n'], df['V_source'] = payam_vulnerability(df)
     rng = national_ranges(df)
     eq = indices(df, EQ_NORM, log_pop=False)
     nat = indices(df, rng, log_pop=True)
@@ -133,6 +184,7 @@ def main():
     print('classes  national:', df.R_class.value_counts().to_dict(), '| Equatoria ranges:', df.R_class_eq.value_counts().to_dict())
     print('main hazard national:', df.main_hazard.value_counts().to_dict(), '| Equatoria ranges:', df.main_hazard_eq.value_counts().to_dict())
     print(cdf.sort_values('R_overall', ascending=False)[['county', 'R_overall', 'R_class', 'main_hazard']].head(12).to_string(index=False))
+    print('vulnerability sources:', pd.Series(df.V_source).value_counts().to_dict(), '| access filled:', int(df.V_access.notna().sum()))
     print(cdf[cdf.county.isin(['Juba', 'Torit', 'Yambio'])][['county', 'R_class', 'main_hazard', 'R_class_eq', 'main_hazard_eq',
                                                             'H_drought', 'H_flood', 'H_heat', 'H_fire']].to_string(index=False))
 
