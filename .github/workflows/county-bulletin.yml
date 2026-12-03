@@ -72,7 +72,12 @@ jobs:
       - name: Run county bulletin (antecedent conditions + ENS outlook + GEE asset)
         run: |
           set -o pipefail
-          python county_bulletin.py 2>&1 | tee "$RUNNER_TEMP/bulletin.log"
+          # A fast failure is usually a forecast or data service that is not ready yet: wait and try once more.
+          python county_bulletin.py 2>&1 | tee "$RUNNER_TEMP/bulletin.log" || {
+            echo "First attempt failed; waiting 10 minutes and trying once more"
+            sleep 600
+            python county_bulletin.py 2>&1 | tee -a "$RUNNER_TEMP/bulletin.log"
+          }
 
       - name: Link each county to its nearest / upstream river gauge
         continue-on-error: true
