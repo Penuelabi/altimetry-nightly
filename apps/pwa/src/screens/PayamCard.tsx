@@ -70,7 +70,7 @@ export function PayamCard({ sel }: { sel?: { county: string; payam: string; pcod
             </div>
           ))}
           {row('Overall climate risk', `${p.cdrd_risk_class ?? '—'}${p.cdrd_main_hazard ? ` · mainly ${p.cdrd_main_hazard}` : ''}`)}
-          <div style={{ fontSize: 10, color: 'var(--color-neutral-700)' }}>0 = lowest, 1 = highest on the CDRD scales (1991–2025 records, CMIP6 for the future). Risk = hazard × exposure × vulnerability; vulnerability is {p.cdrd_v_source === 'default 0.5' ? 'a default until the survey' : 'the county score until the payam survey'}.</div>
+          <div style={{ fontSize: 10, color: 'var(--color-neutral-700)' }}>0 = lowest, 1 = highest on the CDRD scales (1991–2025 records, CMIP6 for the future). Risk = hazard × exposure × vulnerability. Vulnerability: {p.cdrd_v_source ?? 'not available'}.</div>
         </div>
       )}
       </>}
