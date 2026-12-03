@@ -14,6 +14,7 @@ export interface SharedCounty {
   now: string[];                 // farming stages the zone calendar shows this month
   gauges: SharedGauge[];
   rain_30d_pct_normal?: number | null; dry_pentads_running?: number; rain_newest_pentad_end?: string;
+  flood_type?: string; flood_type_note?: string; flood_type_label?: string; vci?: number | null;
 }
 export interface SharedCalendar { months: string[]; zones: Record<string, { name: string; seasonal: Record<string, [number, number, string][]>; consumption: Record<string, [number, number, string][]> }> }
 export interface SharedNbs { gcf_result_areas: Record<string, string>; hazards: Record<string, { label: string; note: string; practices: { id: string; label: string; months: number[]; gcf: string[] }[] }> }
@@ -22,4 +23,16 @@ export interface SharedNbs { gcf_result_areas: Record<string, string>; hazards: 
 export function countyPractices(c: Pick<SharedCounty, 'nbs'>, known: { id: string }[]): string[] {
   const have = new Set(known.map(k => k.id));
   return c.nbs.filter(id => have.has(id));
+}
+
+// One payam row of shared/payam_cdrd.csv. Hazard and exposure are the payam's own; the county_* fields are the county's.
+export interface SharedPayam {
+  county: string; state: string; payam: string; pcode: string;
+  area_km2: number | null; flood_risk_share: number | null; flood_risk_pctile: number | null; flood_hotspot: boolean;
+  schools_at_risk: number | null; health_at_risk: number | null; buildings_at_risk: number | null; roads_at_risk_km: number | null;
+  vci: number | null; vci_date: string | null;
+  rain_30d_mm: number | null; rain_30d_pct_normal: number | null; rain_last_pentad_mm: number | null;
+  dry_pentads_running: number | null; rain_newest_pentad_end: string | null; rain_source: string | null;
+  county_risk_class: string | null; county_vulnerability: number | null; county_lack_of_coping: number | null;
+  primary_zone: string | null; hazards: string[]; nbs: string[];
 }

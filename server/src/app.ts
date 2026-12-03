@@ -13,8 +13,8 @@ import { readJson, updateJson } from './adapters/github';
 import { photoGet, photoPut, sheetsAppend } from './adapters/google';
 import { parseInbound, sendSms } from './adapters/sms';
 import { geeSummary, pull, terrain } from './sources';
-import { sharedFile } from './shared';
-import type { SharedCalendar, SharedCounty, SharedNbs } from '@abuk/core';
+import { sharedFile, sharedPayams } from './shared';
+import type { SharedCalendar, SharedCounty, SharedNbs, SharedPayam } from '@abuk/core';
 import { resolvePayam, satelliteForPayam } from './satellite';
 import { overview, recentChecks } from './dashboard';
 import { mirrorGauge, mirrorRegister, mirrorStatus } from './mirror';
@@ -279,6 +279,17 @@ app.get('/api/shared/county', auth(), async c => {
   if (!q) return c.json({ generated: all.generated, counties: all.counties.map(x => x.county) });
   const hit = all.counties.find(x => normName(x.county) === q);
   return hit ? c.json({ generated: all.generated, county: hit }) : c.json({ error: 'county not found' }, 404);
+});
+app.get('/api/shared/payam', auth(), async c => {
+  const cq = normName(c.req.query('county') ?? ''), pq = normName(c.req.query('payam') ?? '');
+  const rows = await sharedPayams() as unknown as SharedPayam[];
+  if (!pq) return c.json({ payams: rows.filter(r => !cq || normName(r.county) === cq).map(r => ({ county: r.county, payam: r.payam })) });
+  const hit = rows.find(r => normName(r.payam) === pq && (!cq || normName(r.county) === cq));
+  if (!hit) return c.json({ error: 'payam not found' }, 404);
+  const all = await sharedFile<{ generated: string; counties: SharedCounty[] }>('county_cdrd.json');
+  const cty = all.counties.find(x => normName(x.county) === normName(hit.county)) ?? null;
+  const FT: Record<string, string> = { F: 'river flood', P: 'local rain flood', B: 'river and local rain', N: 'neither high' };
+  return c.json({ payam: hit, county: cty ? { ...cty, flood_type_label: cty.flood_type ? FT[cty.flood_type] : undefined } : null, generated: all.generated });
 });
 app.get('/api/shared/calendar', auth(), async c => {
   const cal = await sharedFile<SharedCalendar>('crop_calendar_by_zone.json');
