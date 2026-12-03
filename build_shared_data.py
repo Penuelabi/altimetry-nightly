@@ -310,7 +310,10 @@ def build_payam(counties):
             'area_km2': area or None, 'flood_risk_share': share,
             'schools_at_risk': (p or {}).get('schools_risk'), 'health_at_risk': (p or {}).get('health_risk'),
             'buildings_at_risk': (p or {}).get('buildings_risk'), 'roads_at_risk_km': (p or {}).get('roads_risk_km'),
-            'vci': getattr(r, 'vci', None), 'vci_date': getattr(r, 'vci_date', None),
+            'flood_freq': getattr(r, 'flood_freq', None), 'flooded_now_share': getattr(r, 'flooded_now', None),
+            'vci': getattr(r, 'vci', None), 'vci_crop': getattr(r, 'vci_crop', None), 'crop_share': getattr(r, 'crop_share', None),
+            'vci_date': getattr(r, 'vci_date', None),
+            'rain_30d_start': getattr(r, 'rain_30d_start', None), 'rainy_season_now': bool(getattr(r, 'rainy_season_now', False)),
             'rain_30d_mm': r.rain_30d_mm, 'rain_30d_pct_normal': r.rain_30d_pct_normal,
             'rain_last_pentad_mm': r.rain_last_pentad_mm, 'dry_pentads_running': r.dry_pentads_running,
             'rain_newest_pentad_end': r.newest_pentad_end, 'rain_source': r.sources,
@@ -321,14 +324,18 @@ def build_payam(counties):
     df = pd.DataFrame(rows)
     # The cache's at-risk share is high almost everywhere in the Sudd (median ~0.8), so an absolute cut-off says
     # nothing. Rank instead: hotspot = the top fifth of payams by share (ties share a rank, so a few more can qualify).
-    df['flood_risk_pctile'] = (df['flood_risk_share'].rank(pct=True, method='average') * 100).round(0)
+    # Rank on flood frequency (share of the payam that floods in a typical year), not on the broad at-risk share
+    # (flooded this season OR in any 2 baseline years), which is high almost everywhere. Hotspot = top fifth.
+    basis = 'flood_freq' if 'flood_freq' in df and df['flood_freq'].notna().any() else 'flood_risk_share'
+    df['flood_rank_basis'] = basis
+    df['flood_risk_pctile'] = (pd.to_numeric(df[basis], errors='coerce').rank(pct=True, method='average') * 100).round(0)
     df['flood_hotspot'] = df['flood_risk_pctile'] >= 80
     df.to_csv(os.path.join(OUT, 'payam_cdrd.csv'), index=False)
     # county rain = mean of its payams (not area-weighted; payam sizes in one county are similar enough for a 30-day signal)
     g = df.groupby('county').agg(rain_30d_pct_normal=('rain_30d_pct_normal', 'mean'),
                                  dry_pentads_running=('dry_pentads_running', 'max'),
                                  rain_newest_pentad_end=('rain_newest_pentad_end', 'first'),
-                                 vci=('vci', 'mean'))
+                                 vci=('vci', 'mean'), vci_crop=('vci_crop', 'mean'), flood_freq=('flood_freq', 'mean'))
     for c in counties:
         if c['county'] in g.index:
             x = g.loc[c['county']]
@@ -336,6 +343,8 @@ def build_payam(counties):
             c['dry_pentads_running'] = int(x.dry_pentads_running)
             c['rain_newest_pentad_end'] = x.rain_newest_pentad_end
             c['vci'] = None if pd.isna(x.vci) else round(float(x.vci))
+            c['vci_crop'] = None if pd.isna(x.vci_crop) else round(float(x.vci_crop))
+            c['flood_freq'] = None if pd.isna(x.flood_freq) else round(float(x.flood_freq), 3)
     print(f'payam layer: {len(df)} payams, {unmatched} without an exposure-cache match, '
           f'{int(df.flood_hotspot.sum())} flood hotspots')
     return df
@@ -477,7 +486,7 @@ def main():
         'lean_season': c['lean_season'], 'primary_zone_name': c['primary_zone_name'],
         'nbs_text': c['nbs_text'], 'cal': c['cal'],
         'rain_30d_pct_normal': c.get('rain_30d_pct_normal'), 'dry_pentads_running': c.get('dry_pentads_running'),
-        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'), 'vci': c.get('vci'),
+        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'), 'vci': c.get('vci'), 'vci_crop': c.get('vci_crop'), 'flood_freq': c.get('flood_freq'),
         'flood_type': c.get('flood_type'), 'flood_type_note': c.get('flood_type_note'),
         'gauge_pctile': c['gauges'][0]['seasonal_pctile'] if c['gauges'] else None,
         'gauge_status': c['gauges'][0]['flood_status'] if c['gauges'] else None,

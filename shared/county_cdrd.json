@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 09:42 UTC",
+ "generated": "2026-12-03 09:51 UTC",
  "n": 79,
  "counties": [
   {
@@ -66,6 +66,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 17,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 14% of normal"
   },
@@ -139,6 +141,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 33,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 44th percentile of its season, 30-day rain 0% of normal"
   },
@@ -206,6 +210,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 28,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 22th percentile of its season, 30-day rain 4% of normal"
   },
@@ -277,6 +283,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 34,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "F",
    "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 8% of normal"
   },
@@ -348,6 +356,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 27,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "F",
    "flood_type_note": "gauge at 75th percentile of its season, 30-day rain 12% of normal"
   },
@@ -419,6 +429,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 14,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "F",
    "flood_type_note": "gauge at 100th percentile of its season, 30-day rain 1% of normal"
   },
@@ -484,6 +496,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 23,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 30th percentile of its season, 30-day rain 3% of normal"
   },
@@ -550,6 +564,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 20,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 5th percentile of its season, 30-day rain 1% of normal"
   },
@@ -621,6 +637,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 36,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 32th percentile of its season, 30-day rain 17% of normal"
   },
@@ -687,6 +705,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 44,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 67th percentile of its season, 30-day rain 0% of normal"
   },
@@ -757,6 +777,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 25,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -817,6 +839,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 13,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -894,6 +918,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 27,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 7% of normal"
   },
@@ -972,6 +998,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 22,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 12% of normal"
   },
@@ -1032,6 +1060,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 18,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -1092,6 +1122,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 8,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -1153,6 +1185,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 22,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 59th percentile of its season, 30-day rain 0% of normal"
   },
@@ -1213,6 +1247,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 3,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 30th percentile of its season, 30-day rain 5% of normal"
   },
@@ -1273,6 +1309,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 29,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 0% of normal"
   },
@@ -1334,6 +1372,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 36,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 55th percentile of its season, 30-day rain 0% of normal"
   },
@@ -1405,6 +1445,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 42,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 5% of normal"
   },
@@ -1468,6 +1510,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 49,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 6% of normal"
   },
@@ -1544,6 +1588,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 52,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 24% of normal"
   },
@@ -1604,6 +1650,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 14,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 0% of normal"
   },
@@ -1670,6 +1718,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 35,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -1730,6 +1780,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 9,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 13% of normal"
   },
@@ -1796,6 +1848,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 44,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 11% of normal"
   },
@@ -1857,6 +1911,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 32,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 0% of normal"
   },
@@ -1920,6 +1976,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 39,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 5% of normal"
   },
@@ -1996,6 +2054,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 64,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 43th percentile of its season, 30-day rain 42% of normal"
   },
@@ -2052,6 +2112,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 13,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -2123,6 +2185,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 40,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 38th percentile of its season, 30-day rain 11% of normal"
   },
@@ -2184,6 +2248,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 27,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 20th percentile of its season, 30-day rain 4% of normal"
   },
@@ -2255,6 +2321,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 31,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -2318,6 +2386,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 40,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 4% of normal"
   },
@@ -2379,6 +2449,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 37,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -2440,6 +2512,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 30,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 56th percentile of its season, 30-day rain 0% of normal"
   },
@@ -2521,6 +2595,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 56,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 33% of normal"
   },
@@ -2583,6 +2659,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 50,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 68% of normal"
   },
@@ -2643,6 +2721,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 27,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -2720,6 +2800,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 4,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -2780,6 +2862,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 21,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -2850,6 +2934,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 31,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -2927,6 +3013,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 5,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -3003,6 +3091,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 5,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 3% of normal"
   },
@@ -3064,6 +3154,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 21,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -3135,6 +3227,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 7,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 20% of normal"
   },
@@ -3201,6 +3295,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 20,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 50th percentile of its season, 30-day rain 1% of normal"
   },
@@ -3269,6 +3365,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 46,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 18th percentile of its season, 30-day rain 9% of normal"
   },
@@ -3346,6 +3444,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 3,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
   },
@@ -3417,6 +3517,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 3,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -3499,6 +3601,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 51,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -3570,6 +3674,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 2,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -3647,6 +3753,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 9,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 17% of normal"
   },
@@ -3709,6 +3817,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 54,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 102% of normal"
   },
@@ -3781,6 +3891,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 18,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 15% of normal"
   },
@@ -3844,6 +3956,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 54,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 10th percentile of its season, 30-day rain 3% of normal"
   },
@@ -3922,6 +4036,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 32,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 24% of normal"
   },
@@ -3983,6 +4099,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 10,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 0% of normal"
   },
@@ -4060,6 +4178,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 20,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -4138,6 +4258,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 40,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -4214,6 +4336,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 78,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 48% of normal"
   },
@@ -4286,6 +4410,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 6,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 10th percentile of its season, 30-day rain 4% of normal"
   },
@@ -4357,6 +4483,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 84,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 65th percentile of its season, 30-day rain 43% of normal"
   },
@@ -4430,6 +4558,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 78,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -4502,6 +4632,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 7,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -4578,6 +4710,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 82,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 77% of normal"
   },
@@ -4651,6 +4785,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 77,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -4727,6 +4863,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 66,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 102% of normal"
   },
@@ -4805,6 +4943,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 52,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 4th percentile of its season, 30-day rain 19% of normal"
   },
@@ -4883,6 +5023,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 51,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -4955,6 +5097,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 40,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 12% of normal"
   },
@@ -5033,6 +5177,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 67,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 4th percentile of its season, 30-day rain 21% of normal"
   },
@@ -5110,6 +5256,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 46,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 18% of normal"
   },
@@ -5183,6 +5331,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 69,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 38% of normal"
   },
@@ -5256,6 +5406,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 82,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 37% of normal"
   },
@@ -5327,6 +5479,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 59,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "",
    "flood_type_note": "gauge or rain missing or stale"
   },
@@ -5405,6 +5559,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 54,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 20% of normal"
   },
@@ -5483,6 +5639,8 @@
    "dry_pentads_running": 0,
    "rain_newest_pentad_end": "2026-11-20",
    "vci": 71,
+   "vci_crop": null,
+   "flood_freq": null,
    "flood_type": "N",
    "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 26% of normal"
   }

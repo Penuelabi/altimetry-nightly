@@ -40,7 +40,7 @@ NORMAL_YEARS = (1991, 2020)
 DRY_PENTAD_MM = 10.0        # a pentad under this is "dry" in the rainy season (May-Oct); documented, not tuned
 RAINY_MONTHS = (5, 6, 7, 8, 9, 10)
 SCALE = 5566
-CHUNK = int(os.environ.get('PENTAD_CHUNK', '150'))
+CHUNK = int(os.environ.get('PENTAD_CHUNK', '60'))
 COUNTIES = [c.strip() for c in os.environ.get('PENTAD_COUNTIES', '').split(',') if c.strip()]
 
 
@@ -143,8 +143,24 @@ nmin, nmax = hist.min(), hist.max()
 vci = m_last.subtract(nmin).divide(nmax.subtract(nmin).max(300)).multiply(100).clamp(0, 100).rename('vci')
 VCI_DATE = dt.datetime.utcfromtimestamp(m_date.millis().getInfo() / 1000).date()
 note(f'VCI composite: {VCI_DATE} (MODIS MOD13Q1, history 2001..{VCI_DATE.year - 1}, same day of year)')
-bands.append(vci)
 stack = ee.Image.cat(bands)
+
+# --- 250 m layers: flood frequency, flooded this season, vegetation condition (all land and cropland only) ---
+# Flood frequency = share of the baseline years (Sentinel-1, 15-26 Sep, 2017-2025) in which a pixel was flooded,
+# counted only where at least MIN_VALID_YEARS years were seen. Its payam mean is the share of the payam that floods
+# in a typical year. "Flooded this season" is the share inside this year's maximum flood extent.
+BASELINE = 'projects/sudan-1575919084043/assets/flood_baseline_s1v6_0915_0926_2017_2025'
+FLOOD_NOW = 'projects/sudan-1575919084043/assets/maximum_flood_extent'
+MIN_VALID_YEARS = 5
+base = ee.Image(BASELINE)
+valid = base.select('n_years').unmask(0).gte(MIN_VALID_YEARS)
+freq = base.select('n_flood').unmask(0).divide(base.select('n_years').max(1)).updateMask(valid).rename('flood_freq')
+flooded_now = ee.Image(FLOOD_NOW).select(0).gt(0).unmask(0).rename('flooded_now')
+crop = ee.ImageCollection('ESA/WorldCover/v200').first().eq(40)          # WorldCover 2021 class 40 = cropland
+vci_crop = vci.updateMask(crop.reduceResolution(ee.Reducer.mean(), maxPixels=1024).reproject(vci.projection()).gte(0.3)).rename('vci_crop')
+crop_share = crop.rename('crop_share')
+fine = ee.Image.cat([freq, flooded_now, vci, vci_crop, crop_share])
+FINE_SCALE = 250
 
 payam = ee.FeatureCollection(PAYAM)
 if COUNTIES:
@@ -160,8 +176,14 @@ lst = payam.toList(n)
 for a in range(0, n, CHUNK):
     part = ee.FeatureCollection(lst.slice(a, a + CHUNK))
     res = stack.reduceRegions(part, ee.Reducer.mean(), SCALE, tileScale=4).getInfo()['features']
+    fin = fine.reduceRegions(part, ee.Reducer.mean(), FINE_SCALE, tileScale=8).getInfo()['features']
+    extra = {f['properties'].get('ADM3_PCODE'): f['properties'] for f in fin}
     for f in res:
-        rows.append(f['properties'])
+        pr = f['properties']
+        e = extra.get(pr.get('ADM3_PCODE'), {})
+        for k in ('flood_freq', 'flooded_now', 'vci', 'vci_crop', 'crop_share'):
+            pr[k] = e.get(k)
+        rows.append(pr)
     print(f'  {min(a + CHUNK, n)}/{n} payams done')
 
 df = pd.DataFrame(rows)
@@ -202,12 +224,16 @@ df['newest_pentad_start'] = starts[-1].isoformat()
 df['newest_pentad_end'] = pentad_end(starts[-1]).isoformat()
 df['newest_source'] = src[-1]
 df['sources'] = ';'.join(sorted(set(src)))
-df['vci'] = pd.to_numeric(df.get('vci'), errors='coerce').round(0)
+for k in ('vci', 'vci_crop'):
+    df[k] = pd.to_numeric(df.get(k), errors='coerce').round(0)
+for k in ('flood_freq', 'flooded_now', 'crop_share'):
+    df[k] = pd.to_numeric(df.get(k), errors='coerce').round(3)
+df['rain_30d_start'] = starts[-6].isoformat()
 df['vci_date'] = VCI_DATE.isoformat()
 
 out = df[keep + ['rain_30d_mm', 'normal_30d_mm', 'rain_30d_pct_normal', 'rain_last_pentad_mm',
                  'rain_last_pentad_pct_normal', 'dry_pentads_running', 'rainy_season_now',
-                 'newest_pentad_start', 'newest_pentad_end', 'newest_source', 'sources', 'vci', 'vci_date'] + pc + nc]
+                 'newest_pentad_start', 'newest_pentad_end', 'rain_30d_start', 'newest_source', 'sources', 'vci', 'vci_crop', 'crop_share', 'vci_date', 'flood_freq', 'flooded_now'] + pc + nc]
 out.to_csv(os.path.join(OUT_DIR, 'pentad_rain_payam.csv'), index=False)
 with open(os.path.join(OUT_DIR, 'pentad_rain_meta.json'), 'w') as f:
     json.dump({'generated': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'),
@@ -216,5 +242,7 @@ with open(os.path.join(OUT_DIR, 'pentad_rain_meta.json'), 'w') as f:
                'normal_years': NORMAL_YEARS, 'dry_pentad_mm': DRY_PENTAD_MM, 'rainy_months': RAINY_MONTHS}, f, indent=1)
 
 empty = int(out[pc[-1]].isna().sum())
+note(f'flood frequency: median payam {out["flood_freq"].median():.0%} of area floods in a typical year; '
+     f'flooded this season median {out["flooded_now"].median():.0%}; payams with no cropland mapped: {int((out["vci_crop"].isna()).sum())}')
 note(f'{len(out)} payams; empty newest pentad: {empty}; median 30-day rain {out["rain_30d_pct_normal"].median():.0f}% of normal; '
      f'payams with a dry run >=2 pentads: {int((out["dry_pentads_running"] >= 2).sum())}')
