@@ -322,6 +322,14 @@ def build_payam(counties):
             'hazards': ';'.join(c.get('hazards', [])), 'nbs': ';'.join(c.get('nbs', [])),
         })
     df = pd.DataFrame(rows)
+    # CDRD climate hazard screening (cdrd_hazard.py), when it has run: payam hazard indices and risk class.
+    hz_path = os.path.join(OUT, 'hazard_payam.csv')
+    if os.path.exists(hz_path):
+        hz = pd.read_csv(hz_path, dtype={'pcode': str})[['pcode', 'H_drought', 'H_flood', 'H_heat', 'H_fire', 'H_future_drying',
+                                                          'H_composite', 'R_overall', 'R_class', 'main_hazard', 'V_source']]
+        hz = hz.rename(columns={'R_overall': 'cdrd_risk', 'R_class': 'cdrd_risk_class', 'main_hazard': 'cdrd_main_hazard',
+                                'V_source': 'cdrd_v_source'})
+        df = df.merge(hz, on='pcode', how='left')
     # The cache's at-risk share is high almost everywhere in the Sudd (median ~0.8), so an absolute cut-off says
     # nothing. Rank instead: hotspot = the top fifth of payams by share (ties share a rank, so a few more can qualify).
     # Rank on flood frequency (share of the payam that floods in a typical year), not on the broad at-risk share

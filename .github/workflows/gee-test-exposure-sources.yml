@@ -14,8 +14,6 @@ jobs:
       GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
       GEE_TEST_OUT_DIR: ${{ github.workspace }}/gee_test_out
       GEE_TEST_COUNTIES: ${{ github.event.inputs.counties }}
-      HAZARD_COUNTIES: ${{ github.event.inputs.counties }}
-      HAZARD_OUT_DIR: ${{ github.workspace }}/gee_test_out
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v7
@@ -23,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install earthengine-api pandas
-      - run: python cdrd_hazard.py
+      - run: python gee_test_exposure_sources.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
