@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261203_0823",
+ "name": "south-sudan-hydroclimate-aa-20261203_0831",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261203_0823",
- "created": "2026-12-03T08:23:27Z",
+ "version": "20261203_0831",
+ "created": "2026-12-03T08:31:28Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -54,8 +54,8 @@
  "validation_summary": [
   {
    "dataset": "county-bulletin",
-   "status": "warn",
-   "detail": "data_end_date freshness: latest 2026-11-17 (16 days old, limit 7)"
+   "status": "pass",
+   "detail": "all checks passed"
   },
   {
    "dataset": "station-status",
@@ -94,7 +94,7 @@
    "title": "County hydro-climate bulletin: antecedent rain and soil, 15-day ensemble outlook, impact-based alert",
    "source_file": "county_bulletin_latest.csv",
    "validation": {
-    "status": "warn",
+    "status": "pass",
     "checks": [
      {
       "check": "readable and not empty",
@@ -129,12 +129,12 @@
      {
       "check": "alert_level categories",
       "status": "pass",
-      "detail": "green, orange, yellow"
+      "detail": "orange, yellow"
      },
      {
       "check": "data_end_date freshness",
-      "status": "warn",
-      "detail": "latest 2026-11-17 (16 days old, limit 7)"
+      "status": "pass",
+      "detail": "latest 2026-11-30 (3 days old, limit 7)"
      },
      {
       "check": "county coverage",
@@ -149,8 +149,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 177351,
-   "hash": "sha256:b3bae371b3949c9431ecefdd9acf4e1c801e7d9fa76287da7936cd3ca11257c2",
+   "bytes": 180879,
+   "hash": "sha256:1975de78c221138468780052739da165502b9efd610770946fbb9136f2f88859",
    "rows": 79,
    "schema": {
     "fields": [
@@ -513,26 +513,6 @@
       "type": "string"
      },
      {
-      "name": "p_wet_1128",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1129",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1130",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1201",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1202",
-      "type": "number"
-     },
-     {
       "name": "p_wet_1203",
       "type": "number"
      },
@@ -570,6 +550,26 @@
      },
      {
       "name": "p_wet_1212",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1213",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1214",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1215",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1216",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1217",
       "type": "number"
      },
      {
@@ -1498,7 +1498,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 1629,
-   "hash": "sha256:3b5b170d8720dbc5e4de6e5ef810bfb56a18c91cab22800c8d3605ec1fdfd634",
+   "hash": "sha256:b76eae02534afe05d03de2226d05e3650f367fd34da87a760aa52df92049fad6",
    "rows": 6,
    "schema": {
     "fields": [
