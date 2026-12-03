@@ -357,6 +357,25 @@ def flood_type(c):
     return t, f'gauge at {pct:.0f}th percentile of its season, 30-day rain {rain:.0f}% of normal'
 
 
+def json_safe(o):
+    """NaN / numpy values -> plain JSON (NaN is not valid JSON; the Abuk server and browsers refuse it)."""
+    import math
+    import numpy as np
+    if isinstance(o, dict):
+        return {k: json_safe(v) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [json_safe(v) for v in o]
+    if isinstance(o, (np.integer,)):
+        return int(o)
+    if isinstance(o, (float, np.floating)):
+        return None if not math.isfinite(float(o)) else float(o)
+    if isinstance(o, np.bool_):
+        return bool(o)
+    if o is pd.NaT:
+        return None
+    return o
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     calendar = build_calendar()
@@ -376,13 +395,13 @@ def main():
         c['flood_type'], c['flood_type_note'] = flood_type(c)
     stamp = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')
     with open(os.path.join(OUT, 'crop_calendar_by_zone.json'), 'w') as f:
-        json.dump({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
-                   'cell': '[month index 0=Jan, half 1|2, stage or food source]', 'zones': calendar}, f, indent=1)
+        json.dump(json_safe({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
+                   'cell': '[month index 0=Jan, half 1|2, stage or food source]', 'zones': calendar}), f, indent=1, allow_nan=False)
     with open(os.path.join(OUT, 'nbs_practices.json'), 'w') as f:
-        json.dump({'gcf_result_areas': GCF, 'hazards': NBS,
-                   'practice_ids': 'match PRACTICES in packages/core/src/practice.ts (Abuk app)'}, f, indent=1)
+        json.dump(json_safe({'gcf_result_areas': GCF, 'hazards': NBS,
+                   'practice_ids': 'match PRACTICES in packages/core/src/practice.ts (Abuk app)'}), f, indent=1, allow_nan=False)
     with open(os.path.join(OUT, 'county_cdrd.json'), 'w') as f:
-        json.dump({'generated': stamp, 'n': len(counties), 'counties': counties}, f, indent=1)
+        json.dump(json_safe({'generated': stamp, 'n': len(counties), 'counties': counties}), f, indent=1, allow_nan=False)
 
     flat = pd.DataFrame([{
         'county': c['county'], 'state': c['state'], 'pcode': c['pcode'], 'population': c['population'],

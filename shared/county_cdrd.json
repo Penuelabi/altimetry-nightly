@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 08:23 UTC",
+ "generated": "2026-12-03 09:05 UTC",
  "n": 79,
  "counties": [
   {
@@ -13,7 +13,7 @@
    "hazard": 9.98,
    "exposure": 7.21,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -80,7 +80,7 @@
    "hazard": 10.0,
    "exposure": 5.81,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -153,7 +153,7 @@
    "hazard": 9.99,
    "exposure": 5.8,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -220,7 +220,7 @@
    "hazard": 7.98,
    "exposure": 7.73,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -291,7 +291,7 @@
    "hazard": 6.85,
    "exposure": 7.84,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -362,7 +362,7 @@
    "hazard": 6.93,
    "exposure": 7.39,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -433,7 +433,7 @@
    "hazard": 7.16,
    "exposure": 6.64,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -498,7 +498,7 @@
    "hazard": 7.6,
    "exposure": 5.95,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -564,7 +564,7 @@
    "hazard": 4.71,
    "exposure": 6.79,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -635,7 +635,7 @@
    "hazard": 7.33,
    "exposure": 3.6,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -701,7 +701,7 @@
    "hazard": 7.65,
    "exposure": 3.08,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -771,7 +771,7 @@
    "hazard": 3.54,
    "exposure": 6.08,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -831,7 +831,7 @@
    "hazard": 3.57,
    "exposure": 6.05,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -908,7 +908,7 @@
    "hazard": 3.85,
    "exposure": 5.76,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -986,7 +986,7 @@
    "hazard": 2.98,
    "exposure": 6.43,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1046,7 +1046,7 @@
    "hazard": 1.51,
    "exposure": 7.56,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1106,7 +1106,7 @@
    "hazard": 5.25,
    "exposure": 3.21,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1167,7 +1167,7 @@
    "hazard": 3.04,
    "exposure": 5.36,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1227,7 +1227,7 @@
    "hazard": 2.2,
    "exposure": 6.14,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1287,7 +1287,7 @@
    "hazard": 5.65,
    "exposure": 2.63,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1348,7 +1348,7 @@
    "hazard": 2.77,
    "exposure": 5.47,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1419,7 +1419,7 @@
    "hazard": 2.05,
    "exposure": 6.04,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1482,7 +1482,7 @@
    "hazard": 1.64,
    "exposure": 5.15,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1558,7 +1558,7 @@
    "hazard": 2.42,
    "exposure": 4.35,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1618,7 +1618,7 @@
    "hazard": 1.52,
    "exposure": 4.93,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1684,7 +1684,7 @@
    "hazard": 2.5,
    "exposure": 3.92,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1744,7 +1744,7 @@
    "hazard": 0.82,
    "exposure": 5.59,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1810,7 +1810,7 @@
    "hazard": 7.05,
    "exposure": 6.27,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -1871,7 +1871,7 @@
    "hazard": 2.19,
    "exposure": 4.13,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -1934,7 +1934,7 @@
    "hazard": 0.81,
    "exposure": 5.45,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -2010,7 +2010,7 @@
    "hazard": 0.9,
    "exposure": 5.35,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [],
@@ -2066,7 +2066,7 @@
    "hazard": 6.65,
    "exposure": 5.98,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2137,7 +2137,7 @@
    "hazard": 1.24,
    "exposure": 4.6,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -2198,7 +2198,7 @@
    "hazard": 6.51,
    "exposure": 5.55,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2269,7 +2269,7 @@
    "hazard": 0.0,
    "exposure": 5.42,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -2332,7 +2332,7 @@
    "hazard": 6.39,
    "exposure": 4.59,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2393,7 +2393,7 @@
    "hazard": 5.09,
    "exposure": 5.59,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2454,7 +2454,7 @@
    "hazard": 5.0,
    "exposure": 5.14,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2535,7 +2535,7 @@
    "hazard": 0.0,
    "exposure": 4.48,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -2597,7 +2597,7 @@
    "hazard": 2.5,
    "exposure": 7.33,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2657,7 +2657,7 @@
    "hazard": 3.96,
    "exposure": 5.6,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2734,7 +2734,7 @@
    "hazard": 2.1,
    "exposure": 7.28,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2794,7 +2794,7 @@
    "hazard": 0.91,
    "exposure": 3.25,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -2864,7 +2864,7 @@
    "hazard": 1.67,
    "exposure": 7.43,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -2941,7 +2941,7 @@
    "hazard": 2.13,
    "exposure": 6.8,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3017,7 +3017,7 @@
    "hazard": 0.0,
    "exposure": 3.86,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -3078,7 +3078,7 @@
    "hazard": 3.06,
    "exposure": 5.7,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3149,7 +3149,7 @@
    "hazard": 2.24,
    "exposure": 6.32,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3215,7 +3215,7 @@
    "hazard": 3.25,
    "exposure": 4.98,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3283,7 +3283,7 @@
    "hazard": 3.87,
    "exposure": 4.1,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3360,7 +3360,7 @@
    "hazard": 1.56,
    "exposure": 6.29,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3431,7 +3431,7 @@
    "hazard": 1.36,
    "exposure": 5.98,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3513,7 +3513,7 @@
    "hazard": 1.28,
    "exposure": 5.75,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3584,7 +3584,7 @@
    "hazard": 1.42,
    "exposure": 5.57,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3661,7 +3661,7 @@
    "hazard": 0.0,
    "exposure": 2.89,
    "vulnerability": 10.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 4,
    "zones": [
@@ -3723,7 +3723,7 @@
    "hazard": 2.26,
    "exposure": 4.35,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3795,7 +3795,7 @@
    "hazard": 2.46,
    "exposure": 4.04,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3858,7 +3858,7 @@
    "hazard": 2.62,
    "exposure": 3.64,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3936,7 +3936,7 @@
    "hazard": 1.12,
    "exposure": 4.46,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -3997,7 +3997,7 @@
    "hazard": 0.72,
    "exposure": 4.73,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4074,7 +4074,7 @@
    "hazard": 1.1,
    "exposure": 3.99,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4152,7 +4152,7 @@
    "hazard": 0.64,
    "exposure": 4.35,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4228,7 +4228,7 @@
    "hazard": 0.0,
    "exposure": 4.64,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4300,7 +4300,7 @@
    "hazard": 0.0,
    "exposure": 4.05,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4371,7 +4371,7 @@
    "hazard": 0.0,
    "exposure": 3.96,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4444,7 +4444,7 @@
    "hazard": 0.0,
    "exposure": 3.78,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4516,7 +4516,7 @@
    "hazard": 0.0,
    "exposure": 3.65,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4592,7 +4592,7 @@
    "hazard": 0.0,
    "exposure": 3.57,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4665,7 +4665,7 @@
    "hazard": 0.0,
    "exposure": 3.44,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4741,7 +4741,7 @@
    "hazard": 0.8,
    "exposure": 2.32,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4819,7 +4819,7 @@
    "hazard": 0.0,
    "exposure": 2.85,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4897,7 +4897,7 @@
    "hazard": 0.0,
    "exposure": 2.6,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -4969,7 +4969,7 @@
    "hazard": 0.0,
    "exposure": 2.6,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -5047,7 +5047,7 @@
    "hazard": 0.0,
    "exposure": 2.2,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -5124,7 +5124,7 @@
    "hazard": 0.0,
    "exposure": 2.12,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -5197,7 +5197,7 @@
    "hazard": 0.0,
    "exposure": 1.92,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -5270,7 +5270,7 @@
    "hazard": 0.0,
    "exposure": 1.81,
    "vulnerability": 5.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 3,
    "zones": [
@@ -5341,7 +5341,7 @@
    "hazard": 0.63,
    "exposure": 2.45,
    "vulnerability": 0.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 2,
    "zones": [
@@ -5419,7 +5419,7 @@
    "hazard": 0.65,
    "exposure": 1.9,
    "vulnerability": 0.0,
-   "lack_of_coping": NaN,
+   "lack_of_coping": null,
    "data_completeness": 1.0,
    "ipc_phase": 2,
    "zones": [
