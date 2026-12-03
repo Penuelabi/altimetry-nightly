@@ -36,3 +36,9 @@ export interface SharedPayam {
   county_risk_class: string | null; county_vulnerability: number | null; county_lack_of_coping: number | null;
   primary_zone: string | null; hazards: string[]; nbs: string[];
 }
+
+// Rows from the project's own guides that FEWS NET does not carry (shared/extra_calendar.json).
+export interface ExtraSegment { months: number[]; stage: string; label: string }
+export interface ExtraRow { row: string; kind: 'crop' | 'tree' | 'activity' | 'hazard'; site: string; counties: string[]; zones: string[]; note: string; source: string; source_ref: string; segments: ExtraSegment[] }
+export interface CropRank { crop: string; pressure: number; threat: string; group: string; advice: string; source: string }
+export interface ExtraCalendar { rule: string; rows: ExtraRow[]; climate_rank: Record<string, CropRank[]> }

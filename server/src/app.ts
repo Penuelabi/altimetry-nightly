@@ -14,7 +14,7 @@ import { photoGet, photoPut, sheetsAppend } from './adapters/google';
 import { parseInbound, sendSms } from './adapters/sms';
 import { bulletinRowFor, bulletinTable, geeSummary, pull, terrain } from './sources';
 import { sharedFile, sharedPayams } from './shared';
-import type { SharedCalendar, SharedCounty, SharedNbs, SharedPayam } from '@abuk/core';
+import type { ExtraCalendar, SharedCalendar, SharedCounty, SharedNbs, SharedPayam } from '@abuk/core';
 import { resolvePayam, satelliteForPayam } from './satellite';
 import { overview, recentChecks } from './dashboard';
 import { mirrorGauge, mirrorRegister, mirrorStatus } from './mirror';
@@ -302,6 +302,17 @@ app.get('/api/shared/forecast', auth(), async c => {
   const row = bulletinRowFor(await bulletinTable(), county, normName);
   if (!row) return c.json({ error: 'county not in the bulletin' }, 404);
   return c.json({ county: row.county, issued: row.issued, alert: row.alert, forecast: bulletinInputs(row.values) });
+});
+// Other crops, trees, field work and hazards from the project's guides, for one county (its own rows, plus rows
+// extended to its livelihood zones under the certainty rule in build_shared_data.py).
+app.get('/api/shared/extra', auth(), async c => {
+  const q = normName(c.req.query('county') ?? '');
+  if (!q) return c.json({ error: 'county needed' }, 400);
+  const [x, all] = await Promise.all([sharedFile<ExtraCalendar>('extra_calendar.json'), sharedFile<{ counties: SharedCounty[] }>('county_cdrd.json')]);
+  const zones = new Set((all.counties.find(k => normName(k.county) === q)?.zones ?? []).map(z => z.code));
+  const rows = x.rows.filter(r => r.counties.some(k => normName(k) === q) || r.zones.some(z => zones.has(z)));
+  const rankKey = Object.keys(x.climate_rank).find(k => normName(k) === q);
+  return c.json({ rule: x.rule, rows, climateRank: rankKey ? x.climate_rank[rankKey] : [] });
 });
 app.get('/api/shared/calendar', auth(), async c => {
   const cal = await sharedFile<SharedCalendar>('crop_calendar_by_zone.json');

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { SEASON, countiesOf, listPayams, payamAt, payamsOf, statesList, type BulletinInputs, type SharedCounty } from '@abuk/core';
+import { SEASON, countiesOf, listPayams, payamAt, payamsOf, statesList, type BulletinInputs, type CropRank, type ExtraRow, type SharedCounty } from '@abuk/core';
 import { api, explain } from '../api';
 import { openSpecies } from '../store';
 import { usePlace } from '../net';
@@ -11,7 +11,7 @@ import { PayamCard } from './PayamCard';
 
 interface Sel { state: string; county: string; payam: string }
 type Cell = [number, number, string];                 // [month 0-11, half 1|2, stage or '']
-interface ZoneCal { months: string[]; zone: string; name: string; seasonal: Record<string, Cell[]> }
+interface ZoneCal { months: string[]; zone: string; name: string; seasonal: Record<string, Cell[]>; kinds?: Record<string, 'crop' | 'event'> }
 
 const MONTHS = 'JFMAMJJASOND'.split('');
 const COLS = '104px repeat(24,1fr)';
@@ -44,9 +44,10 @@ function useCached<T>(key: string | null, path: string | null) {
 function CalendarGrid({ cal }: { cal: ZoneCal }) {
   const now = new Date(), col = now.getMonth() * 2 + (now.getDate() > 15 ? 1 : 0);
   const rows = Object.entries(cal.seasonal);
-  const crops = rows.filter(([, cells]) => cells.some(c => STAGE[c[2]])).sort((a, b) => a[0].localeCompare(b[0]));
+  const isCrop = (n: string, cells: Cell[]) => (cal.kinds ? cal.kinds[n] === 'crop' : cells.some(c => STAGE[c[2]]));
+  const crops = rows.filter(([n, cells]) => isCrop(n, cells)).sort((a, b) => a[0].localeCompare(b[0]));
   const rank = (n: string) => (n === 'Rainy season' ? -2 : n === 'Lean season' ? -1 : 0);
-  const events = rows.filter(([, cells]) => !cells.some(c => STAGE[c[2]])).sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]));
+  const events = rows.filter(([n, cells]) => !isCrop(n, cells)).sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]));
   const used = Object.keys(STAGE).filter(k => crops.some(([, cells]) => cells.some(c => c[2] === k)));
 
   const line = (name: string, cells: Cell[], crop: boolean) => (
@@ -121,6 +122,79 @@ function Forecast({ county, cal }: { county: string; cal: ZoneCal | null }) {
       {advice.map((a, i) => <p key={i} className="body" style={{ fontSize: 12.5, margin: '6px 0 0' }}>{a}</p>)}
       <p style={{ fontSize: 10.5, color: 'var(--color-neutral-700)', margin: '6px 0 0' }}>
         ECMWF ensemble forecast, run {b.runUtc || f.data.issued || '—'}; county average from the county bulletin. A forecast, not a promise: chances are the share of forecast runs showing it.
+      </p>
+    </div>
+  );
+}
+
+// Other crops, trees, field work and hazards from the project's own guides (not FEWS NET), labelled with their source.
+interface ExtraReply { rule: string; rows: ExtraRow[]; climateRank: CropRank[] }
+const EXTRA_STAGE: Record<string, { label: string; color: string }> = {
+  Nursery: { label: 'Nursery', color: '#8c6d31' }, Plant: { label: 'Plant out', color: '#2ca25f' }, Sow: { label: 'Sow', color: '#7bc96f' },
+  Grow: { label: 'Growing', color: '#c7e9c0' }, Harvest: { label: 'Harvest', color: '#e0a800' }, Work: { label: 'Field work', color: '#9e9ac8' },
+  Hazard: { label: 'Hazard', color: '#f4a582' }
+};
+const RANK_COLOR: Record<string, string> = { Anchor: '#1a9641', Conditional: '#d8a100', Pilot: '#6baed6', 'Not recommended': '#b30000' };
+
+function ExtraCrops({ county }: { county: string }) {
+  const x = useCached<ExtraReply>(`abuk.shared.extra.${county}`, `/api/shared/extra?county=${encodeURIComponent(county)}`);
+  if (!x.data || (!x.data.rows.length && !x.data.climateRank.length)) return null;
+  const m = new Date().getMonth();
+  const C = '104px repeat(12,1fr)';
+  const groups: [string, ExtraRow[]][] = [
+    ['Other crops', x.data.rows.filter(r => r.kind === 'crop')], ['Trees and agroforestry', x.data.rows.filter(r => r.kind === 'tree')],
+    ['Field work', x.data.rows.filter(r => r.kind === 'activity')], ['Hazards by month', x.data.rows.filter(r => r.kind === 'hazard')]
+  ];
+  const used = Object.keys(EXTRA_STAGE).filter(k => x.data!.rows.some(r => r.segments.some(sg => sg.stage === k)));
+  const sources = [...new Set(x.data.rows.map(r => r.source))];
+  return (
+    <div>
+      <div className="kick sm" style={{ padding: '12px 0 4px' }}>Other crops and trees · from project guides</div>
+      <div className="num" style={{ display: 'grid', gridTemplateColumns: C, fontSize: 9.5, textAlign: 'center', borderBottom: '1px solid var(--color-divider)', padding: '4px 0' }}>
+        <span />{MONTHS.map((l, i) => <span key={i} style={{ color: i === m ? '#b30000' : 'var(--color-neutral-700)', fontWeight: i === m ? 700 : 400 }}>{l}</span>)}
+      </div>
+      {groups.filter(([, rs]) => rs.length).map(([title, rs]) => (
+        <div key={title}>
+          <div className="kick sm" style={{ padding: '8px 0 4px' }}>{title}</div>
+          {rs.map(r => (
+            <div key={r.row + r.source} style={{ borderBottom: '1px solid var(--color-divider)', padding: '2px 0' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: C, alignItems: 'center', minHeight: 24 }}>
+                <span style={{ fontSize: 12, gridColumn: '1 / 2', gridRow: 1, paddingRight: 4 }}>{r.row}</span>
+                {r.segments.flatMap((sg, j) => sg.months.map(mm => (
+                  <span key={`${j}-${mm}`} title={`${MONTHS[mm]}: ${sg.label || EXTRA_STAGE[sg.stage]?.label || sg.stage}`}
+                    style={{ gridRow: 1, gridColumn: `${mm + 2} / ${mm + 3}`, height: 12, margin: '0 1px', background: EXTRA_STAGE[sg.stage]?.color ?? '#ccc' }} />
+                )))}
+                <span style={{ gridRow: 1, gridColumn: `${m + 2} / ${m + 3}`, justifySelf: 'center', width: 0, height: '100%', borderLeft: '1px dashed #b30000' }} />
+              </div>
+              {r.kind === 'hazard' && <div style={{ fontSize: 10.5, color: 'var(--color-neutral-700)' }}>Now ({MONTHS[m]}): {r.segments.find(sg => sg.months.includes(m))?.label || '—'}</div>}
+              {r.note && <div style={{ fontSize: 10.5, color: 'var(--color-neutral-700)' }}>{r.note}</div>}
+              <div style={{ fontSize: 10, color: 'var(--color-neutral-700)' }}>
+                {r.zones.length ? `Zone ${r.zones.join(', ')} (extended from ${r.counties.join(', ')})` : `${r.counties.join(', ')} only`} · {r.source_ref}
+              </div>
+            </div>
+          ))}
+        </div>
+      ))}
+      {used.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', fontSize: 11, color: 'var(--color-neutral-700)', padding: '8px 0 0' }}>
+          {used.map(k => <span key={k} style={{ display: 'flex', alignItems: 'center', gap: 5 }}><span style={{ width: 14, height: 9, background: EXTRA_STAGE[k].color, borderRadius: 2 }} />{EXTRA_STAGE[k].label}</span>)}
+        </div>
+      )}
+      {x.data.climateRank.length > 0 && (
+        <div style={{ marginTop: 10 }}>
+          <div className="kick sm" style={{ padding: '4px 0' }}>Which crops suit this county's climate</div>
+          {x.data.climateRank.slice().sort((a, b) => a.pressure - b.pressure).map(c => (
+            <div key={c.crop} style={{ display: 'flex', gap: 8, fontSize: 12, padding: '3px 0', borderBottom: '1px solid var(--color-divider)' }}>
+              <span style={{ width: 92 }}>{c.crop}</span>
+              <span style={{ width: 96, color: RANK_COLOR[c.group] ?? 'inherit', fontWeight: 600 }}>{c.group}</span>
+              <span style={{ flex: 1, color: 'var(--color-neutral-700)' }}>{c.advice}</span>
+            </div>
+          ))}
+          <div style={{ fontSize: 10, color: 'var(--color-neutral-700)', marginTop: 3 }}>Climate pressure 0–1, lower is safer; {x.data.climateRank[0].source}.</div>
+        </div>
+      )}
+      <p style={{ fontSize: 10.5, color: 'var(--color-neutral-700)', margin: '8px 0 0' }}>
+        Source: {sources.join('; ')}. {x.data.rule} Months are starting points: confirm each season with the County Agriculture Department and experienced farmers.
       </p>
     </div>
   );
@@ -225,6 +299,7 @@ export function Season() {
         <p style={{ fontSize: 10.5, color: 'var(--color-neutral-700)', margin: '8px 0 0' }}>
           Source: FEWS NET livelihood zone calendars (zone level, half-month steps). The same calendar is on the GEE map.
         </p>
+        {sel.county && <ExtraCrops county={sel.county} />}
       </div>
 
       <FarmPlan />

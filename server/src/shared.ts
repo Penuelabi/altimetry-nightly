@@ -5,7 +5,7 @@ const TOKEN = () => (process.env.SHARED_DATA_TOKEN ?? '').trim();
 const TTL_MS = 6 * 3600 * 1000;
 const cache = new Map<string, { at: number; data: unknown }>();
 
-export async function sharedFile<T>(name: 'county_cdrd.json' | 'crop_calendar_by_zone.json' | 'nbs_practices.json'): Promise<T> {
+export async function sharedFile<T>(name: 'county_cdrd.json' | 'crop_calendar_by_zone.json' | 'nbs_practices.json' | 'extra_calendar.json'): Promise<T> {
   const hit = cache.get(name);
   if (hit && Date.now() - hit.at < TTL_MS) return hit.data as T;
   try {
