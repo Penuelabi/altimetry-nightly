@@ -37,7 +37,8 @@ function parseCsv(text: string): string[][] {
 
 const NUM = new Set(['area_km2', 'flood_risk_share', 'flood_risk_pctile', 'schools_at_risk', 'health_at_risk', 'buildings_at_risk', 'roads_at_risk_km', 'vci',
   'rain_30d_mm', 'rain_30d_pct_normal', 'rain_last_pentad_mm', 'dry_pentads_running', 'county_vulnerability', 'county_lack_of_coping',
-  'flood_freq', 'flooded_now_share', 'vci_crop', 'crop_share']);
+  'flood_freq', 'flooded_now_share', 'vci_crop', 'crop_share',
+  'H_drought', 'H_flood', 'H_heat', 'H_fire', 'H_future_drying', 'H_composite', 'cdrd_risk']);
 const LIST = new Set(['hazards', 'nbs']);
 
 export async function sharedPayams(): Promise<Record<string, unknown>[]> {

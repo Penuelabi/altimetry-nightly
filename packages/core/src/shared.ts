@@ -35,6 +35,9 @@ export interface SharedPayam {
   // vegetation condition on cropland only, cropland share, the 30-day rain window start and whether the rains are on.
   flood_freq?: number | null; flooded_now_share?: number | null; flood_rank_basis?: string;
   vci_crop?: number | null; crop_share?: number | null; rain_30d_start?: string | null; rainy_season_now?: boolean;
+  // CDRD climate hazard screening (cdrd_hazard.py): hazard indices 0-1, risk and the main hazard.
+  H_drought?: number | null; H_flood?: number | null; H_heat?: number | null; H_fire?: number | null; H_future_drying?: number | null;
+  H_composite?: number | null; cdrd_risk?: number | null; cdrd_risk_class?: string | null; cdrd_main_hazard?: string | null; cdrd_v_source?: string | null;
   rain_30d_mm: number | null; rain_30d_pct_normal: number | null; rain_last_pentad_mm: number | null;
   dry_pentads_running: number | null; rain_newest_pentad_end: string | null; rain_source: string | null;
   county_risk_class: string | null; county_vulnerability: number | null; county_lack_of_coping: number | null;

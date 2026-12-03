@@ -57,6 +57,22 @@ export function PayamCard({ sel }: { sel?: { county: string; payam: string; pcod
       {p.vci_crop != null
         ? row(`Crop condition${p.vci_date ? `, ${day(p.vci_date)}` : ''} (0 worst – 100 best)`, n0(p.vci_crop))
         : row(`Vegetation${p.vci_date ? `, ${day(p.vci_date)}` : ''} (no cropland mapped)`, n0(p.vci))}
+      {p.H_composite != null && (
+        <div style={{ marginTop: 8 }}>
+          <div className="kick sm" style={{ padding: '2px 0' }}>Climate hazards (CDRD screening)</div>
+          {([['Drought and dry spells', p.H_drought], ['Flood and heavy rain', p.H_flood], ['Heat', p.H_heat], ['Fire', p.H_fire], ['Future drying (2041–2060)', p.H_future_drying]] as [string, number | null | undefined][]).map(([k, v]) => (
+            <div key={k} style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 12, padding: '2px 0' }}>
+              <span style={{ width: 150, color: 'var(--color-neutral-700)' }}>{k}</span>
+              <span style={{ flex: 1, height: 8, background: 'var(--color-divider)', borderRadius: 4, overflow: 'hidden' }}>
+                <span style={{ display: 'block', height: '100%', width: `${Math.round(100 * (v ?? 0))}%`, background: (v ?? 0) >= 0.65 ? '#b30000' : (v ?? 0) >= 0.35 ? '#e08a00' : '#4c9a2a' }} />
+              </span>
+              <span className="num" style={{ width: 30, textAlign: 'right' }}>{v == null ? '—' : (v as number).toFixed(2)}</span>
+            </div>
+          ))}
+          {row('Overall climate risk', `${p.cdrd_risk_class ?? '—'}${p.cdrd_main_hazard ? ` · mainly ${p.cdrd_main_hazard}` : ''}`)}
+          <div style={{ fontSize: 10, color: 'var(--color-neutral-700)' }}>0 = lowest, 1 = highest on the CDRD scales (1991–2025 records, CMIP6 for the future). Risk = hazard × exposure × vulnerability; vulnerability is {p.cdrd_v_source === 'default 0.5' ? 'a default until the survey' : 'the county score until the payam survey'}.</div>
+        </div>
+      )}
       </>}
       {c && row('County risk', `${c.risk_class} (rank ${c.risk_rank} of 79)`)}
       {c?.flood_type_label && row('Flood type now', c.flood_type_label)}
