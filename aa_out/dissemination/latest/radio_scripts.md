@@ -1,4 +1,4 @@
-# Radio scripts - 2026-12-03 08:31 UTC
+# Radio scripts - 2026-12-03 12:07 UTC
 
 > Drafts for SSMS / MHADM validation before broadcast. Read slowly; repeat the key action twice.
 

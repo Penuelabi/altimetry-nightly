@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261203_0831",
+ "name": "south-sudan-hydroclimate-aa-20261203_1207",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261203_0831",
- "created": "2026-12-03T08:31:28Z",
+ "version": "20261203_1207",
+ "created": "2026-12-03T12:07:18Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -1498,7 +1498,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 1629,
-   "hash": "sha256:b76eae02534afe05d03de2226d05e3650f367fd34da87a760aa52df92049fad6",
+   "hash": "sha256:6e7c034c529cfd52519d60e9491f3a8d1d9086dc162d9addb29fc33840193230",
    "rows": 6,
    "schema": {
     "fields": [
