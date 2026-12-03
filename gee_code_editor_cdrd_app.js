@@ -50,6 +50,8 @@ layers.dry = ui.Map.Layer(paint(payams, 'dry_pentads_running', ['ffffff', 'fee08
   'Running dry pentads (payam, rainy season only)', false, 0.8);
 layers.vci = ui.Map.Layer(paint(payams, 'vci_crop', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], 0, 100), {},
   'Crop condition, VCI on cropland (payam, 0 = worst on record, 100 = best)', false, 0.8);
+layers.cdrd = ui.Map.Layer(paint(payams, 'cdrd_risk', RISK_PALETTE, 0.15, 0.65), {},
+  'Climate risk, CDRD screening (payam)', false, 0.8);
 layers.hot = ui.Map.Layer(paint(payams, 'flood_risk_pctile', ['f7fbff', '6baed6', '08306b'], 0, 100), {},
   'Flood rank (payam, 100 = floods most often)', false, 0.8);
 layers.flood = ui.Map.Layer(flood, {palette: ['0b3d91']}, 'Maximum flood extent (Sentinel-1)', false, 0.85);
@@ -62,7 +64,7 @@ var map = ui.Map();
 map.setOptions('HYBRID');
 map.setCenter(30.5, 7.2, 6);
 map.style().set('cursor', 'crosshair');
-['risk', 'rain', 'dry', 'vci', 'hot', 'flood', 'edges', 'payamEdges', 'stations'].forEach(function(k) { map.layers().add(layers[k]); });
+['risk', 'cdrd', 'rain', 'dry', 'vci', 'hot', 'flood', 'edges', 'payamEdges', 'stations'].forEach(function(k) { map.layers().add(layers[k]); });
 
 // ---------- 2. side panel ----------
 var panel = ui.Panel({style: {width: '420px', padding: '8px'}});
@@ -73,6 +75,7 @@ panel.add(ui.Label('79 counties, 512 payams. Click the map for the county and pa
 var layerSelect = ui.Select({
   items: [
     {label: 'County risk score', value: 'risk'},
+    {label: 'Climate risk, CDRD screening (payam)', value: 'cdrd'},
     {label: 'Rain, last 30 days, % of normal', value: 'rain'},
     {label: 'Running dry pentads', value: 'dry'},
     {label: 'Crop condition (VCI, cropland)', value: 'vci'},
@@ -80,7 +83,7 @@ var layerSelect = ui.Select({
   ],
   value: 'risk',
   onChange: function(v) {
-    ['risk', 'rain', 'dry', 'vci', 'hot'].forEach(function(k) { layers[k].setShown(k === v); });
+    ['risk', 'cdrd', 'rain', 'dry', 'vci', 'hot'].forEach(function(k) { layers[k].setShown(k === v); });
     legendBox.clear();
     legendBox.add(legendFor(v));
   },
@@ -92,6 +95,7 @@ panel.add(layerSelect);
 function legendFor(k) {
   var spec = {
     risk: ['Risk score (2 low, 8 very high)', RISK_PALETTE, '2', '8'],
+    cdrd: ['CDRD climate risk (0.15 very low to 0.65 very high)', RISK_PALETTE, '0.15', '0.65'],
     rain: ['30-day rain, % of normal', RAIN_PALETTE, '0', '150+'],
     dry: ['Dry pentads in a row', ['ffffff', 'fee08b', 'f46d43', 'a50026'], '0', '4+'],
     vci: ['Crop condition (VCI on cropland)', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], '0 worst', '100 best'],
@@ -262,6 +266,12 @@ function showPayam(p) {
   resultBox.add(line(p.vci_crop !== null && p.vci_crop !== undefined
     ? 'Crop condition (VCI on cropland, ' + p.vci_date + '): ' + fmt(p.vci_crop) + ' of 100'
     : 'Vegetation (no cropland mapped, ' + p.vci_date + '): ' + fmt(p.vci) + ' of 100'));
+  if (p.H_composite !== undefined && p.H_composite !== null) {
+    resultBox.add(line('Climate hazards (CDRD, 0 low to 1 high): drought ' + fmt(p.H_drought, 2) + ' | flood ' + fmt(p.H_flood, 2) +
+      ' | heat ' + fmt(p.H_heat, 2) + ' | fire ' + fmt(p.H_fire, 2) + ' | future drying ' + fmt(p.H_future_drying, 2)));
+    resultBox.add(line('Climate risk: ' + p.cdrd_risk_class + ' (' + fmt(p.cdrd_risk, 2) + '), mainly ' + p.cdrd_main_hazard +
+      '. Vulnerability: ' + p.cdrd_v_source + '.', {fontWeight: 'bold'}));
+  }
 }
 
 function showStation(p) {
