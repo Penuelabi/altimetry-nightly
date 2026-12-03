@@ -29,6 +29,7 @@ jobs:
           python-version: '3.12'
       - run: pip install earthengine-api pandas
       - run: python cdrd_hazard.py
+      - run: python cdrd_hazard_score.py
       - name: Commit hazard tables to main (full runs only)
         if: ${{ github.event.inputs.counties == '' }}
         run: |
