@@ -6,6 +6,7 @@ import { usePlace } from '../net';
 interface Reply { payam: SharedPayam | null; county: SharedCounty | null; generated: string }
 const KEY = (p: string) => `abuk.shared.payam.${p}`;
 // -1 in the exposure data means "too many to count"; show it as unknown, not as a number.
+const day = (iso: string | null | undefined) => (iso ? new Date(iso.slice(0, 10)).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '—');
 const n0 = (v: number | null | undefined) => (v == null || v < 0 ? '—' : String(Math.round(v)));
 
 // What the shared county/payam data says about the payam the phone is in: flood rank, rain against normal,
@@ -46,20 +47,23 @@ export function PayamCard({ sel }: { sel?: { county: string; payam: string; pcod
       <div className="kick sm">{p ? `${p.payam}, ${p.county}` : `${c?.county} county`} · shared risk data</div>
       {!p && place.payam && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>No payam-level figures for {place.payam}; showing the county.</p>}
       {p && <>
-      {p.flood_hotspot && <p className="body" style={{ fontSize: 12.5, margin: '6px 0 2px', fontWeight: 600 }}>Flood hotspot: this payam is in the top fifth for flood risk.</p>}
-      {row('Flood-risk rank (100 = highest)', n0(p.flood_risk_pctile))}
-      {row('Area at flood risk', p.flood_risk_share == null ? '—' : `${Math.round(100 * p.flood_risk_share)}%`)}
-      {row('At risk: schools / health / buildings', `${n0(p.schools_at_risk)} / ${n0(p.health_at_risk)} / ${n0(p.buildings_at_risk)}`)}
-      {row('Rain, last 30 days', p.rain_30d_mm == null ? '—' : `${n0(p.rain_30d_mm)} mm (${n0(p.rain_30d_pct_normal)}% of normal)`)}
-      {row('Dry pentads in a row', dry ? `${dry} (${dry * 5} days)` : 'none')}
-      {row('Vegetation condition (0–100)', n0(p.vci))}
+      {p.flood_hotspot && <p className="body" style={{ fontSize: 12.5, margin: '6px 0 2px', fontWeight: 600 }}>Flood hotspot: among the fifth of payams that flood most often.</p>}
+      {p.flood_freq != null && row('Floods in a typical year', `${Math.round(100 * p.flood_freq)}% of the payam`)}
+      {p.flooded_now_share != null && row('Flooded this season', `${Math.round(100 * p.flooded_now_share)}% of the payam`)}
+      {row('Flood rank among 512 payams (100 = most often)', n0(p.flood_risk_pctile))}
+      {row('On flood-prone land: schools / health / buildings', `${n0(p.schools_at_risk)} / ${n0(p.health_at_risk)} / ${n0(p.buildings_at_risk)}`)}
+      {row(`Rain ${p.rain_30d_start ? `${day(p.rain_30d_start)}–${day(p.rain_newest_pentad_end)}` : 'last 30 days'}`, p.rain_30d_mm == null ? '—' : `${n0(p.rain_30d_mm)} mm${p.rain_30d_pct_normal == null ? ' (normal near zero)' : ` (${n0(p.rain_30d_pct_normal)}% of normal)`}`)}
+      {row('Dry pentads in a row', p.rainy_season_now === false ? 'dry season, not counted' : dry ? `${dry} (${dry * 5} days)` : 'none')}
+      {p.vci_crop != null
+        ? row(`Crop condition${p.vci_date ? `, ${day(p.vci_date)}` : ''} (0 worst – 100 best)`, n0(p.vci_crop))
+        : row(`Vegetation${p.vci_date ? `, ${day(p.vci_date)}` : ''} (no cropland mapped)`, n0(p.vci))}
       </>}
       {c && row('County risk', `${c.risk_class} (rank ${c.risk_rank} of 79)`)}
       {c?.flood_type_label && row('Flood type now', c.flood_type_label)}
       {c && c.now.length > 0 && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>On the zone calendar now: {c.now.join(', ')}.</p>}
       {practices.length > 0 && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>Practices to promote here: {practices.join(', ')}. See Guide › Farming.</p>}
       <p style={{ fontSize: 10.5, color: 'var(--color-neutral-700)', margin: '6px 0 0' }}>
-        {p ? `Rain to ${p.rain_newest_pentad_end ?? '—'} (${p.rain_source ?? '—'}); ` : ''}data built {r.generated}. Risk class, vulnerability and coping are the county's, not the payam's.
+        {p ? `Rain to ${p.rain_newest_pentad_end ?? '—'} (${p.rain_source ?? '—'}); ` : ''}data built {r.generated}. Floods: Sentinel-1 radar, mid-September 2017–2025 and this season. Crop condition: MODIS, cropland from ESA WorldCover. Risk class, vulnerability and coping are the county's, not the payam's.
         {cached && err ? ` Offline: showing the last copy saved on this phone.` : ''}
       </p>
     </div>

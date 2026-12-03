@@ -31,6 +31,10 @@ export interface SharedPayam {
   area_km2: number | null; flood_risk_share: number | null; flood_risk_pctile: number | null; flood_hotspot: boolean;
   schools_at_risk: number | null; health_at_risk: number | null; buildings_at_risk: number | null; roads_at_risk_km: number | null;
   vci: number | null; vci_date: string | null;
+  // Added Dec 2026: flood frequency (share of the payam flooded in a typical year), share flooded this season,
+  // vegetation condition on cropland only, cropland share, the 30-day rain window start and whether the rains are on.
+  flood_freq?: number | null; flooded_now_share?: number | null; flood_rank_basis?: string;
+  vci_crop?: number | null; crop_share?: number | null; rain_30d_start?: string | null; rainy_season_now?: boolean;
   rain_30d_mm: number | null; rain_30d_pct_normal: number | null; rain_last_pentad_mm: number | null;
   dry_pentads_running: number | null; rain_newest_pentad_end: string | null; rain_source: string | null;
   county_risk_class: string | null; county_vulnerability: number | null; county_lack_of_coping: number | null;

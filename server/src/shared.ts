@@ -36,7 +36,8 @@ function parseCsv(text: string): string[][] {
 }
 
 const NUM = new Set(['area_km2', 'flood_risk_share', 'flood_risk_pctile', 'schools_at_risk', 'health_at_risk', 'buildings_at_risk', 'roads_at_risk_km', 'vci',
-  'rain_30d_mm', 'rain_30d_pct_normal', 'rain_last_pentad_mm', 'dry_pentads_running', 'county_vulnerability', 'county_lack_of_coping']);
+  'rain_30d_mm', 'rain_30d_pct_normal', 'rain_last_pentad_mm', 'dry_pentads_running', 'county_vulnerability', 'county_lack_of_coping',
+  'flood_freq', 'flooded_now_share', 'vci_crop', 'crop_share']);
 const LIST = new Set(['hazards', 'nbs']);
 
 export async function sharedPayams(): Promise<Record<string, unknown>[]> {
@@ -48,7 +49,7 @@ export async function sharedPayams(): Promise<Record<string, unknown>[]> {
     const [head, ...body] = parseCsv(await res.text());
     const data = body.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((k, i) => {
       const v = r[i];
-      return [k, NUM.has(k) ? (v === '' ? null : Number(v)) : LIST.has(k) ? (v ? v.split(';') : []) : k === 'flood_hotspot' ? v === 'True' : (v === '' ? null : v)];
+      return [k, NUM.has(k) ? (v === '' ? null : Number(v)) : LIST.has(k) ? (v ? v.split(';') : []) : k === 'flood_hotspot' || k === 'rainy_season_now' ? v === 'True' : (v === '' ? null : v)];
     })));
     cache.set('payam_cdrd.csv', { at: Date.now(), data });
     return data;
