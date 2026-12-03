@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { SEASON, countiesOf, listPayams, payamAt, payamsOf, statesList, type SharedCounty } from '@abuk/core';
+import { SEASON, countiesOf, listPayams, payamAt, payamsOf, statesList, type BulletinInputs, type SharedCounty } from '@abuk/core';
 import { api, explain } from '../api';
 import { openSpecies } from '../store';
 import { usePlace } from '../net';
@@ -79,6 +79,53 @@ function CalendarGrid({ cal }: { cal: ZoneCal }) {
   );
 }
 
+// Rain forecast for the chosen county: the county bulletin's ECMWF ensemble (week 1 and 2, spell and heavy-rain
+// chances, daily chance of rain), with plain advice tied to what the calendar says is due now.
+interface ForecastReply { county: string; issued: string; alert: string; forecast: BulletinInputs }
+const DRY_MONTHS = [10, 11, 0, 1, 2];        // Nov-Mar: a dry spell is the normal state, not news
+
+function Forecast({ county, cal }: { county: string; cal: ZoneCal | null }) {
+  const f = useCached<ForecastReply>(`abuk.shared.forecast.${county}`, `/api/shared/forecast?county=${encodeURIComponent(county)}`);
+  if (!f.data) return <p className="sub">{f.err ? `Forecast not available: ${f.err}` : 'Loading forecast…'}</p>;
+  const b = f.data.forecast, r0 = (v: number | null) => (v == null ? '—' : String(Math.round(v)));
+  const wk = (x: BulletinInputs['week1']) => (x.median == null ? '—' : `${r0(x.median)} mm${x.p20 != null && x.p80 != null ? ` (likely ${r0(x.p20)}–${r0(x.p80)})` : ''}`);
+  const pct = (v: number | null) => (v == null ? '—' : `${Math.round(v * 100)}%`);
+  const now = new Date(), m = now.getMonth(), h = now.getDate() > 15 ? 2 : 1, drySeason = DRY_MONTHS.includes(m);
+  const sowingNow = cal ? Object.entries(cal.seasonal).filter(([, cells]) => cells.some(c => c[0] === m && c[1] === h && c[2] === 'Sowing')).map(([n]) => n) : [];
+  const advice: string[] = [];
+  if (b.pDrySpell != null && b.pDrySpell >= 0.6) advice.push(drySeason
+    ? 'A dry week is likely, as is normal at this time of year.'
+    : `A dry spell of 7 days is likely in the next 15 days${sowingNow.length ? `: hold sowing of ${sowingNow.join(', ')} until the rain returns` : ''}. Mulch and keep water in basins.`);
+  if (b.pHeavy != null && b.pHeavy >= 0.3) advice.push('Heavy rain (50 mm or more) is possible in week 1: clear drains, keep grain and seed off the floor.');
+  if (b.pWetSpell != null && b.pWetSpell >= 0.5 && !drySeason) advice.push(`Several wet days in a row are likely in week 1${sowingNow.length ? `: a good window to sow ${sowingNow.join(', ')} if the land is ready` : ''}.`);
+  const row = (k: string, v: string) => <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5, padding: '2px 0' }}><span style={{ color: 'var(--color-neutral-700)' }}>{k}</span><span className="num">{v}</span></div>;
+  return (
+    <div style={{ border: '1px solid var(--color-divider)', borderRadius: 10, padding: '10px 12px' }}>
+      <div className="kick sm">{f.data.county} · rain forecast</div>
+      {row('Next 7 days', wk(b.week1))}
+      {row('Days 8–14', wk(b.week2))}
+      {row('Chance of a 7-day dry spell (15 days)', pct(b.pDrySpell))}
+      {row('Chance of 3 wet days in a row (week 1)', pct(b.pWetSpell))}
+      {row('Chance of 50 mm or more (week 1)', pct(b.pHeavy))}
+      {b.pWetByDay.length > 0 && (
+        <div style={{ margin: '8px 0 2px' }}>
+          <div style={{ fontSize: 11, color: 'var(--color-neutral-700)', marginBottom: 3 }}>Chance of rain each day</div>
+          <div style={{ display: 'flex', alignItems: 'flex-end', gap: 2, height: 44 }}>
+            {b.pWetByDay.map(d => <div key={d.day} title={`${d.day}: ${Math.round(d.p * 100)}%`} style={{ flex: 1, height: `${Math.max(2, d.p * 100)}%`, background: '#4c78a8', borderRadius: '2px 2px 0 0' }} />)}
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--color-neutral-700)' }}>
+            <span>{b.pWetByDay[0].day}</span><span>{b.pWetByDay[b.pWetByDay.length - 1].day}</span>
+          </div>
+        </div>
+      )}
+      {advice.map((a, i) => <p key={i} className="body" style={{ fontSize: 12.5, margin: '6px 0 0' }}>{a}</p>)}
+      <p style={{ fontSize: 10.5, color: 'var(--color-neutral-700)', margin: '6px 0 0' }}>
+        ECMWF ensemble forecast, run {b.runUtc || f.data.issued || '—'}; county average from the county bulletin. A forecast, not a promise: chances are the share of forecast runs showing it.
+      </p>
+    </div>
+  );
+}
+
 // The Abuk farm plan from the app design (ridge / slope / basin). Not FEWS NET; kept for the Abuk site.
 function FarmPlan() {
   const m = new Date().getMonth();
@@ -148,6 +195,7 @@ export function Season() {
       </div>
 
       {sel.county && <PayamCard sel={{ county: sel.county, payam: sel.payam, pcode }} />}
+      {sel.county && <Forecast county={sel.county} cal={cal.data} />}
 
       <div>
         <div className="kick sm" style={{ padding: '4px 0' }}>FEWS NET crop calendar</div>

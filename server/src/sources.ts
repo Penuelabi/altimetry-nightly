@@ -140,3 +140,33 @@ export async function terrain(lat: number, lon: number) {
     slopePct: slopeDeg === null ? null : Math.round(Math.tan(slopeDeg * Math.PI / 180) * 1000) / 10
   };
 }
+
+
+// The whole county bulletin table (county_bulletin_latest.csv, or the workbook), cached for 30 minutes.
+let bulletinCache: { at: number; rows: unknown[][] } | null = null;
+export async function bulletinTable(): Promise<unknown[][]> {
+  if (bulletinCache && Date.now() - bulletinCache.at < 30 * 60 * 1000) return bulletinCache.rows;
+  need('google');
+  const folder = await driveFind(cfg.driveFolder, 'county_bulletin');
+  if (!folder) throw new Error('county_bulletin folder not found');
+  let rows: unknown[][] | null = null;
+  const csv = await driveFind(folder.id, 'county_bulletin_latest.csv');
+  if (csv) rows = parseCsv((await driveDownload(csv)).toString('utf8'));
+  else {
+    const f = await driveFind(folder.id, 'county_bulletin_latest.xlsx');
+    if (!f) throw new Error('county_bulletin_latest.csv not found');
+    const sheets = await readXlsxFile(await driveDownload(f));
+    rows = (sheets.find(sh => (sh.data[0] ?? []).some(h => /county|adm2/i.test(String(h ?? '')))) ?? sheets[0]).data as unknown[][];
+  }
+  bulletinCache = { at: Date.now(), rows };
+  return rows;
+}
+
+// The bulletin row for a county, matched on a normalised name (the app's boundary file spells a few counties differently).
+export function bulletinRowFor(rows: unknown[][], county: string, norm: (s: string) => string): BulletinRow | null {
+  const [head, ...body] = rows;
+  if (!head) return null;
+  const ci = head.map(h => String(h ?? '').trim()).findIndex(c => /county|adm2/i.test(c));
+  const row = body.find(r => norm(String(r[ci >= 0 ? ci : 0] ?? '')) === norm(county));
+  return row ? bulletinFrom([head, row], String(row[ci >= 0 ? ci : 0])) : null;
+}

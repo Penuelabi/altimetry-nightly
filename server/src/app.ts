@@ -2,7 +2,7 @@ import { Hono, type Context } from 'hono';
 import { cors } from 'hono/cors';
 import { serveStatic } from '@hono/node-server/serve-static';
 import type { AdminLoc, ContactKind, GaugeReading, Role, SignupRequest, SyncRecord } from '@abuk/core';
-import { countyArea, nearestStations, type ExposureResult, type StationLevels } from '@abuk/core';
+import { bulletinInputs, countyArea, nearestStations, type ExposureResult, type StationLevels } from '@abuk/core';
 import { stationHistory } from './stations';
 import { countyExposure, exposureTable, findExposure } from './exposure';
 import { relationFor, relationTable } from './relation';
@@ -12,7 +12,7 @@ import { EXPIRY_DAYS, PIN, PIN_LOCK_MIN, PIN_MAX_FAILS, SIGNUP_MAX_PENDING, chan
 import { readJson, updateJson } from './adapters/github';
 import { photoGet, photoPut, sheetsAppend } from './adapters/google';
 import { parseInbound, sendSms } from './adapters/sms';
-import { geeSummary, pull, terrain } from './sources';
+import { bulletinRowFor, bulletinTable, geeSummary, pull, terrain } from './sources';
 import { sharedFile, sharedPayams } from './shared';
 import type { SharedCalendar, SharedCounty, SharedNbs, SharedPayam } from '@abuk/core';
 import { resolvePayam, satelliteForPayam } from './satellite';
@@ -294,6 +294,14 @@ app.get('/api/shared/payam', auth(), async c => {
   const FT: Record<string, string> = { F: 'river flood', P: 'local rain flood', B: 'river and local rain', N: 'neither high' };
   // payam is null when only the county is known: the app then shows the county part alone.
   return c.json({ payam: hit, county: cty ? { ...cty, flood_type_label: cty.flood_type ? FT[cty.flood_type] : undefined } : null, generated: all.generated });
+});
+// Rain forecast for any county: the county bulletin's ECMWF ensemble columns (week 1 and 2, spell and heavy-rain chances, daily wet chance).
+app.get('/api/shared/forecast', auth(), async c => {
+  const county = c.req.query('county') ?? '';
+  if (!county) return c.json({ error: 'county needed' }, 400);
+  const row = bulletinRowFor(await bulletinTable(), county, normName);
+  if (!row) return c.json({ error: 'county not in the bulletin' }, 404);
+  return c.json({ county: row.county, issued: row.issued, alert: row.alert, forecast: bulletinInputs(row.values) });
 });
 app.get('/api/shared/calendar', auth(), async c => {
   const cal = await sharedFile<SharedCalendar>('crop_calendar_by_zone.json');
