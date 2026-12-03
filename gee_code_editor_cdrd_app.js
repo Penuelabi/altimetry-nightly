@@ -48,10 +48,10 @@ layers.rain = ui.Map.Layer(paint(payams, 'rain_30d_pct_normal', RAIN_PALETTE, 0,
   'Rain, last 30 days, % of normal (payam)', false, 0.8);
 layers.dry = ui.Map.Layer(paint(payams, 'dry_pentads_running', ['ffffff', 'fee08b', 'f46d43', 'a50026'], 0, 4), {},
   'Running dry pentads (payam, rainy season only)', false, 0.8);
-layers.vci = ui.Map.Layer(paint(payams, 'vci', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], 0, 100), {},
-  'Vegetation condition, VCI (payam, 0 = worst on record, 100 = best)', false, 0.8);
+layers.vci = ui.Map.Layer(paint(payams, 'vci_crop', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], 0, 100), {},
+  'Crop condition, VCI on cropland (payam, 0 = worst on record, 100 = best)', false, 0.8);
 layers.hot = ui.Map.Layer(paint(payams, 'flood_risk_pctile', ['f7fbff', '6baed6', '08306b'], 0, 100), {},
-  'Flood-risk rank (payam, 100 = highest)', false, 0.8);
+  'Flood rank (payam, 100 = floods most often)', false, 0.8);
 layers.flood = ui.Map.Layer(flood, {palette: ['0b3d91']}, 'Maximum flood extent (Sentinel-1)', false, 0.85);
 layers.edges = ui.Map.Layer(counties.style({color: '444444', fillColor: '00000000', width: 1}), {}, 'County boundaries', true);
 layers.payamEdges = ui.Map.Layer(payams.style({color: '888888', fillColor: '00000000', width: 0.5}), {}, 'Payam boundaries', false);
@@ -75,8 +75,8 @@ var layerSelect = ui.Select({
     {label: 'County risk score', value: 'risk'},
     {label: 'Rain, last 30 days, % of normal', value: 'rain'},
     {label: 'Running dry pentads', value: 'dry'},
-    {label: 'Vegetation condition (VCI)', value: 'vci'},
-    {label: 'Flood-risk rank (payam)', value: 'hot'}
+    {label: 'Crop condition (VCI, cropland)', value: 'vci'},
+    {label: 'Flood rank (how often a payam floods)', value: 'hot'}
   ],
   value: 'risk',
   onChange: function(v) {
@@ -94,8 +94,8 @@ function legendFor(k) {
     risk: ['Risk score (2 low, 8 very high)', RISK_PALETTE, '2', '8'],
     rain: ['30-day rain, % of normal', RAIN_PALETTE, '0', '150+'],
     dry: ['Dry pentads in a row', ['ffffff', 'fee08b', 'f46d43', 'a50026'], '0', '4+'],
-    vci: ['Vegetation condition index (VCI)', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], '0 worst', '100 best'],
-    hot: ['Flood-risk rank among payams', ['f7fbff', '6baed6', '08306b'], '0', '100']
+    vci: ['Crop condition (VCI on cropland)', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], '0 worst', '100 best'],
+    hot: ['Flood rank among payams (how often)', ['f7fbff', '6baed6', '08306b'], '0', '100']
   }[k];
   var gradient = ee.Image.pixelLonLat().select('longitude');
   var bar = ui.Thumbnail({
@@ -248,12 +248,20 @@ function showCounty(p) {
 
 function showPayam(p) {
   resultBox.add(heading('Payam: ' + p.payam));
-  resultBox.add(line('Flood-risk share of area: ' + fmt(100 * p.flood_risk_share) + '% (rank ' + fmt(p.flood_risk_pctile) +
-    ' of 100; the top fifth are flood hotspots)' + (p.flood_hotspot ? '  HOTSPOT' : '')));
-  resultBox.add(line('At risk: ' + fmt(p.schools_at_risk) + ' schools, ' + fmt(p.health_at_risk) + ' health facilities, ' +
-    fmt(p.buildings_at_risk) + ' buildings, ' + fmt(p.roads_at_risk_km) + ' km of road'));
-  resultBox.add(line('Rain, last 30 days: ' + fmt(p.rain_30d_mm) + ' mm (' + fmt(p.rain_30d_pct_normal) + '% of normal); last pentad ' +
-    fmt(p.rain_last_pentad_mm) + ' mm; dry pentads running ' + fmt(p.dry_pentads_running)));
+  if (p.flood_freq !== undefined && p.flood_freq !== null) {
+    resultBox.add(line('Floods in a typical year: ' + fmt(100 * p.flood_freq) + '% of the payam | flooded this season: ' +
+      fmt(100 * p.flooded_now_share) + '%'));
+  }
+  resultBox.add(line('Flood rank: ' + fmt(p.flood_risk_pctile) + ' of 100 (how often it floods; the top fifth are hotspots)' +
+    (p.flood_hotspot ? '  HOTSPOT' : '')));
+  resultBox.add(line('On flood-prone land: ' + fmt(p.schools_at_risk) + ' schools, ' + fmt(p.health_at_risk) + ' health facilities, ' +
+    (p.buildings_at_risk < 0 ? 'buildings not counted' : fmt(p.buildings_at_risk) + ' buildings') + ', ' + fmt(p.roads_at_risk_km) + ' km of road'));
+  resultBox.add(line('Rain ' + (p.rain_30d_start ? p.rain_30d_start + ' to ' + p.rain_newest_pentad_end : 'last 30 days') + ': ' +
+    fmt(p.rain_30d_mm) + ' mm (' + (p.rain_30d_pct_normal === null || p.rain_30d_pct_normal === undefined ? 'normal near zero' : fmt(p.rain_30d_pct_normal) + '% of normal') +
+    '); dry pentads: ' + (p.rainy_season_now === false ? 'dry season, not counted' : fmt(p.dry_pentads_running))));
+  resultBox.add(line(p.vci_crop !== null && p.vci_crop !== undefined
+    ? 'Crop condition (VCI on cropland, ' + p.vci_date + '): ' + fmt(p.vci_crop) + ' of 100'
+    : 'Vegetation (no cropland mapped, ' + p.vci_date + '): ' + fmt(p.vci) + ' of 100'));
 }
 
 function showStation(p) {

@@ -118,6 +118,11 @@ def key(s):
     return re.sub(r'[^a-z0-9]', '', str(s).lower())
 
 
+ROW_RENAME = {'Cow peas': 'Cowpeas'}
+NON_CROP = {'Agricultural labor peak', 'Wild foods'}
+CROP_STAGES = {'Land prep', 'Sowing', 'Weeding', 'Harvest/Thresh.', 'Green Cons.'}
+
+
 def build_calendar():
     d = read('shared/source/livelihood_calendars_parsed.csv').fillna('')
     d['m'] = d['month'].map({m: i for i, m in enumerate(MONTHS)})
@@ -125,12 +130,16 @@ def build_calendar():
     bad = d[d['m'].isna() | d['h'].isna()]
     if len(bad):
         sys.exit(f'{len(bad)} calendar rows have an unknown month or half')
+    # Same crop spelled two ways in the source file; rows FEWS NET marks with stages that are not crops.
+    d['row'] = d['row'].replace(ROW_RENAME)
     out = {}
     for (zone, name), g in d.groupby(['zone', 'zone_name']):
         z = {'name': name, 'seasonal': {}, 'consumption': {}}
         for (cal, row), r in g.groupby(['calendar', 'row']):
             cells = sorted({(int(a), int(b), s) for a, b, s in zip(r['m'], r['h'], r['stage_or_source'])})
             z[cal][row] = [list(c) for c in cells]
+        z['kinds'] = {row: ('crop' if row not in NON_CROP and any(c[2] in CROP_STAGES for c in cells) else 'event')
+                      for row, cells in z['seasonal'].items()}
         out[zone] = z
     return out
 
@@ -301,7 +310,10 @@ def build_payam(counties):
             'area_km2': area or None, 'flood_risk_share': share,
             'schools_at_risk': (p or {}).get('schools_risk'), 'health_at_risk': (p or {}).get('health_risk'),
             'buildings_at_risk': (p or {}).get('buildings_risk'), 'roads_at_risk_km': (p or {}).get('roads_risk_km'),
-            'vci': getattr(r, 'vci', None), 'vci_date': getattr(r, 'vci_date', None),
+            'flood_freq': getattr(r, 'flood_freq', None), 'flooded_now_share': getattr(r, 'flooded_now', None),
+            'vci': getattr(r, 'vci', None), 'vci_crop': getattr(r, 'vci_crop', None), 'crop_share': getattr(r, 'crop_share', None),
+            'vci_date': getattr(r, 'vci_date', None),
+            'rain_30d_start': getattr(r, 'rain_30d_start', None), 'rainy_season_now': bool(getattr(r, 'rainy_season_now', False)),
             'rain_30d_mm': r.rain_30d_mm, 'rain_30d_pct_normal': r.rain_30d_pct_normal,
             'rain_last_pentad_mm': r.rain_last_pentad_mm, 'dry_pentads_running': r.dry_pentads_running,
             'rain_newest_pentad_end': r.newest_pentad_end, 'rain_source': r.sources,
@@ -312,14 +324,18 @@ def build_payam(counties):
     df = pd.DataFrame(rows)
     # The cache's at-risk share is high almost everywhere in the Sudd (median ~0.8), so an absolute cut-off says
     # nothing. Rank instead: hotspot = the top fifth of payams by share (ties share a rank, so a few more can qualify).
-    df['flood_risk_pctile'] = (df['flood_risk_share'].rank(pct=True, method='average') * 100).round(0)
+    # Rank on flood frequency (share of the payam that floods in a typical year), not on the broad at-risk share
+    # (flooded this season OR in any 2 baseline years), which is high almost everywhere. Hotspot = top fifth.
+    basis = 'flood_freq' if 'flood_freq' in df and df['flood_freq'].notna().any() else 'flood_risk_share'
+    df['flood_rank_basis'] = basis
+    df['flood_risk_pctile'] = (pd.to_numeric(df[basis], errors='coerce').rank(pct=True, method='average') * 100).round(0)
     df['flood_hotspot'] = df['flood_risk_pctile'] >= 80
     df.to_csv(os.path.join(OUT, 'payam_cdrd.csv'), index=False)
     # county rain = mean of its payams (not area-weighted; payam sizes in one county are similar enough for a 30-day signal)
     g = df.groupby('county').agg(rain_30d_pct_normal=('rain_30d_pct_normal', 'mean'),
                                  dry_pentads_running=('dry_pentads_running', 'max'),
                                  rain_newest_pentad_end=('rain_newest_pentad_end', 'first'),
-                                 vci=('vci', 'mean'))
+                                 vci=('vci', 'mean'), vci_crop=('vci_crop', 'mean'), flood_freq=('flood_freq', 'mean'))
     for c in counties:
         if c['county'] in g.index:
             x = g.loc[c['county']]
@@ -327,6 +343,8 @@ def build_payam(counties):
             c['dry_pentads_running'] = int(x.dry_pentads_running)
             c['rain_newest_pentad_end'] = x.rain_newest_pentad_end
             c['vci'] = None if pd.isna(x.vci) else round(float(x.vci))
+            c['vci_crop'] = None if pd.isna(x.vci_crop) else round(float(x.vci_crop))
+            c['flood_freq'] = None if pd.isna(x.flood_freq) else round(float(x.flood_freq), 3)
     print(f'payam layer: {len(df)} payams, {unmatched} without an exposure-cache match, '
           f'{int(df.flood_hotspot.sum())} flood hotspots')
     return df
@@ -376,6 +394,56 @@ def json_safe(o):
     return o
 
 
+# Rows from the project's own guides that FEWS NET does not carry (other crops, trees, field work, hazards).
+# A row covers the counties its source covers. It is extended to a whole livelihood zone only when that is certain:
+# the source county lies at least ZONE_CERTAIN_SHARE in one zone, the row is rain-fed (not flood recession, riverside
+# or irrigated, which depend on the site), it is not a hazard row, and FEWS NET has no row for that crop in the zone.
+ZONE_CERTAIN_SHARE = 0.75
+
+
+def month_list(spec):
+    a, _, b = str(spec).partition('-')
+    a, b = int(a), int(b or a)
+    return [(m - 1) % 12 for m in (range(a, b + 1) if b >= a else list(range(a, 13)) + list(range(1, b + 1)))]
+
+
+def build_extra(calendar, counties):
+    src = read('shared/source/extra_calendar.csv').fillna('')
+    ranks = read('shared/source/crop_climate_rank.csv').fillna('')
+    zones_of = {key(c['county']): c['zones'] for c in counties}
+    rows = []
+    merged = {}
+    for r in src.itertuples():
+        k = (r.row, r.counties, r.source)
+        e = merged.setdefault(k, {'row': r.row, 'kind': r.kind, 'site': r.site, 'counties': [c.strip() for c in r.counties.split(';') if c.strip()],
+                                  'notes': [], 'source': r.source, 'source_ref': r.source_ref, 'segments': []})
+        e['segments'].append({'months': month_list(r.months), 'stage': r.stage, 'label': r.label})
+        if r.note and r.note not in e['notes']:
+            e['notes'].append(r.note)
+    extended = []
+    for e in merged.values():
+        zones = set()
+        if e['site'] == 'rainfed' and e['kind'] != 'hazard':
+            for c in e['counties']:
+                zs = zones_of.get(key(c), [])
+                if zs and zs[0]['share'] >= ZONE_CERTAIN_SHARE:
+                    z = zs[0]['code']
+                    fews_rows = ' '.join(calendar.get(z, {}).get('seasonal', {}).keys()).lower()
+                    first_word = e['row'].split(' (')[0].split()[0].lower()
+                    if first_word not in fews_rows:
+                        zones.add(z)
+        e['zones'] = sorted(zones)
+        e['note'] = '; '.join(e.pop('notes'))
+        if zones:
+            extended.append(f"{e['row']} -> {', '.join(sorted(zones))}")
+        rows.append(e)
+    rank = {}
+    for r in ranks.itertuples():
+        rank.setdefault(r.county, []).append({'crop': r.crop, 'pressure': float(r.pressure), 'threat': r.threat, 'group': r.group, 'advice': r.advice, 'source': r.source})
+    return {'rule': f'A row covers its source counties; it extends to a whole livelihood zone only when the source county is at least {int(ZONE_CERTAIN_SHARE*100)}% in that zone, the row is rain-fed, not a hazard, and FEWS NET has no row for that crop there.',
+            'rows': rows, 'climate_rank': rank}, extended
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     calendar = build_calendar()
@@ -393,10 +461,13 @@ def main():
     build_payam(counties)
     for c in counties:
         c['flood_type'], c['flood_type_note'] = flood_type(c)
+    extra, extended = build_extra(calendar, counties)
     stamp = pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')
     with open(os.path.join(OUT, 'crop_calendar_by_zone.json'), 'w') as f:
         json.dump(json_safe({'months': MONTHS, 'source': 'FEWS NET livelihood zone calendars (waniyesu_Livelihood_Zone_Calendars.idml)',
                    'cell': '[month index 0=Jan, half 1|2, stage or food source]', 'zones': calendar}), f, indent=1, allow_nan=False)
+    with open(os.path.join(OUT, 'extra_calendar.json'), 'w') as f:
+        json.dump(json_safe(extra), f, indent=1, allow_nan=False)
     with open(os.path.join(OUT, 'nbs_practices.json'), 'w') as f:
         json.dump(json_safe({'gcf_result_areas': GCF, 'hazards': NBS,
                    'practice_ids': 'match PRACTICES in packages/core/src/practice.ts (Abuk app)'}), f, indent=1, allow_nan=False)
@@ -415,7 +486,7 @@ def main():
         'lean_season': c['lean_season'], 'primary_zone_name': c['primary_zone_name'],
         'nbs_text': c['nbs_text'], 'cal': c['cal'],
         'rain_30d_pct_normal': c.get('rain_30d_pct_normal'), 'dry_pentads_running': c.get('dry_pentads_running'),
-        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'), 'vci': c.get('vci'),
+        'rain_newest_pentad_end': c.get('rain_newest_pentad_end'), 'vci': c.get('vci'), 'vci_crop': c.get('vci_crop'), 'flood_freq': c.get('flood_freq'),
         'flood_type': c.get('flood_type'), 'flood_type_note': c.get('flood_type_note'),
         'gauge_pctile': c['gauges'][0]['seasonal_pctile'] if c['gauges'] else None,
         'gauge_status': c['gauges'][0]['flood_status'] if c['gauges'] else None,
@@ -426,6 +497,7 @@ def main():
     print('risk classes:', flat['risk_class'].value_counts().to_dict())
     print('counties without a livelihood zone:', missing_zone or 'none')
     print('zones used but missing a calendar:', unknown_zone or 'none')
+    print(f"extra calendar: {len(extra['rows'])} rows; extended to a whole zone: {extended or 'none (no row met the certainty rule)'}")
     print('counties without a gauge:', [c['county'] for c in counties if not c['gauges']] or 'none')
 
 
