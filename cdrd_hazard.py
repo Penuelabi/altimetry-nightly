@@ -161,8 +161,8 @@ flood_freq = freq30.reduceResolution(ee.Reducer.mean(), maxPixels=2048).reprojec
 crop_frac = wc.eq(40).reduceResolution(ee.Reducer.mean(), maxPixels=2048).reproject(proj250).rename('crop_frac')
 fine = ee.Image.cat([flood_freq, crop_frac])
 
-pop = (ee.ImageCollection('WorldPop/GP/100m/pop').filter(ee.Filter.eq('country', 'SSD')).filter(ee.Filter.eq('year', 2020))
-       .mosaic().rename('pop'))
+wp = ee.ImageCollection('WorldPop/GP/100m/pop').filter(ee.Filter.eq('country', 'SSD')).filter(ee.Filter.eq('year', 2020))
+pop = wp.mosaic().rename('pop').setDefaultProjection(wp.first().projection())     # a mosaic has no projection of its own
 pop_1km = pop.reduceResolution(ee.Reducer.sum().unweighted(), maxPixels=2048).reproject(ee.Projection('EPSG:4326').atScale(1000))
 
 # --- season-dependent images (SPI-3 drought frequency, dry pentads, NDVI anomaly frequency) ----------------------
