@@ -272,7 +272,9 @@ app.get('/api/terrain', auth(), async c => {
 
 interface ExtraSource { kind: 'GitHub' | 'Drive'; url: string; by: string; at: string }
 // Shared county data (risk, crop calendar, nature-based practices): the same files the GEE app reads.
-const normName = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+// The app's boundary file and the shared tables spell a few counties differently.
+const COUNTY_ALIAS: Record<string, string> = { mayiendit: 'mayendit', panyijar: 'panyijiar', pariangruweng: 'pariang' };
+const normName = (s: string) => { const k = s.toLowerCase().replace(/[^a-z0-9]/g, ''); return COUNTY_ALIAS[k] ?? k; };
 app.get('/api/shared/county', auth(), async c => {
   const q = normName(c.req.query('name') ?? '');
   const all = await sharedFile<{ generated: string; counties: SharedCounty[] }>('county_cdrd.json');

@@ -5,12 +5,15 @@ import { usePlace } from '../net';
 
 interface Reply { payam: SharedPayam | null; county: SharedCounty | null; generated: string }
 const KEY = (p: string) => `abuk.shared.payam.${p}`;
-const n0 = (v: number | null | undefined) => (v == null ? '—' : String(Math.round(v)));
+// -1 in the exposure data means "too many to count"; show it as unknown, not as a number.
+const n0 = (v: number | null | undefined) => (v == null || v < 0 ? '—' : String(Math.round(v)));
 
 // What the shared county/payam data says about the payam the phone is in: flood rank, rain against normal,
 // dry spell, vegetation condition, what is at risk, and the practices to promote. Same files as the GEE map.
-export function PayamCard() {
-  const place = usePlace();
+export function PayamCard({ sel }: { sel?: { county: string; payam: string; pcode?: string } } = {}) {
+  const gps = usePlace();
+  const place = sel ? { ...gps, county: sel.county, payam: sel.payam } : gps;
+  const code = sel ? (sel.pcode ?? '') : (whereIs(gps.lat, gps.lon)?.pcode ?? '');
   const [r, setR] = useState<Reply | null>(null);
   const [err, setErr] = useState('');
   const [cached, setCached] = useState(false);
@@ -18,12 +21,16 @@ export function PayamCard() {
   useEffect(() => {
     let live = true;
     setErr(''); setCached(false);
-    try { const c = localStorage.getItem(KEY(place.payam)); setR(c ? JSON.parse(c) as Reply : null); } catch { setR(null); }
-    api<Reply>(`/api/shared/payam?county=${encodeURIComponent(place.county)}&payam=${encodeURIComponent(place.payam)}&pcode=${encodeURIComponent(whereIs(place.lat, place.lon)?.pcode ?? '')}`)
-      .then(x => { if (!live) return; setR(x); try { localStorage.setItem(KEY(place.payam), JSON.stringify(x)); } catch { /* storage full or off */ } })
+    try { const c = localStorage.getItem(KEY(`${place.county}.${place.payam}`)); setR(c ? JSON.parse(c) as Reply : null); } catch { setR(null); }
+    // Whole county chosen (no payam): the county part only.
+    const req = place.payam || code
+      ? api<Reply>(`/api/shared/payam?county=${encodeURIComponent(place.county)}&payam=${encodeURIComponent(place.payam)}&pcode=${encodeURIComponent(code)}`)
+      : api<{ county: SharedCounty; generated: string }>(`/api/shared/county?name=${encodeURIComponent(place.county)}`).then(x => ({ payam: null, county: x.county, generated: x.generated }));
+    req
+      .then(x => { if (!live) return; setR(x); try { localStorage.setItem(KEY(`${place.county}.${place.payam}`), JSON.stringify(x)); } catch { /* storage full or off */ } })
       .catch(e => { if (!live) return; setErr(explain(e)); setCached(true); });
     return () => { live = false; };
-  }, [place.county, place.payam]);
+  }, [place.county, place.payam, code]);
 
   const box = { border: '1px solid var(--color-divider)', borderRadius: 10, padding: '10px 12px', margin: '0 0 4px 0' } as const;
   // Nothing to show yet (loading, offline with no saved copy, server not set up): stay out of the way.
@@ -37,7 +44,7 @@ export function PayamCard() {
   return (
     <div style={box}>
       <div className="kick sm">{p ? `${p.payam}, ${p.county}` : `${c?.county} county`} · shared risk data</div>
-      {!p && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>No payam-level figures for {place.payam}; showing the county.</p>}
+      {!p && place.payam && <p className="body" style={{ fontSize: 12, margin: '6px 0 0' }}>No payam-level figures for {place.payam}; showing the county.</p>}
       {p && <>
       {p.flood_hotspot && <p className="body" style={{ fontSize: 12.5, margin: '6px 0 2px', fontWeight: 600 }}>Flood hotspot: this payam is in the top fifth for flood risk.</p>}
       {row('Flood-risk rank (100 = highest)', n0(p.flood_risk_pctile))}
