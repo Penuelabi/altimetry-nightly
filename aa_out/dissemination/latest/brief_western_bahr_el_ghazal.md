@@ -1,6 +1,6 @@
 # Western Bahr el Ghazal - anticipatory action situation brief
 
-Prepared 2026-12-03 12:07 UTC for the Western Bahr el Ghazal state TWG-AA. Rain and soil data to 2026-11-30; ECMWF run 2026-12-03 00 UTC.
+Prepared 2026-12-03 21:12 UTC for the Western Bahr el Ghazal state TWG-AA. Rain and soil data to 2026-11-30; ECMWF run 2026-12-03 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
