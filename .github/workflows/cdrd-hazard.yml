@@ -1,0 +1,41 @@
+name: CDRD climate hazard screening (79 counties, 512 payams)
+# Long-term hazard statistics (1991-2025 rain, heat, fire, flood, CMIP6): run monthly, or by hand after a method change.
+on:
+  schedule:
+    - cron: '17 3 2 * *'     # 2nd of each month, 03:17 UTC
+  workflow_dispatch:
+    inputs:
+      counties:
+        description: 'Comma-separated counties to limit the run to (blank = all 79)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: cdrd-hazard
+  cancel-in-progress: false
+jobs:
+  hazard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+      HAZARD_COUNTIES: ${{ github.event.inputs.counties }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install earthengine-api pandas
+      - run: python cdrd_hazard.py
+      - name: Commit hazard tables to main (full runs only)
+        if: ${{ github.event.inputs.counties == '' }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add shared/hazard_*.csv shared/hazard_meta.json
+          git diff --cached --quiet && exit 0
+          git commit -m "CDRD hazard screening rebuild [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1
