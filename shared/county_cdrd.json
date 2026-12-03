@@ -1,0 +1,5490 @@
+{
+ "generated": "2026-12-02 10:02 UTC",
+ "n": 79,
+ "counties": [
+  {
+   "county": "Panyijiar",
+   "state": "Unity",
+   "pcode": "SS0607",
+   "population": 126239,
+   "risk_rank": 1,
+   "risk_score": 9.28,
+   "risk_class": "Very high",
+   "hazard": 9.98,
+   "exposure": 7.21,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.511
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.489
+    }
+   ],
+   "primary_zone": "SS08",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
+   "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS07: Not stated; main harvest Oct-Nov",
+   "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS07: Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:104260",
+     "name": "Gulnam km 4574",
+     "relation": "local",
+     "confidence": "high",
+     "km": 22.2,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [
+    "Vegetable: Sowing"
+   ],
+   "rain_30d_pct_normal": 14,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 17,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 14% of normal"
+  },
+  {
+   "county": "Fangak",
+   "state": "Jonglei",
+   "pcode": "SS0306",
+   "population": 213029,
+   "risk_rank": 2,
+   "risk_score": 8.89,
+   "risk_class": "Very high",
+   "hazard": 10.0,
+   "exposure": 5.81,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.612
+    },
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.388
+    }
+   ],
+   "primary_zone": "SS08",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
+   "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS06: May-Jul",
+   "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS06: Flooding every year Jul-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:105860",
+     "name": "Bahr El Zeraf km 4110",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 43.75,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
+    }
+   ],
+   "now": [
+    "Vegetable: Sowing"
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 33,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 44th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Leer",
+   "state": "Unity",
+   "pcode": "SS0604",
+   "population": 86784,
+   "risk_rank": 2,
+   "risk_score": 8.89,
+   "risk_class": "Very high",
+   "hazard": 9.99,
+   "exposure": 5.8,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.71
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.29
+    }
+   ],
+   "primary_zone": "SS08",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
+   "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS07: Not stated; main harvest Oct-Nov",
+   "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS07: Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:7875",
+     "name": "White Nile km 4371",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 21.6667,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-12"
+    }
+   ],
+   "now": [
+    "Vegetable: Sowing"
+   ],
+   "rain_30d_pct_normal": 4,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 28,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 22th percentile of its season, 30-day rain 4% of normal"
+  },
+  {
+   "county": "Ayod",
+   "state": "Jonglei",
+   "pcode": "SS0302",
+   "population": 205709,
+   "risk_rank": 4,
+   "risk_score": 8.87,
+   "risk_class": "Very high",
+   "hazard": 7.98,
+   "exposure": 7.73,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.612
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.388
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:7874",
+     "name": "White Nile km 4336",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 93.2203,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-12"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 8,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 34,
+   "flood_type": "F",
+   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 8% of normal"
+  },
+  {
+   "county": "Twic East",
+   "state": "Jonglei",
+   "pcode": "SS0310",
+   "population": 129822,
+   "risk_rank": 5,
+   "risk_score": 8.58,
+   "risk_class": "Very high",
+   "hazard": 6.85,
+   "exposure": 7.84,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.646
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.354
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "dahiti:17749",
+     "name": "White Nile, River",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 75.0,
+     "flood_status": "Near 2-yr level (within error)",
+     "last_date": "2026-10-20"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 12,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 27,
+   "flood_type": "F",
+   "flood_type_note": "gauge at 75th percentile of its season, 30-day rain 12% of normal"
+  },
+  {
+   "county": "Guit",
+   "state": "Unity",
+   "pcode": "SS0602",
+   "population": 73878,
+   "risk_rank": 6,
+   "risk_score": 8.47,
+   "risk_class": "Very high",
+   "hazard": 6.93,
+   "exposure": 7.39,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS09",
+     "name": "North-Western Nile Basin Cattle and Maize",
+     "share": 0.621
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.379
+    }
+   ],
+   "primary_zone": "SS09",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
+   "lean_season": "SS09: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS09: Floods Jul-Aug | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:7900",
+     "name": "White Nile km 4218",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 100.0,
+     "flood_status": "Above 5-yr level",
+     "last_date": "2026-11-12"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 1,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 14,
+   "flood_type": "F",
+   "flood_type_note": "gauge at 100th percentile of its season, 30-day rain 1% of normal"
+  },
+  {
+   "county": "Mayendit",
+   "state": "Unity",
+   "pcode": "SS0605",
+   "population": 74335,
+   "risk_rank": 7,
+   "risk_score": 8.32,
+   "risk_class": "Very high",
+   "hazard": 7.16,
+   "exposure": 6.64,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.94
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.06
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:104261",
+     "name": "Bahr Al Arab Trib 02 km 4435",
+     "relation": "local",
+     "confidence": "high",
+     "km": 2.3,
+     "seasonal_pctile": 30.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 3,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 23,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 30th percentile of its season, 30-day rain 3% of normal"
+  },
+  {
+   "county": "Rubkona",
+   "state": "Unity",
+   "pcode": "SS0609",
+   "population": 361802,
+   "risk_rank": 8,
+   "risk_score": 8.25,
+   "risk_class": "Very high",
+   "hazard": 7.6,
+   "exposure": 5.95,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS09",
+     "name": "North-Western Nile Basin Cattle and Maize",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS09",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
+   "lean_season": "Jun-Jul",
+   "flood_pattern": "Floods Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:104262",
+     "name": "Bahr Al Arab km 4333",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 14.1,
+     "seasonal_pctile": 5.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 1,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 20,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 5th percentile of its season, 30-day rain 1% of normal"
+  },
+  {
+   "county": "Duk",
+   "state": "Jonglei",
+   "pcode": "SS0305",
+   "population": 206545,
+   "risk_rank": 9,
+   "risk_score": 7.62,
+   "risk_class": "Very high",
+   "hazard": 4.71,
+   "exposure": 6.79,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.693
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.307
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:7877",
+     "name": "White Nile km 4500",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.1,
+     "seasonal_pctile": 31.6667,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-12"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 17,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 36,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 32th percentile of its season, 30-day rain 17% of normal"
+  },
+  {
+   "county": "Canal/Pigi",
+   "state": "Jonglei",
+   "pcode": "SS0304",
+   "population": 111613,
+   "risk_rank": 10,
+   "risk_score": 7.43,
+   "risk_class": "Very high",
+   "hazard": 7.33,
+   "exposure": 3.6,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "May-Jul",
+   "flood_pattern": "Flooding every year Jul-Oct",
+   "gauges": [
+    {
+     "uid": "dahiti:12178",
+     "name": "White Nile, River",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 66.6667,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-11-08"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 44,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 67th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Panyikang",
+   "state": "Upper Nile",
+   "pcode": "SS0710",
+   "population": 69656,
+   "risk_rank": 11,
+   "risk_score": 7.36,
+   "risk_class": "Very high",
+   "hazard": 7.65,
+   "exposure": 3.08,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 0.803
+    },
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 0.197
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "SS11: May-Aug (own crops exhausted) | SS10: Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "SS11: Floods every 2-3 years, Aug-Oct | SS10: Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "dahiti:15557",
+     "name": "White Nile, River",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 92.8571,
+     "flood_status": "Above 5-yr level",
+     "last_date": "2026-09-25"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 25,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Aweil South",
+   "state": "Northern Bahr el Ghazal",
+   "pcode": "SS0504",
+   "population": 151604,
+   "risk_rank": 12,
+   "risk_score": 6.99,
+   "risk_class": "Very high",
+   "hazard": 3.54,
+   "exposure": 6.08,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:7813",
+     "name": "Bahr km 4651",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-23"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 13,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Awerial",
+   "state": "Lakes",
+   "pcode": "SS0401",
+   "population": 144223,
+   "risk_rank": 12,
+   "risk_score": 6.99,
+   "risk_class": "Very high",
+   "hazard": 3.57,
+   "exposure": 6.05,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.554
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.446
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "SS02: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS02: Floods every year in Sep-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:112358",
+     "name": "Nile km 4919",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-13"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 7,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 27,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 7% of normal"
+  },
+  {
+   "county": "Yirol East",
+   "state": "Lakes",
+   "pcode": "SS0407",
+   "population": 165810,
+   "risk_rank": 12,
+   "risk_score": 6.99,
+   "risk_class": "Very high",
+   "hazard": 3.85,
+   "exposure": 5.76,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.563
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.321
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.117
+    }
+   ],
+   "primary_zone": "SS08",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Nile Basin Fishing and Agro-Pastoral",
+   "cal": "{\"Lean season\":\".....xx.....\",\"Maize\":\".LLLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sorghum\":\".LLLSSWWHHH.\",\"Vegetable\":\"SWHHH......S\"}",
+   "lean_season": "SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul",
+   "flood_pattern": "SS08: Flooding every 3-5 years plus the annual river rise | SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:7890",
+     "name": "White Nile km 4716",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 21.3,
+     "seasonal_pctile": 33.3333,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
+    }
+   ],
+   "now": [
+    "Vegetable: Sowing"
+   ],
+   "rain_30d_pct_normal": 12,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 22,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 12% of normal"
+  },
+  {
+   "county": "Aweil East",
+   "state": "Northern Bahr el Ghazal",
+   "pcode": "SS0502",
+   "population": 395769,
+   "risk_rank": 15,
+   "risk_score": 6.92,
+   "risk_class": "Very high",
+   "hazard": 2.98,
+   "exposure": 6.43,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:203695",
+     "name": "Lol km 4620",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-05"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 18,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Tonj North",
+   "state": "Warrap",
+   "pcode": "SS0804",
+   "population": 271487,
+   "risk_rank": 16,
+   "risk_score": 6.81,
+   "risk_class": "Very high",
+   "hazard": 1.51,
+   "exposure": 7.56,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "dahiti:2687",
+     "name": "Unknown, River",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 68.3673,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-11"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 1,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 8,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Malakal",
+   "state": "Upper Nile",
+   "pcode": "SS0707",
+   "population": 204041,
+   "risk_rank": 17,
+   "risk_score": 6.58,
+   "risk_class": "Very high",
+   "hazard": 5.25,
+   "exposure": 3.21,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "dahiti:11815",
+     "name": "Sobat, River",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 18.0,
+     "seasonal_pctile": 58.6207,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-06"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 22,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 59th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Tonj East",
+   "state": "Warrap",
+   "pcode": "SS0803",
+   "population": 190959,
+   "risk_rank": 18,
+   "risk_score": 6.56,
+   "risk_class": "Very high",
+   "hazard": 3.04,
+   "exposure": 5.36,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:104261",
+     "name": "Bahr Al Arab Trib 02 km 4435",
+     "relation": "local",
+     "confidence": "high",
+     "km": 9.2,
+     "seasonal_pctile": 30.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 5,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 3,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 30th percentile of its season, 30-day rain 5% of normal"
+  },
+  {
+   "county": "Twic",
+   "state": "Warrap",
+   "pcode": "SS0806",
+   "population": 291675,
+   "risk_rank": 19,
+   "risk_score": 6.54,
+   "risk_class": "Very high",
+   "hazard": 2.2,
+   "exposure": 6.14,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:103547",
+     "name": "Lol Trib01 km 4417",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-27"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 29,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Fashoda",
+   "state": "Upper Nile",
+   "pcode": "SS0702",
+   "population": 83775,
+   "risk_rank": 20,
+   "risk_score": 6.52,
+   "risk_class": "Very high",
+   "hazard": 5.65,
+   "exposure": 2.63,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:7969",
+     "name": "White Nile km 3905",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 54.5455,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-11-12"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 36,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 55th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Akobo",
+   "state": "Jonglei",
+   "pcode": "SS0301",
+   "population": 238042,
+   "risk_rank": 21,
+   "risk_score": 6.5,
+   "risk_class": "Very high",
+   "hazard": 2.77,
+   "exposure": 5.47,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.819
+    },
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 0.181
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "SS06: May-Jul | SS10: Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "SS06: Flooding every year Jul-Oct | SS10: Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "dahiti:23353",
+     "name": "Pipor, River",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-03"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 5,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 42,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 5% of normal"
+  },
+  {
+   "county": "Luakpiny/Nasir",
+   "state": "Upper Nile",
+   "pcode": "SS0704",
+   "population": 350742,
+   "risk_rank": 22,
+   "risk_score": 6.45,
+   "risk_class": "High",
+   "hazard": 2.05,
+   "exposure": 6.04,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS10",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
+   "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "hydroweb:203704",
+     "name": "Baro km 4388",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-30"
+    }
+   ],
+   "now": [
+    "Flood recess-maize: Weeding",
+    "Vegetables: Sowing"
+   ],
+   "rain_30d_pct_normal": 6,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 49,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 6% of normal"
+  },
+  {
+   "county": "Pibor",
+   "state": "Jonglei",
+   "pcode": "SS0308",
+   "population": 237649,
+   "risk_rank": 23,
+   "risk_score": 5.96,
+   "risk_class": "High",
+   "hazard": 1.64,
+   "exposure": 5.15,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS05",
+     "name": "South-Eastern Semi-Arid Pastoral",
+     "share": 0.728
+    },
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.185
+    },
+    {
+     "code": "SS12",
+     "name": "Maize, Sorghum, Fish and Natural Resources",
+     "share": 0.087
+    }
+   ],
+   "primary_zone": "SS05",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
+   "lean_season": "SS05: Mar-Jul (peak); purchase of sorghum most of the year | SS06: May-Jul | SS12: Mar-Jul",
+   "flood_pattern": "SS05: Flooding Jul-Oct | SS06: Flooding every year Jul-Oct | SS12: Floods every year in the wet season",
+   "gauges": [
+    {
+     "uid": "hydroweb:7909",
+     "name": "Lotilla km 4712",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 24,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 52,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 24% of normal"
+  },
+  {
+   "county": "Aweil North",
+   "state": "Northern Bahr el Ghazal",
+   "pcode": "SS0503",
+   "population": 185929,
+   "risk_rank": 24,
+   "risk_score": 5.94,
+   "risk_class": "High",
+   "hazard": 2.42,
+   "exposure": 4.35,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:7906",
+     "name": "Lol km 4838",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 12.5,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-15"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 14,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Nyirol",
+   "state": "Jonglei",
+   "pcode": "SS0307",
+   "population": 153295,
+   "risk_rank": 25,
+   "risk_score": 5.81,
+   "risk_class": "High",
+   "hazard": 1.52,
+   "exposure": 4.93,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "May-Jul",
+   "flood_pattern": "Flooding every year Jul-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:106193",
+     "name": "Fulus km 4165",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Stale (last pass 110 d ago)",
+     "last_date": "2026-08-04"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 5,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 35,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Rumbek North",
+   "state": "Lakes",
+   "pcode": "SS0405",
+   "population": 75047,
+   "risk_rank": 25,
+   "risk_score": 5.81,
+   "risk_class": "High",
+   "hazard": 2.5,
+   "exposure": 3.92,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:104260",
+     "name": "Gulnam km 4574",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 13,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 9,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 13% of normal"
+  },
+  {
+   "county": "Uror",
+   "state": "Jonglei",
+   "pcode": "SS0311",
+   "population": 205594,
+   "risk_rank": 27,
+   "risk_score": 5.8,
+   "risk_class": "High",
+   "hazard": 0.82,
+   "exposure": 5.59,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "May-Jul",
+   "flood_pattern": "Flooding every year Jul-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:106719",
+     "name": "Fulus km 4188",
+     "relation": "local",
+     "confidence": "high",
+     "km": 25.3,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-26"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 11,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 44,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 11% of normal"
+  },
+  {
+   "county": "Renk",
+   "state": "Upper Nile",
+   "pcode": "SS0711",
+   "population": 210351,
+   "risk_rank": 28,
+   "risk_score": 5.78,
+   "risk_class": "High",
+   "hazard": 7.05,
+   "exposure": 6.27,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:201707",
+     "name": "White Nile km 3750",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 12.5,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-03"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 32,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Longochuk",
+   "state": "Upper Nile",
+   "pcode": "SS0703",
+   "population": 80526,
+   "risk_rank": 29,
+   "risk_score": 5.76,
+   "risk_class": "High",
+   "hazard": 2.19,
+   "exposure": 4.13,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS10",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
+   "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "hydroweb:203704",
+     "name": "Baro km 4388",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 43.9,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-30"
+    }
+   ],
+   "now": [
+    "Flood recess-maize: Weeding",
+    "Vegetables: Sowing"
+   ],
+   "rain_30d_pct_normal": 5,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 39,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 5% of normal"
+  },
+  {
+   "county": "Lafon",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0206",
+   "population": 163767,
+   "risk_rank": 30,
+   "risk_score": 5.74,
+   "risk_class": "High",
+   "hazard": 0.81,
+   "exposure": 5.45,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.628
+    },
+    {
+     "code": "SS05",
+     "name": "South-Eastern Semi-Arid Pastoral",
+     "share": 0.278
+    },
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 0.095
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "SS06: May-Jul | SS05: Mar-Jul (peak); purchase of sorghum most of the year | SS03: Jun-Aug",
+   "flood_pattern": "SS06: Flooding every year Jul-Oct | SS05: Flooding Jul-Oct | SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected",
+   "gauges": [
+    {
+     "uid": "hydroweb:201328",
+     "name": "Nile km 4826",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 32.9,
+     "seasonal_pctile": 42.8571,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 42,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 64,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 43th percentile of its season, 30-day rain 42% of normal"
+  },
+  {
+   "county": "Abyei Region",
+   "state": "Abyei Administrative Area",
+   "pcode": "SS0001",
+   "population": 145358,
+   "risk_rank": 31,
+   "risk_score": 5.73,
+   "risk_class": "High",
+   "hazard": 0.9,
+   "exposure": 5.35,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [],
+   "primary_zone": "",
+   "hazards": [
+    "flood",
+    "drought"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "",
+   "cal": "{}",
+   "lean_season": "",
+   "flood_pattern": "",
+   "gauges": [
+    {
+     "uid": "hydroweb:7825",
+     "name": "Bhar Al Arab km 4390",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 15.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-25"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 13,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Bor South",
+   "state": "Jonglei",
+   "pcode": "SS0303",
+   "population": 354711,
+   "risk_rank": 32,
+   "risk_score": 5.63,
+   "risk_class": "High",
+   "hazard": 6.65,
+   "exposure": 5.98,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.911
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.089
+    }
+   ],
+   "primary_zone": "SS06",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Eastern Plain Sorghum and Cattle",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Millet\":\".LSSSW.HH...\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"....LSWW.H..\",\"Sorghum\":\".LLSSWW.HH..\",\"Vegetables\":\"..LSSSSSSH..\"}",
+   "lean_season": "SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:7889",
+     "name": "White Nile km 4681",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 37.5,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 11,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 40,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 38th percentile of its season, 30-day rain 11% of normal"
+  },
+  {
+   "county": "Maban",
+   "state": "Upper Nile",
+   "pcode": "SS0705",
+   "population": 84550,
+   "risk_rank": 33,
+   "risk_score": 5.57,
+   "risk_class": "High",
+   "hazard": 1.24,
+   "exposure": 4.6,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:107566",
+     "name": "R Adar km 3880",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 54.8,
+     "seasonal_pctile": 20.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-30"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 4,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 27,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 20th percentile of its season, 30-day rain 4% of normal"
+  },
+  {
+   "county": "Koch",
+   "state": "Unity",
+   "pcode": "SS0603",
+   "population": 115158,
+   "risk_rank": 34,
+   "risk_score": 5.49,
+   "risk_class": "High",
+   "hazard": 6.51,
+   "exposure": 5.55,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS09",
+     "name": "North-Western Nile Basin Cattle and Maize",
+     "share": 0.785
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.215
+    }
+   ],
+   "primary_zone": "SS09",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
+   "lean_season": "SS09: Jun-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS09: Floods Jul-Aug | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "hydroweb:111298",
+     "name": "Bhr Lgzl Trib 03 km 4333",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.5,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 31,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Ulang",
+   "state": "Upper Nile",
+   "pcode": "SS0712",
+   "population": 167265,
+   "risk_rank": 35,
+   "risk_score": 5.39,
+   "risk_class": "High",
+   "hazard": 0.0,
+   "exposure": 5.42,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS10",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
+   "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "hydroweb:113241",
+     "name": "Sobat Trib 01 km 4390",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.1,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-15"
+    }
+   ],
+   "now": [
+    "Flood recess-maize: Weeding",
+    "Vegetables: Sowing"
+   ],
+   "rain_30d_pct_normal": 4,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 40,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 4% of normal"
+  },
+  {
+   "county": "Manyo",
+   "state": "Upper Nile",
+   "pcode": "SS0708",
+   "population": 83853,
+   "risk_rank": 36,
+   "risk_score": 5.24,
+   "risk_class": "High",
+   "hazard": 6.39,
+   "exposure": 4.59,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "dahiti:16323",
+     "name": "White Nile, River",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 93.75,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-10-03"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 37,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Melut",
+   "state": "Upper Nile",
+   "pcode": "SS0709",
+   "population": 134054,
+   "risk_rank": 37,
+   "risk_score": 5.17,
+   "risk_class": "High",
+   "hazard": 5.09,
+   "exposure": 5.59,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:106194",
+     "name": "R Adar km 3864",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 56.25,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-24"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 30,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 56th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Juba",
+   "state": "Central Equatoria",
+   "pcode": "SS0101",
+   "population": 570834,
+   "risk_rank": 38,
+   "risk_score": 5.03,
+   "risk_class": "High",
+   "hazard": 5.0,
+   "exposure": 5.14,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 0.906
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.052
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.042
+    }
+   ],
+   "primary_zone": "SS03",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
+   "lean_season": "SS03: Jun-Aug | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov | SS02: Jun-Jul",
+   "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS08: Flooding every 3-5 years plus the annual river rise | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:203765",
+     "name": "Nile km 5018",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
+    }
+   ],
+   "now": [
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Rainy season",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 33,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 56,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 33% of normal"
+  },
+  {
+   "county": "Kapoeta North",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0204",
+   "population": 162158,
+   "risk_rank": 39,
+   "risk_score": 4.97,
+   "risk_class": "Medium",
+   "hazard": 0.0,
+   "exposure": 4.48,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS05",
+     "name": "South-Eastern Semi-Arid Pastoral",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS05",
+   "hazards": [
+    "flood",
+    "drought"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
+   "lean_season": "Mar-Jul (peak); purchase of sorghum most of the year",
+   "flood_pattern": "Flooding Jul-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:101872",
+     "name": "Pibor km 4625",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 127.0,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 68,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 50,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 68% of normal"
+  },
+  {
+   "county": "Gogrial West",
+   "state": "Warrap",
+   "pcode": "SS0802",
+   "population": 347953,
+   "risk_rank": 40,
+   "risk_score": 4.96,
+   "risk_class": "Medium",
+   "hazard": 2.5,
+   "exposure": 7.33,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:203695",
+     "name": "Lol km 4620",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 2.5,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-05"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 27,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Cueibet",
+   "state": "Lakes",
+   "pcode": "SS0402",
+   "population": 189199,
+   "risk_rank": 41,
+   "risk_score": 4.89,
+   "risk_class": "Medium",
+   "hazard": 3.96,
+   "exposure": 5.6,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.751
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.249
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
+   "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:110221",
+     "name": "Gulnam km 4631",
+     "relation": "local",
+     "confidence": "high",
+     "km": 25.6,
+     "seasonal_pctile": 71.4286,
+     "flood_status": "Stale (last pass 307 d ago)",
+     "last_date": "2026-01-19"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 18,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 4,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Gogrial East",
+   "state": "Warrap",
+   "pcode": "SS0801",
+   "population": 138793,
+   "risk_rank": 42,
+   "risk_score": 4.84,
+   "risk_class": "Medium",
+   "hazard": 2.1,
+   "exposure": 7.28,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "Not stated; main harvest Oct-Nov",
+   "flood_pattern": "Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:203777",
+     "name": "Nahr Al Jur km 4456",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-01"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 21,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Baliet",
+   "state": "Upper Nile",
+   "pcode": "SS0701",
+   "population": 76145,
+   "risk_rank": 43,
+   "risk_score": 4.82,
+   "risk_class": "Medium",
+   "hazard": 0.91,
+   "exposure": 3.25,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 0.757
+    },
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 0.243
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "SS11: May-Aug (own crops exhausted) | SS10: Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "SS11: Floods every 2-3 years, Aug-Oct | SS10: Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "dahiti:18743",
+     "name": "Sobat, River",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-03"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 31,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Tonj South",
+   "state": "Warrap",
+   "pcode": "SS0805",
+   "population": 126289,
+   "risk_rank": 44,
+   "risk_score": 4.77,
+   "risk_class": "Medium",
+   "hazard": 1.67,
+   "exposure": 7.43,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.838
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.162
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
+   "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "dahiti:2686",
+     "name": "Unknown, River",
+     "relation": "local",
+     "confidence": "high",
+     "km": 30.2,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-11"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 8,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 5,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Jur River",
+   "state": "Western Bahr el Ghazal",
+   "pcode": "SS0901",
+   "population": 293840,
+   "risk_rank": 45,
+   "risk_score": 4.72,
+   "risk_class": "Medium",
+   "hazard": 2.13,
+   "exposure": 6.8,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.429
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.31
+    },
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.261
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "hydroweb:102830",
+     "name": "Jur km 4780",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-23"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 3,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 5,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 3% of normal"
+  },
+  {
+   "county": "Abiemnhom",
+   "state": "Unity",
+   "pcode": "SS0601",
+   "population": 60349,
+   "risk_rank": 46,
+   "risk_score": 4.68,
+   "risk_class": "Medium",
+   "hazard": 0.0,
+   "exposure": 3.86,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "dahiti:18741",
+     "name": "Bhar-al-arab, River",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-28"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 21,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Rumbek East",
+   "state": "Lakes",
+   "pcode": "SS0404",
+   "population": 180970,
+   "risk_rank": 46,
+   "risk_score": 4.68,
+   "risk_class": "Medium",
+   "hazard": 3.06,
+   "exposure": 5.7,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.547
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.453
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul",
+   "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:104259",
+     "name": "Gulnam km 4669",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 20,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 7,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 20% of normal"
+  },
+  {
+   "county": "Mayom",
+   "state": "Unity",
+   "pcode": "SS0606",
+   "population": 170251,
+   "risk_rank": 48,
+   "risk_score": 4.63,
+   "risk_class": "Medium",
+   "hazard": 2.24,
+   "exposure": 6.32,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS09",
+     "name": "North-Western Nile Basin Cattle and Maize",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS09",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "North-Western Nile Basin Cattle and Maize",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW...HH.\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\"}",
+   "lean_season": "Jun-Jul",
+   "flood_pattern": "Floods Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:7830",
+     "name": "Bhar El Gazal km 4278",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 50.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 1,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 20,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 50th percentile of its season, 30-day rain 1% of normal"
+  },
+  {
+   "county": "Pochalla",
+   "state": "Jonglei",
+   "pcode": "SS0309",
+   "population": 82568,
+   "risk_rank": 49,
+   "risk_score": 4.54,
+   "risk_class": "Medium",
+   "hazard": 3.25,
+   "exposure": 4.98,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS12",
+     "name": "Maize, Sorghum, Fish and Natural Resources",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS12",
+   "hazards": [
+    "flood",
+    "drought"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "Maize, Sorghum, Fish and Natural Resources",
+   "cal": "{\"Lean season\":\"..xxxx......\",\"Maize\":\"HLSW..HHLS.H\",\"Okra\":\".LSHHHHHHHHH\",\"Rainy season\":\"..xxxxxxxxxx\",\"Sesame\":\".....SSWWHH.\",\"Sorghum\":\".LSW....H..H\",\"Vegetables\":\".LSHHHHHHHHH\"}",
+   "lean_season": "Mar-Jul",
+   "flood_pattern": "Floods every year in the wet season",
+   "gauges": [
+    {
+     "uid": "hydroweb:102319",
+     "name": "Baro Trib 01 km 4483",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 14.8,
+     "seasonal_pctile": 17.8571,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-16"
+    }
+   ],
+   "now": [
+    "Maize: Harvest/Thresh.",
+    "Okra: Harvest/Thresh.",
+    "Rainy season",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 9,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 46,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 18th percentile of its season, 30-day rain 9% of normal"
+  },
+  {
+   "county": "Aweil Centre",
+   "state": "Northern Bahr el Ghazal",
+   "pcode": "SS0501",
+   "population": 78958,
+   "risk_rank": 50,
+   "risk_score": 4.47,
+   "risk_class": "Medium",
+   "hazard": 3.87,
+   "exposure": 4.1,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.645
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.355
+    }
+   ],
+   "primary_zone": "SS04",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
+   "lean_season": "SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar | SS07: Not stated; main harvest Oct-Nov",
+   "flood_pattern": "SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic | SS07: Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:101700",
+     "name": "Chel km 4862",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-13"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
+    "Pumpkin: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Sweet potatoes: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 3,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Aweil West",
+   "state": "Northern Bahr el Ghazal",
+   "pcode": "SS0505",
+   "population": 223173,
+   "risk_rank": 51,
+   "risk_score": 4.43,
+   "risk_class": "Medium",
+   "hazard": 1.56,
+   "exposure": 6.29,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.871
+    },
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.129
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "dahiti:23343",
+     "name": "Wadi Boro, River",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-30"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 3,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Terekeka",
+   "state": "Central Equatoria",
+   "pcode": "SS0105",
+   "population": 266693,
+   "risk_rank": 52,
+   "risk_score": 4.29,
+   "risk_class": "Medium",
+   "hazard": 1.36,
+   "exposure": 5.98,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.806
+    },
+    {
+     "code": "SS06",
+     "name": "Eastern Plain Sorghum and Cattle",
+     "share": 0.128
+    },
+    {
+     "code": "SS08",
+     "name": "Nile Basin Fishing and Agro-Pastoral",
+     "share": 0.066
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "SS02: Jun-Jul | SS06: May-Jul | SS08: Poor households buy sorghum from about Mar after own stocks run out; fish sales Jan-Apr and Aug-Nov",
+   "flood_pattern": "SS02: Floods every year in Sep-Oct | SS06: Flooding every year Jul-Oct | SS08: Flooding every 3-5 years plus the annual river rise",
+   "gauges": [
+    {
+     "uid": "dahiti:15556",
+     "name": "White Nile, River",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 50.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-25"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 15,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 51,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Rumbek Centre",
+   "state": "Lakes",
+   "pcode": "SS0403",
+   "population": 222497,
+   "risk_rank": 53,
+   "risk_score": 4.21,
+   "risk_class": "Medium",
+   "hazard": 1.28,
+   "exposure": 5.75,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.845
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.155
+    }
+   ],
+   "primary_zone": "SS07",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northwestern Flood Plain Sorghum and Cattle",
+   "cal": "{\"Groundnuts\":\"..LLSSSWHHH.\",\"Lean season\":\"....xx......\",\"Maize\":\"..LLSW......\",\"Rainy season\":\"....xxxxxxx.\",\"Sesame\":\"..LLSW...H..\",\"Sorghum\":\"..LLSSW..HH.\",\"Wild foods\":\"HHHHHHHH....\"}",
+   "lean_season": "SS07: Not stated; main harvest Oct-Nov | SS02: Jun-Jul",
+   "flood_pattern": "SS07: Flash floods in low-lying areas Jul-Aug | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:110221",
+     "name": "Gulnam km 4631",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 71.4286,
+     "flood_status": "Stale (last pass 307 d ago)",
+     "last_date": "2026-01-19"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 16,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 2,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Yirol West",
+   "state": "Lakes",
+   "pcode": "SS0408",
+   "population": 181325,
+   "risk_rank": 54,
+   "risk_score": 4.2,
+   "risk_class": "Medium",
+   "hazard": 1.42,
+   "exposure": 5.57,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.849
+    },
+    {
+     "code": "SS07",
+     "name": "Northwestern Flood Plain Sorghum and Cattle",
+     "share": 0.151
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "SS02: Jun-Jul | SS07: Not stated; main harvest Oct-Nov",
+   "flood_pattern": "SS02: Floods every year in Sep-Oct | SS07: Flash floods in low-lying areas Jul-Aug",
+   "gauges": [
+    {
+     "uid": "hydroweb:104992",
+     "name": "Yei km 4546",
+     "relation": "local",
+     "confidence": "high",
+     "km": 43.7,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 17,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 9,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 17% of normal"
+  },
+  {
+   "county": "Kapoeta East",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0203",
+   "population": 175078,
+   "risk_rank": 55,
+   "risk_score": 4.18,
+   "risk_class": "Medium",
+   "hazard": 0.0,
+   "exposure": 2.89,
+   "vulnerability": 10.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 4,
+   "zones": [
+    {
+     "code": "SS05",
+     "name": "South-Eastern Semi-Arid Pastoral",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS05",
+   "hazards": [
+    "flood",
+    "drought"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
+   "lean_season": "Mar-Jul (peak); purchase of sorghum most of the year",
+   "flood_pattern": "Flooding Jul-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:101872",
+     "name": "Pibor km 4625",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 150.9,
+     "seasonal_pctile": 9.0909,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-14"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 102,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 54,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 102% of normal"
+  },
+  {
+   "county": "Mvolo",
+   "state": "Western Equatoria",
+   "pcode": "SS1006",
+   "population": 77611,
+   "risk_rank": 56,
+   "risk_score": 4.08,
+   "risk_class": "Medium",
+   "hazard": 2.26,
+   "exposure": 4.35,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "Jun-Jul",
+   "flood_pattern": "Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:104259",
+     "name": "Gulnam km 4669",
+     "relation": "local",
+     "confidence": "high",
+     "km": 52.8,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-31"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 15,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 18,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 15% of normal"
+  },
+  {
+   "county": "Maiwut",
+   "state": "Upper Nile",
+   "pcode": "SS0706",
+   "population": 147823,
+   "risk_rank": 57,
+   "risk_score": 4.05,
+   "risk_class": "Medium",
+   "hazard": 2.46,
+   "exposure": 4.04,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS10",
+     "name": "Northeastern Maize, Cattle & Fishing",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS10",
+   "hazards": [
+    "flood",
+    "pests"
+   ],
+   "nbs": [
+    "check-dams",
+    "grain-dry",
+    "hermetic",
+    "live-fence",
+    "raised-beds",
+    "w-walk",
+    "weeding"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Northeastern Maize, Cattle & Fishing",
+   "cal": "{\"Beans\":\"..LLSSWW.HH.\",\"Flood recess-maize\":\"WWH.....LLSW\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLSSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Vegetables\":\"SHHHH...LLLS\"}",
+   "lean_season": "Starts after Mar-Apr (wild food purchases before lean season)",
+   "flood_pattern": "Annual Sobat inundation Aug-Sep is expected (not classed as flood); flood-recession maize from Nov",
+   "gauges": [
+    {
+     "uid": "hydroweb:7821",
+     "name": "Baro km 4450",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 7.2,
+     "seasonal_pctile": 10.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-01"
+    }
+   ],
+   "now": [
+    "Flood recess-maize: Weeding",
+    "Vegetables: Sowing"
+   ],
+   "rain_30d_pct_normal": 3,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 54,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 10th percentile of its season, 30-day rain 3% of normal"
+  },
+  {
+   "county": "Mundri West",
+   "state": "Western Equatoria",
+   "pcode": "SS1005",
+   "population": 51413,
+   "risk_rank": 58,
+   "risk_score": 3.98,
+   "risk_class": "Medium",
+   "hazard": 2.62,
+   "exposure": 3.64,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.793
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.207
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:105342",
+     "name": "Yei km 4779",
+     "relation": "local",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 7.6923,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-16"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 24,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 32,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 24% of normal"
+  },
+  {
+   "county": "Pariang",
+   "state": "Unity",
+   "pcode": "SS0608",
+   "population": 143832,
+   "risk_rank": 59,
+   "risk_score": 3.77,
+   "risk_class": "Medium",
+   "hazard": 1.12,
+   "exposure": 4.46,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS11",
+     "name": "Northern Sorghum and Livestock",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS11",
+   "hazards": [
+    "flood"
+   ],
+   "nbs": [
+    "check-dams",
+    "hermetic",
+    "live-fence",
+    "raised-beds"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul)",
+   "primary_zone_name": "Northern Sorghum and Livestock",
+   "cal": "{\"Beans\":\"H.LLL...HHHH\",\"Lean season\":\"....xxx.....\",\"Maize\":\"..LLLSWWHH..\",\"Rainy season\":\"....xxxxxx..\",\"Sesame\":\"....LSSWWWHH\",\"Sorghum\":\"..LLLSWWWHHH\",\"Vegetables\":\"H.LLLSWHHHHH\"}",
+   "lean_season": "May-Aug (own crops exhausted)",
+   "flood_pattern": "Floods every 2-3 years, Aug-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:111300",
+     "name": "Bahr Al Arab km 4263",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 17.2,
+     "seasonal_pctile": 18.9655,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
+    }
+   ],
+   "now": [
+    "Beans: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Vegetables: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 0,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 10,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 0% of normal"
+  },
+  {
+   "county": "Wulu",
+   "state": "Lakes",
+   "pcode": "SS0406",
+   "population": 92247,
+   "risk_rank": 60,
+   "risk_score": 3.72,
+   "risk_class": "Medium",
+   "hazard": 0.72,
+   "exposure": 4.73,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.829
+    },
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.171
+    }
+   ],
+   "primary_zone": "SS02",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Ironstone Plateau Agropastoral",
+   "cal": "{\"Cassava\":\"HHH.SS.WW..H\",\"Cow peas\":\"..LSSWW...HH\",\"Green grams\":\"..LSSHS.HH.H\",\"Groundnuts\":\"LLSLSSWHHH..\",\"Lean season\":\".....xx.....\",\"Millet\":\".LLSSWW...HH\",\"Rainy season\":\"...xxxxxxxx.\",\"Sesame\":\"HLLSSWWHH...\",\"Sorghum\":\"HLLSSWW..HHH\"}",
+   "lean_season": "SS02: Jun-Jul | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "SS02: Floods every year in Sep-Oct | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "dahiti:2686",
+     "name": "Unknown, River",
+     "relation": "local",
+     "confidence": "high",
+     "km": 7.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-11"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cow peas: Harvest/Thresh.",
+    "Green grams: Harvest/Thresh.",
+    "Millet: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 20,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 20,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Mundri East",
+   "state": "Western Equatoria",
+   "pcode": "SS1004",
+   "population": 103283,
+   "risk_rank": 61,
+   "risk_score": 3.61,
+   "risk_class": "Medium",
+   "hazard": 1.1,
+   "exposure": 3.99,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.663
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.337
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:203361",
+     "name": "Yei km 4848",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 26,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 40,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Magwi",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0207",
+   "population": 314109,
+   "risk_rank": 62,
+   "risk_score": 3.58,
+   "risk_class": "Medium",
+   "hazard": 0.64,
+   "exposure": 4.35,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 0.747
+    },
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.253
+    }
+   ],
+   "primary_zone": "SS03",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
+   "lean_season": "SS03: Jun-Aug | SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:203765",
+     "name": "Nile km 5018",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 18.6,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
+    }
+   ],
+   "now": [
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Rainy season",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 48,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 78,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 48% of normal"
+  },
+  {
+   "county": "Wau",
+   "state": "Western Bahr el Ghazal",
+   "pcode": "SS0903",
+   "population": 345948,
+   "risk_rank": 63,
+   "risk_score": 3.46,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 4.64,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS04",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
+   "lean_season": "Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "hydroweb:111154",
+     "name": "Jur km 4808",
+     "relation": "upstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 10.3448,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-19"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
+    "Pumpkin: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Sweet potatoes: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 4,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 6,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 10th percentile of its season, 30-day rain 4% of normal"
+  },
+  {
+   "county": "Torit",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0208",
+   "population": 65844,
+   "risk_rank": 64,
+   "risk_score": 3.26,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 4.05,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS03",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
+   "lean_season": "Jun-Aug",
+   "flood_pattern": "Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected",
+   "gauges": [
+    {
+     "uid": "hydroweb:7853",
+     "name": "White Nile km 4934",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 53.2,
+     "seasonal_pctile": 65.3061,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-11-12"
+    }
+   ],
+   "now": [
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Rainy season",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 43,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 84,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 65th percentile of its season, 30-day rain 43% of normal"
+  },
+  {
+   "county": "Yei",
+   "state": "Central Equatoria",
+   "pcode": "SS0106",
+   "population": 327602,
+   "risk_rank": 65,
+   "risk_score": 3.23,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 3.96,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:203361",
+     "name": "Yei km 4848",
+     "relation": "local",
+     "confidence": "high",
+     "km": 35.3,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 38,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 78,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Raja",
+   "state": "Western Bahr el Ghazal",
+   "pcode": "SS0902",
+   "population": 76633,
+   "risk_rank": 66,
+   "risk_score": 3.16,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 3.78,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS04",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
+   "lean_season": "Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "dahiti:23344",
+     "name": "Wadi Boro, River",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 6.9,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-02"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
+    "Pumpkin: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Sweet potatoes: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 1,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 7,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Ikotos",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0202",
+   "population": 111148,
+   "risk_rank": 67,
+   "risk_score": 3.11,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 3.65,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 0.556
+    },
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.444
+    }
+   ],
+   "primary_zone": "SS03",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
+   "lean_season": "SS03: Jun-Aug | SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:102552",
+     "name": "Pager km 5350",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 65.9,
+     "seasonal_pctile": 7.1429,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
+    }
+   ],
+   "now": [
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Rainy season",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 77,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 82,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 77% of normal"
+  },
+  {
+   "county": "Lainya",
+   "state": "Central Equatoria",
+   "pcode": "SS0103",
+   "population": 119155,
+   "risk_rank": 68,
+   "risk_score": 3.08,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 3.57,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:203361",
+     "name": "Yei km 4848",
+     "relation": "local",
+     "confidence": "high",
+     "km": 33.0,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 37,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 77,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Budi",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0201",
+   "population": 108474,
+   "risk_rank": 69,
+   "risk_score": 3.04,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 3.44,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 0.85
+    },
+    {
+     "code": "SS05",
+     "name": "South-Eastern Semi-Arid Pastoral",
+     "share": 0.15
+    }
+   ],
+   "primary_zone": "SS03",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "High Land Forest and Sorghum",
+   "cal": "{\"Cassava\":\"HHLLSW.HHH..\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"...xxxx.....\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\".LLSSW.HHH..\",\"Rainy season\":\"...xxxxxxxxx\",\"Sesame\":\"....SLSSW.HH\",\"Short/medium Sorghum\":\".LLSSW.HHH..\"}",
+   "lean_season": "SS03: Jun-Aug | SS05: Mar-Jul (peak); purchase of sorghum most of the year",
+   "flood_pattern": "SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected | SS05: Flooding Jul-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:102552",
+     "name": "Pager km 5350",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 88.0,
+     "seasonal_pctile": 7.1429,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-18"
+    }
+   ],
+   "now": [
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Rainy season",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 102,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 66,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 102% of normal"
+  },
+  {
+   "county": "Ibba",
+   "state": "Western Equatoria",
+   "pcode": "SS1002",
+   "population": 68544,
+   "risk_rank": 70,
+   "risk_score": 2.92,
+   "risk_class": "Low",
+   "hazard": 0.8,
+   "exposure": 2.32,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.881
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.119
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:111296",
+     "name": "Ibba km 4410",
+     "relation": "local",
+     "confidence": "high",
+     "km": 70.0,
+     "seasonal_pctile": 4.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 19,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 52,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 4th percentile of its season, 30-day rain 19% of normal"
+  },
+  {
+   "county": "Maridi",
+   "state": "Western Equatoria",
+   "pcode": "SS1003",
+   "population": 113864,
+   "risk_rank": 71,
+   "risk_score": 2.81,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 2.85,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.893
+    },
+    {
+     "code": "SS02",
+     "name": "Ironstone Plateau Agropastoral",
+     "share": 0.107
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS02: Jun-Jul",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS02: Floods every year in Sep-Oct",
+   "gauges": [
+    {
+     "uid": "hydroweb:203361",
+     "name": "Yei km 4848",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 40.5,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-10"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 25,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 51,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Nagero",
+   "state": "Western Equatoria",
+   "pcode": "SS1007",
+   "population": 61561,
+   "risk_rank": 72,
+   "risk_score": 2.71,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 2.6,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS04",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
+   "lean_season": "Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "hydroweb:108192",
+     "name": "Jur km 4964",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 7.5,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
+    "Pumpkin: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Sweet potatoes: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 12,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 40,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 12% of normal"
+  },
+  {
+   "county": "Yambio",
+   "state": "Western Equatoria",
+   "pcode": "SS1010",
+   "population": 173972,
+   "risk_rank": 72,
+   "risk_score": 2.71,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 2.6,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.771
+    },
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.229
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "hydroweb:111296",
+     "name": "Ibba km 4410",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 21.3,
+     "seasonal_pctile": 4.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-10"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 21,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 67,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 4th percentile of its season, 30-day rain 21% of normal"
+  },
+  {
+   "county": "Tambura",
+   "state": "Western Equatoria",
+   "pcode": "SS1009",
+   "population": 122913,
+   "risk_rank": 74,
+   "risk_score": 2.55,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 2.2,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.841
+    },
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.159
+    }
+   ],
+   "primary_zone": "SS04",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Western Plains Groundnuts, Sesame and Sorghum",
+   "cal": "{\"Cassava\":\"HLLSSSWW...H\",\"Cowpeas\":\".LLLSW....HH\",\"Groundnuts\":\".LLSSW.HHH..\",\"Lean season\":\"......xx....\",\"Okra\":\".LLSSW......\",\"Pumpkin\":\"HLLSSW....HH\",\"Rainy season\":\"...xxxxxxx..\",\"Sesame\":\"....LSW.HH..\",\"Sorghum\":\"H.LLLSW.W..H\",\"Sweet potatoes\":\"HH...LSSWWHH\"}",
+   "lean_season": "SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar | SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic | SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:108191",
+     "name": "Jur km 4973",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 0.0,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Cowpeas: Harvest/Thresh.",
+    "Pumpkin: Harvest/Thresh.",
+    "Sorghum: Harvest/Thresh.",
+    "Sweet potatoes: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 18,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 46,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 18% of normal"
+  },
+  {
+   "county": "Kajo-keji",
+   "state": "Central Equatoria",
+   "pcode": "SS0102",
+   "population": 257989,
+   "risk_rank": 75,
+   "risk_score": 2.52,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 2.12,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:203765",
+     "name": "Nile km 5018",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 0.3,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 38,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 69,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 38% of normal"
+  },
+  {
+   "county": "Morobo",
+   "state": "Central Equatoria",
+   "pcode": "SS0104",
+   "population": 136697,
+   "risk_rank": 76,
+   "risk_score": 2.43,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 1.92,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 1.0
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten",
+   "flood_pattern": "River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains",
+   "gauges": [
+    {
+     "uid": "hydroweb:203765",
+     "name": "Nile km 5018",
+     "relation": "audit-override",
+     "confidence": "medium",
+     "km": 65.6,
+     "seasonal_pctile": 14.2857,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-20"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 37,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 82,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 14th percentile of its season, 30-day rain 37% of normal"
+  },
+  {
+   "county": "Kapoeta South",
+   "state": "Eastern Equatoria",
+   "pcode": "SS0205",
+   "population": 105511,
+   "risk_rank": 77,
+   "risk_score": 2.38,
+   "risk_class": "Low",
+   "hazard": 0.0,
+   "exposure": 1.81,
+   "vulnerability": 5.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 3,
+   "zones": [
+    {
+     "code": "SS05",
+     "name": "South-Eastern Semi-Arid Pastoral",
+     "share": 0.969
+    },
+    {
+     "code": "SS03",
+     "name": "High Land Forest and Sorghum",
+     "share": 0.031
+    }
+   ],
+   "primary_zone": "SS05",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "South-Eastern Semi-Arid Pastoral",
+   "cal": "{\"Lean season\":\"..xxxxx.....\",\"Rainy season\":\".....xxxxx..\",\"Sorghum\":\".LLSS...HH..\",\"Vegetables\":\"..SHHHHHHHH.\"}",
+   "lean_season": "SS05: Mar-Jul (peak); purchase of sorghum most of the year | SS03: Jun-Aug",
+   "flood_pattern": "SS05: Flooding Jul-Oct | SS03: Floods at least every 2 years in the rainy season (Apr-Nov); lowland market access affected",
+   "gauges": [
+    {
+     "uid": "hydroweb:106718",
+     "name": "Pager km 5355",
+     "relation": "nearest",
+     "confidence": "indicative",
+     "km": 133.7,
+     "seasonal_pctile": 0.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-09-29"
+    }
+   ],
+   "now": [],
+   "rain_30d_pct_normal": 94,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 59,
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
+  },
+  {
+   "county": "Ezo",
+   "state": "Western Equatoria",
+   "pcode": "SS1001",
+   "population": 138291,
+   "risk_rank": 78,
+   "risk_score": 0.59,
+   "risk_class": "Very low",
+   "hazard": 0.63,
+   "exposure": 2.45,
+   "vulnerability": 0.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 2,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.687
+    },
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.313
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "hydroweb:108192",
+     "name": "Jur km 4964",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 0.3,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 20,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 54,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 20% of normal"
+  },
+  {
+   "county": "Nzara",
+   "state": "Western Equatoria",
+   "pcode": "SS1008",
+   "population": 86370,
+   "risk_rank": 79,
+   "risk_score": 0.51,
+   "risk_class": "Very low",
+   "hazard": 0.65,
+   "exposure": 1.9,
+   "vulnerability": 0.0,
+   "lack_of_coping": NaN,
+   "data_completeness": 1.0,
+   "ipc_phase": 2,
+   "zones": [
+    {
+     "code": "SS01",
+     "name": "Equatorial Maize and Cassava",
+     "share": 0.595
+    },
+    {
+     "code": "SS04",
+     "name": "Western Plains Groundnuts, Sesame and Sorghum",
+     "share": 0.405
+    }
+   ],
+   "primary_zone": "SS01",
+   "hazards": [
+    "flood",
+    "drought",
+    "pests"
+   ],
+   "nbs": [
+    "basins",
+    "check-dams",
+    "fmnr",
+    "grain-dry",
+    "half-moons",
+    "hermetic",
+    "live-fence",
+    "mulch",
+    "raised-beds",
+    "w-walk",
+    "weeding",
+    "zai"
+   ],
+   "nbs_text": "River and flash flood: Raised beds and drains (Mar-May); Gully check dams (Jan-Mar, Dec); Live fence and riverbank planting (May-Jul) || Dry spell and drought: Half-moons (Jan-Mar, Dec); Zai pits (Jan-Mar, Dec); Planting basins (Jan-Mar, Dec) || Crop pests and post-harvest loss: Weekly W-walk pest count (May-Oct); Early weeding (May-Jul); Grain dried to safe moisture (Oct-Dec)",
+   "primary_zone_name": "Equatorial Maize and Cassava",
+   "cal": "{\"Cassava\":\"HLLSW..LS.HH\",\"Groundnuts\":\"LLSSW.HLS.HH\",\"Lean season\":\"....xx......\",\"Long Sorghum\":\"H.LLSSWW...H\",\"Maize\":\"LLSSW.HLS.HH\",\"Mangoes and oranges\":\"..HHH.......\",\"Medium Sorghum\":\"...LLSWWW.HH\",\"Rainy season\":\"..xxxx.xxxx.\",\"Sesame\":\"H.LLSSWW...H\",\"Short Sorghum\":\"LLSS.WHH....\"}",
+   "lean_season": "SS01: Dry-season stocks decline from about Apr; lean season ends late Jun when green maize is eaten | SS04: Not stated; green harvest from Sep, sorghum and sesame harvested in Mar",
+   "flood_pattern": "SS01: River and stream floods Aug-Oct, about every 4 years; seasonal flooding makes some roads impassable in the rains | SS04: Seasonal flooding limits market access; floods along rivers and low-lying areas are periodic",
+   "gauges": [
+    {
+     "uid": "hydroweb:108191",
+     "name": "Jur km 4973",
+     "relation": "downstream",
+     "confidence": "high",
+     "km": 23.4,
+     "seasonal_pctile": 15.3846,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-02"
+    }
+   ],
+   "now": [
+    "Cassava: Harvest/Thresh.",
+    "Groundnuts: Harvest/Thresh.",
+    "Long Sorghum: Harvest/Thresh.",
+    "Maize: Harvest/Thresh.",
+    "Medium Sorghum: Harvest/Thresh.",
+    "Sesame: Harvest/Thresh."
+   ],
+   "rain_30d_pct_normal": 26,
+   "dry_pentads_running": 0,
+   "rain_newest_pentad_end": "2026-11-20",
+   "vci": 71,
+   "flood_type": "N",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 26% of normal"
+  }
+ ]
+}

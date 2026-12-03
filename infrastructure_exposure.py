@@ -42,9 +42,31 @@ K_COUNTY = pick('adm2_en', r'county.*', r'adm2.*name.*')
 K_STATE = pick('adm1_en', r'state.*', r'adm1.*name.*')
 print('using', dict(payam=K_PAYAM, pcode=K_PCODE, county=K_COUNTY, state=K_STATE))
 
-gsw = ee.Image('JRC/GSW1_4/GlobalSurfaceWater').select('max_extent').eq(1).unmask(0)
-gfd = ee.ImageCollection('GLOBAL_FLOOD_DB/MODIS_EVENTS/V1').select('flooded').sum().gt(0).unmask(0)
-fp = gsw.max(gfd).rename('fp')
+# Flood footprint: same definition as exposure_cache.py (v6): current maximum flood extent OR flood-prone in the
+# Sentinel-1 same-season baseline (flooded in >= 2 of >= 5 valid years). JRC surface water + Global Flood DB is only the
+# fallback when the v6 assets cannot be read, and the run says so.
+FLOOD_EXTENT_ASSET = os.environ.get('FLOOD_EXTENT_ASSET') or 'projects/sudan-1575919084043/assets/maximum_flood_extent'
+BASELINE_ASSET = 'projects/sudan-1575919084043/assets/flood_baseline_s1v6_0915_0926_2017_2025'
+FP_BASIS = ''
+try:
+    ee.data.getAsset(BASELINE_ASSET)
+    _b = ee.Image(BASELINE_ASSET)
+    _prone = _b.select('n_flood').unmask(0).gte(2).And(_b.select('n_years').unmask(0).gte(5))
+    try:
+        ee.data.getAsset(FLOOD_EXTENT_ASSET)
+        _now = ee.Image(FLOOD_EXTENT_ASSET).select(0).gt(0).unmask(0)
+        FP_BASIS = 'Sentinel-1 v6: current maximum flood extent or flood-prone baseline'
+    except Exception:
+        _now = ee.Image.constant(0)
+        FP_BASIS = 'Sentinel-1 v6 baseline only (maximum_flood_extent not readable)'
+    fp = _now.max(_prone).rename('fp')
+except Exception as _e:
+    print('v6 baseline not readable, falling back to JRC surface water + Global Flood DB:', str(_e)[:150])
+    gsw = ee.Image('JRC/GSW1_4/GlobalSurfaceWater').select('max_extent').eq(1).unmask(0)
+    gfd = ee.ImageCollection('GLOBAL_FLOOD_DB/MODIS_EVENTS/V1').select('flooded').sum().gt(0).unmask(0)
+    fp = gsw.max(gfd).rename('fp')
+    FP_BASIS = 'JRC surface water + Global Flood DB (v6 assets not readable)'
+print('Flood footprint basis:', FP_BASIS)
 fp_geo = fp.reproject('EPSG:4326', None, 250)
 SCALE = 250
 
