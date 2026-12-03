@@ -93,6 +93,12 @@ flooded = ee.ImageCollection(flooded_parts).max().And(lowland)
 if not KEEP_PERMANENT_WATER:
     perm = ee.Image('JRC/GSW1_4/GlobalSurfaceWater').select('occurrence').unmask(0).gte(PERM_WATER_OCC)
     flooded = flooded.And(perm.Not())
+# Built-up land (ESA WorldCover built-up, or GHSL 2025 built surface >= 5% of a 100 m cell) is never flagged: radar
+# cannot see water between buildings, buildings added since the 2017-2019 dry reference raise VV like flooded
+# vegetation, and tarmac or runways are as dark as open water. Juba Town showed all three in Dec 2026.
+BUILT = (ee.ImageCollection('ESA/WorldCover/v200').first().eq(50)
+         .Or(ee.Image('JRC/GHSL/P2023A/GHS_BUILT_S/2025').select('built_surface').gt(500)))
+flooded = flooded.And(BUILT.Not().unmask(1))
 covered = ee.ImageCollection(cover_parts).max()
 
 img = (ee.Image.cat([flooded.unmask(0).rename('flooded'), covered.rename('covered')]).byte()
@@ -101,7 +107,7 @@ img = (ee.Image.cat([flooded.unmask(0).rename('flooded'), covered.rename('covere
              'method': (f'v6 masked: Sentinel-1 asc+desc, max over window; open water VV<{WATER_VV_DB} dB + flooded veg '
                         f'(VV rise>={FLOODVEG_RISE_DB} dB AND VV-VH rise>={RATIO_RISE_DB} dB) vs fixed Feb-Mar 2017-2019 '
                         f'dry reference; upland states: flooded veg only inside {mask_source}; HAND<={HAND_MAX_M} m; '
-                        + ('permanent water kept' if KEEP_PERMANENT_WATER else 'JRC permanent water removed')),
+                        + ('permanent water kept' if KEEP_PERMANENT_WATER else 'JRC permanent water removed') + '; built-up land removed (WorldCover 50, GHSL 2025 >= 5%)'),
              'updated_utc': dt.datetime.utcnow().strftime('%Y-%m-%d %H:%M')}))
 
 
