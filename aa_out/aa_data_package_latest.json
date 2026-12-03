@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261123_0204",
+ "name": "south-sudan-hydroclimate-aa-20261203_0823",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261123_0204",
- "created": "2026-11-23T02:04:52Z",
+ "version": "20261203_0823",
+ "created": "2026-12-03T08:23:27Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -54,8 +54,8 @@
  "validation_summary": [
   {
    "dataset": "county-bulletin",
-   "status": "pass",
-   "detail": "all checks passed"
+   "status": "warn",
+   "detail": "data_end_date freshness: latest 2026-11-17 (16 days old, limit 7)"
   },
   {
    "dataset": "station-status",
@@ -94,7 +94,7 @@
    "title": "County hydro-climate bulletin: antecedent rain and soil, 15-day ensemble outlook, impact-based alert",
    "source_file": "county_bulletin_latest.csv",
    "validation": {
-    "status": "pass",
+    "status": "warn",
     "checks": [
      {
       "check": "readable and not empty",
@@ -129,12 +129,12 @@
      {
       "check": "alert_level categories",
       "status": "pass",
-      "detail": "green, orange, red, yellow"
+      "detail": "green, orange, yellow"
      },
      {
       "check": "data_end_date freshness",
-      "status": "pass",
-      "detail": "latest 2026-11-17 (6 days old, limit 7)"
+      "status": "warn",
+      "detail": "latest 2026-11-17 (16 days old, limit 7)"
      },
      {
       "check": "county coverage",
@@ -149,8 +149,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 179761,
-   "hash": "sha256:44a063271bcc3afa1a3146095988ab7de0ed8eea30e0154c96e6dcb964984150",
+   "bytes": 177351,
+   "hash": "sha256:b3bae371b3949c9431ecefdd9acf4e1c801e7d9fa76287da7936cd3ca11257c2",
    "rows": 79,
    "schema": {
     "fields": [
@@ -513,30 +513,6 @@
       "type": "string"
      },
      {
-      "name": "p_wet_1122",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1123",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1124",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1125",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1126",
-      "type": "number"
-     },
-     {
-      "name": "p_wet_1127",
-      "type": "number"
-     },
-     {
       "name": "p_wet_1128",
       "type": "number"
      },
@@ -570,6 +546,30 @@
      },
      {
       "name": "p_wet_1206",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1207",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1208",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1209",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1210",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1211",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1212",
       "type": "number"
      },
      {
@@ -658,7 +658,7 @@
      },
      {
       "name": "news_drought_report",
-      "type": "string"
+      "type": "number"
      }
     ],
     "primaryKey": "county"
@@ -674,7 +674,7 @@
      {
       "check": "readable and not empty",
       "status": "pass",
-      "detail": "749 rows, 22 columns"
+      "detail": "364 rows, 41 columns"
      },
      {
       "check": "required columns",
@@ -699,7 +699,7 @@
      {
       "check": "updated_utc freshness",
       "status": "pass",
-      "detail": "latest 2026-11-22 (1 days old, limit 3)"
+      "detail": "latest 2026-12-02 (1 days old, limit 3)"
      }
     ]
    },
@@ -709,9 +709,9 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 171994,
-   "hash": "sha256:4bc60efe62fdfb3dc6ef9b16d0d131dcc990ce578e56e034d62f66016738287f",
-   "rows": 749,
+   "bytes": 129072,
+   "hash": "sha256:2bb4a0f82b1716ab2e5f2ca34e9fda07a07f6b268fcadd3b0652cc15d98afa99",
+   "rows": 364,
    "schema": {
     "fields": [
      {
@@ -808,6 +808,82 @@
       "type": "number"
      },
      {
+      "name": "river_id",
+      "type": "number"
+     },
+     {
+      "name": "snap_km",
+      "type": "number"
+     },
+     {
+      "name": "forecast_start",
+      "type": "datetime"
+     },
+     {
+      "name": "flow_now_m3s",
+      "type": "number"
+     },
+     {
+      "name": "peak_median_m3s",
+      "type": "number"
+     },
+     {
+      "name": "peak_date",
+      "type": "date"
+     },
+     {
+      "name": "peak_p80_m3s",
+      "type": "number"
+     },
+     {
+      "name": "n_members",
+      "type": "number"
+     },
+     {
+      "name": "flow_trend",
+      "type": "string"
+     },
+     {
+      "name": "rp_method",
+      "type": "string"
+     },
+     {
+      "name": "rp2_m3s",
+      "type": "number"
+     },
+     {
+      "name": "p_exceed_2yr",
+      "type": "number"
+     },
+     {
+      "name": "rp5_m3s",
+      "type": "number"
+     },
+     {
+      "name": "p_exceed_5yr",
+      "type": "number"
+     },
+     {
+      "name": "rp10_m3s",
+      "type": "number"
+     },
+     {
+      "name": "p_exceed_10yr",
+      "type": "number"
+     },
+     {
+      "name": "rp25_m3s",
+      "type": "number"
+     },
+     {
+      "name": "p_exceed_25yr",
+      "type": "number"
+     },
+     {
+      "name": "river_alert",
+      "type": "string"
+     },
+     {
       "name": "updated_utc",
       "type": "datetime",
       "hxl": "#date+updated"
@@ -851,8 +927,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 11033,
-   "hash": "sha256:fe55c6af39af9d1bfa873c0e2587363487d455f3047018178ad8d7d80024fd99",
+   "bytes": 11078,
+   "hash": "sha256:f47c00ccb7cf23ff36cce44e48ec6f9c0cb444e74fd30e0f7b20d261e892695d",
    "rows": 79,
    "schema": {
     "fields": [
@@ -1421,8 +1497,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1622,
-   "hash": "sha256:bee22673c4855e60b73f42ee5327402aae47293ebcdd2067f518d9aec24df48f",
+   "bytes": 1629,
+   "hash": "sha256:3b5b170d8720dbc5e4de6e5ef810bfb56a18c91cab22800c8d3605ec1fdfd634",
    "rows": 6,
    "schema": {
     "fields": [
