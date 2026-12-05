@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 14:06 UTC",
+ "generated": "2026-12-05 14:42 UTC",
  "n": 79,
  "counties": [
   {
@@ -358,8 +358,8 @@
    "vci": 33,
    "vci_crop": null,
    "flood_freq": 0.185,
-   "flood_type": "F",
-   "flood_type_note": "gauge at 75th percentile of its season, 30-day rain 14% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Guit",
@@ -763,7 +763,7 @@
      "confidence": "medium",
      "km": 0.0,
      "seasonal_pctile": 92.8571,
-     "flood_status": "Stale (last pass 69 d ago)",
+     "flood_status": "Stale (last pass 70 d ago)",
      "last_date": "2026-09-25"
     }
    ],
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 121 d ago)",
+     "flood_status": "Stale (last pass 122 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 61 d ago)",
+     "flood_status": "Stale (last pass 62 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 318 d ago)",
+     "flood_status": "Stale (last pass 319 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3140,7 +3140,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 66 d ago)",
+     "flood_status": "Stale (last pass 67 d ago)",
      "last_date": "2026-09-28"
     }
    ],
@@ -3508,7 +3508,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 64 d ago)",
+     "flood_status": "Stale (last pass 65 d ago)",
      "last_date": "2026-09-30"
     }
    ],
@@ -3586,7 +3586,7 @@
      "confidence": "medium",
      "km": 0.0,
      "seasonal_pctile": 50.0,
-     "flood_status": "Stale (last pass 69 d ago)",
+     "flood_status": "Stale (last pass 70 d ago)",
      "last_date": "2026-09-25"
     }
    ],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 318 d ago)",
+     "flood_status": "Stale (last pass 319 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 62 d ago)",
+     "flood_status": "Stale (last pass 63 d ago)",
      "last_date": "2026-10-02"
     }
    ],
