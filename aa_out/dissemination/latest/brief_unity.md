@@ -1,6 +1,6 @@
 # Unity - anticipatory action situation brief
 
-Prepared 2026-12-05 03:10 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-04 12 UTC.
+Prepared 2026-12-05 18:30 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-05 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -20,14 +20,14 @@ Prepared 2026-12-05 03:10 UTC for the Unity state TWG-AA. Rain and soil data to 
 | Koch | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 513 |
 | Leer | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 985 |
 | Mayendit | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 2,032 |
-| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 1 | 0% | 4,064 |
+| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 4,064 |
 | Rubkona | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 16,480 |
 
 ## Anticipatory action plans
 | Plan | County | Stage | Since | Plan status | River / readiness / activation (m) |
 |---|---|---|---|---|---|
 | AAP-FL-PANYIJIAR | Panyijiar | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 397.07// |
-| AAP-FL-LEER | Leer | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 400.63// |
+| AAP-FL-LEER | Leer | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 400.49// |
 | AAP-FL-GUIT | Guit | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 394.54// |
 
 ### Actions due within 7 days

@@ -25,11 +25,11 @@
 | Aweil West | Wadi Boro, River | 0.0 | 66.0 | Lol km 4833 | 0.0 | linked reading 66 days old |
 | Akobo | Pipor, River | 0.0 | 32.0 | Pibor km 4497 | 0.0 | linked reading 32 days old |
 | Abiemnhom | Bhar-al-arab, River | 0.0 | 68.0 | Bhar Al Arab km 4390 | 0.0 | linked reading 68 days old |
-| Panyikang | White Nile, River | 0.0 | 71.0 | Sobat, River | 0.0 | linked reading 71 days old |
+| Panyikang | White Nile, River | 0.0 | 44.0 | Sobat, River | 0.0 | linked reading 44 days old |
 | Nyirol | Fulus km 4165 | 0.0 | 123.0 | Fulus km 4188 | 0.0 | linked reading 123 days old |
 | Manyo | White Nile, River | 0.0 | 63.0 | White Nile km 3670 | 0.0 | linked reading 63 days old |
 | Rumbek Centre | Gulnam km 4631 | 0.0 | 320.0 | Gulnam km 4669 | 2.9 | linked reading 320 days old |
-| Terekeka | White Nile, River | 0.0 | 71.0 | White Nile km 4845 | 0.0 | linked reading 71 days old |
+| Terekeka | White Nile, River | 0.0 | 44.0 | White Nile km 4845 | 0.0 | linked reading 44 days old |
 | Rumbek North | Gulnam km 4574 | 0.0 | 35.0 | Yei km 4546 | 35.6 | linked reading 35 days old |
 | Tonj North | Unknown, River | 0.0 | 35.0 | Bahr Al Arab Trib 02 km 4426 | 0.0 | linked reading 35 days old |
 | Twic East | White Nile, River | 0.0 | 46.0 | White Nile, River | 0.0 | linked reading 46 days old |

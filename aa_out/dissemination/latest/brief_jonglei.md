@@ -1,6 +1,6 @@
 # Jonglei - anticipatory action situation brief
 
-Prepared 2026-12-05 03:10 UTC for the Jonglei state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-04 12 UTC.
+Prepared 2026-12-05 18:30 UTC for the Jonglei state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-05 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -13,14 +13,14 @@ Prepared 2026-12-05 03:10 UTC for the Jonglei state TWG-AA. Rain and soil data t
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
 |---|---|---|---|---|---|---|
-| Akobo | Jonglei | **ORANGE** | drought / dry spell | 3 | 0% | 1,673 |
-| Bor South | Jonglei | **ORANGE** | drought / dry spell | 9 | 0% | 7,498 |
+| Akobo | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 1,673 |
+| Bor South | Jonglei | **ORANGE** | drought / dry spell | 8 | 0% | 7,498 |
 | Canal/Pigi | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 2,399 |
-| Duk | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 5,015 |
+| Duk | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 5,015 |
 | Nyirol | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 814 |
-| Pibor | Jonglei | **ORANGE** | drought / dry spell | 16 | 0% | 1,354 |
-| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 19 | 2% | 498 |
-| Twic East | Jonglei | **ORANGE** | drought / dry spell | 3 | 0% | 6,132 |
+| Pibor | Jonglei | **ORANGE** | drought / dry spell | 17 | 0% | 1,354 |
+| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 13 | 0% | 498 |
+| Twic East | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 6,132 |
 | Uror | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 1,768 |
 | Ayod | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 7,356 |
 | Fangak | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 4,546 |
@@ -29,7 +29,7 @@ Prepared 2026-12-05 03:10 UTC for the Jonglei state TWG-AA. Rain and soil data t
 | Plan | County | Stage | Since | Plan status | River / readiness / activation (m) |
 |---|---|---|---|---|---|
 | AAP-FL-FANGAK | Fangak | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 393.09// |
-| AAP-FL-AYOD | Ayod | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 399.22// |
+| AAP-FL-AYOD | Ayod | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 399.16// |
 | AAP-FL-TWICEAST | Twic East | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 409.99// |
 
 ### Actions due within 7 days

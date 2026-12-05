@@ -1,6 +1,6 @@
 # Upper Nile - anticipatory action situation brief
 
-Prepared 2026-12-05 03:10 UTC for the Upper Nile state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-04 12 UTC.
+Prepared 2026-12-05 18:30 UTC for the Upper Nile state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-05 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
