@@ -1,6 +1,6 @@
 # Unity - anticipatory action situation brief
 
-Prepared 2026-12-04 18:24 UTC for the Unity state TWG-AA. Rain and soil data to 2026-11-30; ECMWF run 2026-12-04 00 UTC.
+Prepared 2026-12-05 03:10 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-02; ECMWF run 2026-12-04 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -20,7 +20,7 @@ Prepared 2026-12-04 18:24 UTC for the Unity state TWG-AA. Rain and soil data to 
 | Koch | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 513 |
 | Leer | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 985 |
 | Mayendit | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 2,032 |
-| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 4,064 |
+| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 1 | 0% | 4,064 |
 | Rubkona | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 16,480 |
 
 ## Anticipatory action plans
