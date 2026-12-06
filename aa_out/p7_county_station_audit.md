@@ -18,20 +18,20 @@
 | Kapoeta North | Pibor km 4625 | 127.0 | 22.0 | Lotilla km 4712 | 99.8 | linked gauge 127 km from the county; closer fresh gauge Lotilla km 4712 (100 km) |
 | Tonj South | Unknown, River | 30.2 | 36.0 | Ibba km 4410 | 30.2 | linked reading 36 days old |
 | Cueibet | Gulnam km 4631 | 25.6 | 321.0 | Gulnam km 4669 | 48.8 | linked reading 321 days old |
-| Panyijiar | Gulnam km 4574 | 22.2 | 36.0 | White Nile km 4528 | 0.0 | linked reading 36 days old |
+| Panyijiar | Gulnam km 4574 | 22.2 | 36.0 | White Nile km 4395 | 0.0 | linked reading 36 days old |
 | Wulu | Unknown, River | 7.0 | 36.0 | Ibba km 4410 | 7.0 | linked reading 36 days old |
 | Raja | Wadi Boro, River | 6.9 | 65.0 | Lol km 4861 | 38.8 | linked reading 65 days old |
 | Baliet | Sobat, River | 0.0 | 33.0 | Sobat km 4133 | 0.0 | linked reading 33 days old |
-| Aweil West | Wadi Boro, River | 0.0 | 67.0 | Lol km 4833 | 0.0 | linked reading 67 days old |
-| Akobo | Pipor, River | 0.0 | 33.0 | Pibor km 4497 | 0.0 | linked reading 33 days old |
-| Abiemnhom | Bhar-al-arab, River | 0.0 | 69.0 | Bhar Al Arab km 4390 | 0.0 | linked reading 69 days old |
-| Panyikang | White Nile, River | 0.0 | 45.0 | Sobat, River | 0.0 | linked reading 45 days old |
+| Aweil West | Wadi Boro, River | 0.0 | 67.0 | Lol km 4861 | 0.0 | linked reading 67 days old |
+| Akobo | Pipor, River | 0.0 | 33.0 | Pibor km 4485 | 0.0 | linked reading 33 days old |
+| Abiemnhom | Bhar-al-arab, River | 0.0 | 42.0 | Bhar Al Arab km 4390 | 0.0 | linked reading 42 days old |
+| Panyikang | White Nile, River | 0.0 | 45.0 | White Nile km 4084 | 0.0 | linked reading 45 days old |
 | Nyirol | Fulus km 4165 | 0.0 | 124.0 | Fulus km 4188 | 0.0 | linked reading 124 days old |
-| Manyo | White Nile, River | 0.0 | 64.0 | White Nile km 3670 | 0.0 | linked reading 64 days old |
+| Manyo | White Nile, River | 0.0 | 64.0 | White Nile km 3739 | 0.0 | linked reading 64 days old |
 | Rumbek Centre | Gulnam km 4631 | 0.0 | 321.0 | Gulnam km 4669 | 2.9 | linked reading 321 days old |
 | Terekeka | White Nile, River | 0.0 | 45.0 | White Nile km 4845 | 0.0 | linked reading 45 days old |
 | Rumbek North | Gulnam km 4574 | 0.0 | 36.0 | Yei km 4546 | 35.6 | linked reading 36 days old |
-| Tonj North | Unknown, River | 0.0 | 36.0 | Bahr Al Arab Trib 02 km 4426 | 0.0 | linked reading 36 days old |
-| Twic East | White Nile, River | 0.0 | 47.0 | White Nile, River | 0.0 | linked reading 47 days old |
+| Tonj North | Unknown, River | 0.0 | 36.0 | Bahr Al Arab Trib 02 km 4435 | 0.0 | linked reading 36 days old |
+| Twic East | White Nile, River | 0.0 | 47.0 | White Nile km 4536 | 0.0 | linked reading 47 days old |
 
 Rules: review when the linked gauge is over 100 km from the county, its latest reading is over 30 days old, or a fresh gauge is at least 25 km closer. The link file is not changed by this audit.
