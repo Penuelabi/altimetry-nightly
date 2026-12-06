@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 14:42 UTC",
+ "generated": "2026-12-06 14:44 UTC",
  "n": 79,
  "counties": [
   {
@@ -198,9 +198,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 45.8333,
+     "seasonal_pctile": 16.3934,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-22"
+     "last_date": "2026-12-02"
     }
    ],
    "now": [
@@ -213,7 +213,7 @@
    "vci_crop": null,
    "flood_freq": 0.247,
    "flood_type": "N",
-   "flood_type_note": "gauge at 46th percentile of its season, 30-day rain 9% of normal"
+   "flood_type_note": "gauge at 16th percentile of its season, 30-day rain 9% of normal"
   },
   {
    "county": "Ayod",
@@ -273,9 +273,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 100.0,
-     "flood_status": "Near 2-yr level (within error)",
-     "last_date": "2026-11-22"
+     "seasonal_pctile": 90.8333,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-12-02"
     }
    ],
    "now": [],
@@ -286,7 +286,7 @@
    "vci_crop": null,
    "flood_freq": 0.236,
    "flood_type": "F",
-   "flood_type_note": "gauge at 100th percentile of its season, 30-day rain 11% of normal"
+   "flood_type_note": "gauge at 91th percentile of its season, 30-day rain 11% of normal"
   },
   {
    "county": "Twic East",
@@ -627,9 +627,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.1,
-     "seasonal_pctile": 34.1667,
+     "seasonal_pctile": 37.7049,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-22"
+     "last_date": "2026-12-02"
     }
    ],
    "now": [],
@@ -640,7 +640,7 @@
    "vci_crop": null,
    "flood_freq": 0.145,
    "flood_type": "N",
-   "flood_type_note": "gauge at 34th percentile of its season, 30-day rain 20% of normal"
+   "flood_type_note": "gauge at 38th percentile of its season, 30-day rain 20% of normal"
   },
   {
    "county": "Canal/Pigi",
@@ -762,9 +762,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 92.8571,
-     "flood_status": "Stale (last pass 70 d ago)",
-     "last_date": "2026-09-25"
+     "seasonal_pctile": 40.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-22"
     }
    ],
    "now": [
@@ -779,8 +779,8 @@
    "vci": 31,
    "vci_crop": null,
    "flood_freq": 0.079,
-   "flood_type": "",
-   "flood_type_note": "gauge or rain missing or stale"
+   "flood_type": "N",
+   "flood_type_note": "gauge at 40th percentile of its season, 30-day rain 1% of normal"
   },
   {
    "county": "Aweil South",
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 122 d ago)",
+     "flood_status": "Stale (last pass 123 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 62 d ago)",
+     "flood_status": "Stale (last pass 63 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 319 d ago)",
+     "flood_status": "Stale (last pass 320 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3140,7 +3140,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 67 d ago)",
+     "flood_status": "Stale (last pass 68 d ago)",
      "last_date": "2026-09-28"
     }
    ],
@@ -3508,7 +3508,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 65 d ago)",
+     "flood_status": "Stale (last pass 66 d ago)",
      "last_date": "2026-09-30"
     }
    ],
@@ -3585,9 +3585,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 50.0,
-     "flood_status": "Stale (last pass 70 d ago)",
-     "last_date": "2026-09-25"
+     "seasonal_pctile": 25.0,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-10-22"
     }
    ],
    "now": [
@@ -3603,8 +3603,8 @@
    "vci": 52,
    "vci_crop": null,
    "flood_freq": 0.038,
-   "flood_type": "",
-   "flood_type_note": "gauge or rain missing or stale"
+   "flood_type": "N",
+   "flood_type_note": "gauge at 25th percentile of its season, 30-day rain 16% of normal"
   },
   {
    "county": "Rumbek Centre",
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 319 d ago)",
+     "flood_status": "Stale (last pass 320 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4468,9 +4468,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 53.2,
-     "seasonal_pctile": 63.2653,
-     "flood_status": "Above 2-yr level",
-     "last_date": "2026-11-22"
+     "seasonal_pctile": 33.3333,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-12-02"
     }
    ],
    "now": [
@@ -4486,7 +4486,7 @@
    "vci_crop": 79,
    "flood_freq": 0.0,
    "flood_type": "N",
-   "flood_type_note": "gauge at 63th percentile of its season, 30-day rain 39% of normal"
+   "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 39% of normal"
   },
   {
    "county": "Yei",
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 63 d ago)",
+     "flood_status": "Stale (last pass 64 d ago)",
      "last_date": "2026-10-02"
     }
    ],
