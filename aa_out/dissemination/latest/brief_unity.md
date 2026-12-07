@@ -1,6 +1,6 @@
 # Unity - anticipatory action situation brief
 
-Prepared 2026-12-06 18:16 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-03; ECMWF run 2026-12-06 00 UTC.
+Prepared 2026-12-07 02:56 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-04; ECMWF run 2026-12-06 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -8,7 +8,7 @@ Prepared 2026-12-06 18:16 UTC for the Unity state TWG-AA. Rain and soil data to 
 - Counties by alert level: red 0, orange 2, yellow 7, green 0.
 - Validated plans in readiness: 0; activated: 0.
 - Draft plans whose rules are met: 3 (for review, not activations).
-- River gauges at a proposed trigger level: 5 counties (5 at activation level).
+- River gauges at a proposed trigger level: 5 counties (0 at activation level).
 
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
@@ -69,4 +69,3 @@ Prepared 2026-12-06 18:16 UTC for the Unity state TWG-AA. Rain and soil data to 
 - AAP-FL-GUIT activated (draft plan: no community message)
 - AAP-FL-LEER activated (draft plan: no community message)
 - AAP-FL-PANYIJIAR activated (draft plan: no community message)
-- 1 county gauges have no satellite pass in the last weeks: Abiemnhom

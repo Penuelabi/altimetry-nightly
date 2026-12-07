@@ -1,13 +1,13 @@
 # Upper Nile - anticipatory action situation brief
 
-Prepared 2026-12-06 18:16 UTC for the Upper Nile state TWG-AA. Rain and soil data to 2026-12-03; ECMWF run 2026-12-06 00 UTC.
+Prepared 2026-12-07 02:56 UTC for the Upper Nile state TWG-AA. Rain and soil data to 2026-12-04; ECMWF run 2026-12-06 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
 ## Summary
 - Counties by alert level: red 0, orange 11, yellow 1, green 0.
 - No anticipatory action plan is in readiness or activated.
-- River gauges at a proposed trigger level: 3 counties (3 at activation level).
+- River gauges at a proposed trigger level: 3 counties (0 at activation level).
 
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
