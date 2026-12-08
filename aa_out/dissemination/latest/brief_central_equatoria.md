@@ -1,6 +1,6 @@
 # Central Equatoria - anticipatory action situation brief
 
-Prepared 2026-12-08 07:20 UTC for the Central Equatoria state TWG-AA. Rain and soil data to 2026-12-04; ECMWF run 2026-12-07 12 UTC.
+Prepared 2026-12-08 21:40 UTC for the Central Equatoria state TWG-AA. Rain and soil data to 2026-12-04; ECMWF run 2026-12-08 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -14,9 +14,9 @@ Prepared 2026-12-08 07:20 UTC for the Central Equatoria state TWG-AA. Rain and s
 |---|---|---|---|---|---|---|
 | Juba | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 2,953 |
 | Kajo-keji | Central Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 190 |
-| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 72 |
+| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 72 |
 | Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 7 | 0% | 44 |
-| Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 4,725 |
+| Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 4,725 |
 | Yei | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 154 |
 
 ## Decisions for the group
