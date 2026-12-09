@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 17:14 UTC",
+ "generated": "2026-12-09 19:29 UTC",
  "n": 79,
  "counties": [
   {
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 125 d ago)",
+     "flood_status": "Stale (last pass 126 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2375,7 +2375,7 @@
      "km": 0.1,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-25"
+     "last_date": "2026-12-05"
     }
    ],
    "now": [
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 65 d ago)",
+     "flood_status": "Stale (last pass 66 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 322 d ago)",
+     "flood_status": "Stale (last pass 323 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 322 d ago)",
+     "flood_status": "Stale (last pass 323 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 66 d ago)",
+     "flood_status": "Stale (last pass 67 d ago)",
      "last_date": "2026-10-02"
     }
    ],
