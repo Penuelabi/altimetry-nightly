@@ -1,6 +1,6 @@
 # Lakes - anticipatory action situation brief
 
-Prepared 2026-12-08 21:40 UTC for the Lakes state TWG-AA. Rain and soil data to 2026-12-04; ECMWF run 2026-12-08 00 UTC.
+Prepared 2026-12-09 06:10 UTC for the Lakes state TWG-AA. Rain and soil data to 2026-12-06; ECMWF run 2026-12-08 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
