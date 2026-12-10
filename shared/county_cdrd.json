@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 19:29 UTC",
+ "generated": "2026-12-10 21:20 UTC",
  "n": 79,
  "counties": [
   {
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 126 d ago)",
+     "flood_status": "Stale (last pass 127 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 66 d ago)",
+     "flood_status": "Stale (last pass 67 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 323 d ago)",
+     "flood_status": "Stale (last pass 324 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3156,8 +3156,8 @@
    "vci": 23,
    "vci_crop": null,
    "flood_freq": 0.049,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 0% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Rumbek East",
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 323 d ago)",
+     "flood_status": "Stale (last pass 324 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 67 d ago)",
+     "flood_status": "Stale (last pass 68 d ago)",
      "last_date": "2026-10-02"
     }
    ],
