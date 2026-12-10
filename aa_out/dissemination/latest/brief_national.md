@@ -1,11 +1,11 @@
 # South Sudan - anticipatory action situation brief
 
-Prepared 2026-12-10 00:31 UTC for the national TWG-AA. Rain and soil data to 2026-12-07; ECMWF run 2026-12-09 00 UTC.
+Prepared 2026-12-10 10:03 UTC for the national TWG-AA. Rain and soil data to 2026-12-07; ECMWF run 2026-12-09 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
 ## Summary
-- Counties by alert level: red 0, orange 63, yellow 15, green 1.
+- Counties by alert level: red 0, orange 64, yellow 14, green 1.
 - Validated plans in readiness: 0; activated: 0.
 - Draft plans whose rules are met: 6 (for review, not activations).
 - River gauges at a proposed trigger level: 14 counties (0 at activation level).
@@ -16,15 +16,16 @@ Prepared 2026-12-10 00:31 UTC for the national TWG-AA. Rain and soil data to 202
 | Abyei Region | Abyei Region | **ORANGE** | drought / dry spell | 0 | 0% | 283 |
 | Juba | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 2,953 |
 | Kajo-keji | Central Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 190 |
-| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 72 |
-| Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 7 | 0% | 44 |
-| Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 4,725 |
+| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 72 |
+| Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 44 |
+| Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 4,725 |
 | Yei | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 154 |
 | Budi | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 4 |
 | Ikotos | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 42 |
 | Kapoeta North | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 403 |
-| Lafon | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 1,795 |
-| Magwi | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 843 |
+| Kapoeta South | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 3 |
+| Lafon | Eastern Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 1,795 |
+| Magwi | Eastern Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 843 |
 | Akobo | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,673 |
 | Bor South | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 7,498 |
 | Canal/Pigi | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 2,399 |
@@ -73,11 +74,10 @@ Prepared 2026-12-10 00:31 UTC for the national TWG-AA. Rain and soil data to 202
 | Maridi | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 4 |
 | Mundri East | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 59 |
 | Mvolo | Western Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 135 |
-| Nzara | Western Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 12 |
+| Nzara | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 12 |
 | Tambura | Western Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 50 |
-| Yambio | Western Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 15 |
-| Kapoeta South | Eastern Equatoria | **YELLOW** | drought / dry spell | 5 | 0% | 3 |
-| Torit | Eastern Equatoria | **YELLOW** | drought / dry spell | 5 | 0% | 14 |
+| Yambio | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 15 |
+| Torit | Eastern Equatoria | **YELLOW** | drought / dry spell | 4 | 0% | 14 |
 | Ayod | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 7,356 |
 | Fangak | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 4,546 |
 | Abiemnhom | Unity | **YELLOW** | drought / dry spell | 0 | 0% | 165 |
