@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261212_0257",
+ "name": "south-sudan-hydroclimate-aa-20261212_1131",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261212_0257",
- "created": "2026-12-12T02:57:43Z",
+ "version": "20261212_1131",
+ "created": "2026-12-12T11:31:42Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -134,7 +134,7 @@
      {
       "check": "data_end_date freshness",
       "status": "pass",
-      "detail": "latest 2026-12-08 (4 days old, limit 7)"
+      "detail": "latest 2026-12-09 (3 days old, limit 7)"
      },
      {
       "check": "county coverage",
@@ -149,8 +149,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 178465,
-   "hash": "sha256:87770c8d6b727827ca758a818f8964ce6509c60bc53075b055381c50692d8add",
+   "bytes": 178142,
+   "hash": "sha256:57399c68217105482930d39f14d073dcfe28aaa939430c10c3d47db7235cf5c5",
    "rows": 79,
    "schema": {
     "fields": [
@@ -928,7 +928,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 11046,
-   "hash": "sha256:52b801253b28ede05a6e366aaef2cd5c3d7e564e220b8fc0a45c0037283800da",
+   "hash": "sha256:093a501fa9aebf46de6a637077e4c298dc8d50a29e0732a7a385ce531c94c490",
    "rows": 79,
    "schema": {
     "fields": [
@@ -1498,7 +1498,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 1629,
-   "hash": "sha256:58ad94868b3badf9d532b7cbc20e335c62e78b760b58cbb4f4ce8152a3000de3",
+   "hash": "sha256:2772aa762b6c09ff8cd96f0d6f4aa1de535a6723121308deebd2c433aa315e0e",
    "rows": 6,
    "schema": {
     "fields": [
