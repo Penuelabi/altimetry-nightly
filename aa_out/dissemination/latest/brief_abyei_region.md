@@ -1,6 +1,6 @@
 # Abyei Region - anticipatory action situation brief
 
-Prepared 2026-12-11 11:17 UTC for the Abyei Region state TWG-AA. Rain and soil data to 2026-12-07; ECMWF run 2026-12-10 12 UTC.
+Prepared 2026-12-12 02:57 UTC for the Abyei Region state TWG-AA. Rain and soil data to 2026-12-08; ECMWF run 2026-12-11 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 

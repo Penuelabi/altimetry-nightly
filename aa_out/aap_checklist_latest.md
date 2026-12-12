@@ -1,4 +1,4 @@
-# Anticipatory action plans - status 2026-12-11 11:17 UTC
+# Anticipatory action plans - status 2026-12-12 02:57 UTC
 
 | Plan | County | Stage | Since | River level / readiness / activation (m) | Alert | Missing or stale |
 |---|---|---|---|---|---|---|
