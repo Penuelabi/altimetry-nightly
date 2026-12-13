@@ -1,6 +1,6 @@
 # Unity - anticipatory action situation brief
 
-Prepared 2026-12-12 11:31 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-09; ECMWF run 2026-12-11 12 UTC.
+Prepared 2026-12-13 01:40 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-10; ECMWF run 2026-12-12 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -28,7 +28,7 @@ Prepared 2026-12-12 11:31 UTC for the Unity state TWG-AA. Rain and soil data to 
 |---|---|---|---|---|---|
 | AAP-FL-PANYIJIAR | Panyijiar | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 397.07// |
 | AAP-FL-LEER | Leer | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 400.49// |
-| AAP-FL-GUIT | Guit | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 394.54// |
+| AAP-FL-GUIT | Guit | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 393.94// |
 
 ### Actions due within 7 days
 | Plan | Action | Lead | Due | Status |
