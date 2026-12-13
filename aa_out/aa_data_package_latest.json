@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261213_0140",
+ "name": "south-sudan-hydroclimate-aa-20261213_0921",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261213_0140",
- "created": "2026-12-13T01:40:55Z",
+ "version": "20261213_0921",
+ "created": "2026-12-13T09:21:40Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -129,7 +129,7 @@
      {
       "check": "alert_level categories",
       "status": "pass",
-      "detail": "green, orange, yellow"
+      "detail": "green, orange, red, yellow"
      },
      {
       "check": "data_end_date freshness",
@@ -149,8 +149,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 178445,
-   "hash": "sha256:72610c50de8ab481dc3f382c729f871ad7b1567a2eb82bc9cabb02843f84b14d",
+   "bytes": 178280,
+   "hash": "sha256:26bacecee71fcaf99f043b7f9c6777d42823687509382d17dfc28452ebf9cfb8",
    "rows": 79,
    "schema": {
     "fields": [
@@ -654,11 +654,11 @@
      },
      {
       "name": "news_flood_report",
-      "type": "number"
+      "type": "string"
      },
      {
       "name": "news_drought_report",
-      "type": "number"
+      "type": "string"
      }
     ],
     "primaryKey": "county"
@@ -927,8 +927,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 11046,
-   "hash": "sha256:adf757c744426db7d9be3a33e87aa1d218cc4d54c67abb1c4f328764c4961666",
+   "bytes": 11048,
+   "hash": "sha256:9319c5c1b495384f7a37cc4f4c6ecae7a38de9602978eb027f875c98ec6b7c0f",
    "rows": 79,
    "schema": {
     "fields": [
@@ -1497,8 +1497,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1628,
-   "hash": "sha256:d7b0759bb51a1a75fb9d3e1f26f30c61aaec35b10047dafb0c06f9661b68c137",
+   "bytes": 1634,
+   "hash": "sha256:2fcce5ced6e459208633b3b1a6de1500d6716ead9a34e0657d1866a775878623",
    "rows": 6,
    "schema": {
     "fields": [

@@ -1,11 +1,11 @@
 # Jonglei - anticipatory action situation brief
 
-Prepared 2026-12-13 01:40 UTC for the Jonglei state TWG-AA. Rain and soil data to 2026-12-10; ECMWF run 2026-12-12 00 UTC.
+Prepared 2026-12-13 09:21 UTC for the Jonglei state TWG-AA. Rain and soil data to 2026-12-10; ECMWF run 2026-12-12 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
 ## Summary
-- Counties by alert level: red 0, orange 9, yellow 2, green 0.
+- Counties by alert level: red 1, orange 8, yellow 2, green 0.
 - Validated plans in readiness: 0; activated: 0.
 - Draft plans whose rules are met: 3 (for review, not activations).
 - River gauges at a proposed trigger level: 5 counties (0 at activation level).
@@ -13,13 +13,13 @@ Prepared 2026-12-13 01:40 UTC for the Jonglei state TWG-AA. Rain and soil data t
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
 |---|---|---|---|---|---|---|
+| Nyirol | Jonglei | **RED** | drought / dry spell | 0 | 0% | 814 |
 | Akobo | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,673 |
 | Bor South | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 7,498 |
 | Canal/Pigi | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 2,399 |
 | Duk | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 5,015 |
-| Nyirol | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 814 |
 | Pibor | Jonglei | **ORANGE** | drought / dry spell | 3 | 0% | 1,354 |
-| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 498 |
+| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 498 |
 | Twic East | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 6,132 |
 | Uror | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,768 |
 | Ayod | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 7,356 |

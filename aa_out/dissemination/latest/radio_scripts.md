@@ -1,6 +1,10 @@
-# Radio scripts - 2026-12-13 01:40 UTC
+# Radio scripts - 2026-12-13 09:21 UTC
 
 > Drafts for SSMS / MHADM validation before broadcast. Read slowly; repeat the key action twice.
+
+## Nyirol (Jonglei) - English
+
+Good day, listeners in Nyirol. This is a red dry-spell message for Nyirol, Jonglei. About 0 millimetres of rain are expected this week and there is a 100% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Abyei Region (Abyei Region) - English
 
@@ -8,35 +12,39 @@ Good day, listeners in Abyei Region. This is a orange dry-spell message for Abye
 
 ## Juba (Central Equatoria) - English
 
-Good day, listeners in Juba. This is a orange dry-spell message for Juba, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 92% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Juba. This is a orange dry-spell message for Juba, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 76% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Kajo-keji (Central Equatoria) - English
 
-Good day, listeners in Kajo-keji. This is a orange dry-spell message for Kajo-keji, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 78% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Kajo-keji. This is a orange dry-spell message for Kajo-keji, Central Equatoria. About 2 millimetres of rain are expected this week and there is a 66% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Lainya (Central Equatoria) - English
 
-Good day, listeners in Lainya. This is a orange dry-spell message for Lainya, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 82% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Lainya. This is a orange dry-spell message for Lainya, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 94% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Morobo (Central Equatoria) - English
 
-Good day, listeners in Morobo. This is a orange dry-spell message for Morobo, Central Equatoria. About 2 millimetres of rain are expected this week and there is a 54% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Morobo. This is a orange dry-spell message for Morobo, Central Equatoria. About 2 millimetres of rain are expected this week. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Terekeka (Central Equatoria) - English
 
-Good day, listeners in Terekeka. This is a orange dry-spell message for Terekeka, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 96% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Terekeka. This is a orange dry-spell message for Terekeka, Central Equatoria. About 0 millimetres of rain are expected this week and there is a 82% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Yei (Central Equatoria) - English
 
-Good day, listeners in Yei. This is a orange dry-spell message for Yei, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 82% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Yei. This is a orange dry-spell message for Yei, Central Equatoria. About 1 millimetres of rain are expected this week and there is a 92% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
-## Lafon (Eastern Equatoria) - English
+## Budi (Eastern Equatoria) - English
 
-Good day, listeners in Lafon. This is a orange dry-spell message for Lafon, Eastern Equatoria. About 2 millimetres of rain are expected this week and there is a 72% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Budi. This is a orange dry-spell message for Budi, Eastern Equatoria. About 6 millimetres of rain are expected this week. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+
+## Ikotos (Eastern Equatoria) - English
+
+Good day, listeners in Ikotos. This is a orange dry-spell message for Ikotos, Eastern Equatoria. About 7 millimetres of rain are expected this week. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Magwi (Eastern Equatoria) - English
 
-Good day, listeners in Magwi. This is a orange dry-spell message for Magwi, Eastern Equatoria. About 2 millimetres of rain are expected this week and there is a 60% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Magwi. This is a orange dry-spell message for Magwi, Eastern Equatoria. About 3 millimetres of rain are expected this week and there is a 50% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Akobo (Jonglei) - English
 
@@ -44,7 +52,7 @@ Good day, listeners in Akobo. This is a orange dry-spell message for Akobo, Jong
 
 ## Bor South (Jonglei) - English
 
-Good day, listeners in Bor South. This is a orange dry-spell message for Bor South, Jonglei. About 0 millimetres of rain are expected this week and there is a 100% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Bor South. This is a orange dry-spell message for Bor South, Jonglei. About 0 millimetres of rain are expected this week and there is a 92% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Canal/Pigi (Jonglei) - English
 
@@ -54,17 +62,13 @@ Good day, listeners in Canal/Pigi. This is a orange dry-spell message for Canal/
 
 Good day, listeners in Duk. This is a orange dry-spell message for Duk, Jonglei. About 0 millimetres of rain are expected this week and there is a 100% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
-## Nyirol (Jonglei) - English
-
-Good day, listeners in Nyirol. This is a orange dry-spell message for Nyirol, Jonglei. About 0 millimetres of rain are expected this week and there is a 100% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
-
 ## Pibor (Jonglei) - English
 
-Good day, listeners in Pibor. This is a orange dry-spell message for Pibor, Jonglei. About 3 millimetres of rain are expected this week and there is a 90% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Pibor. This is a orange dry-spell message for Pibor, Jonglei. About 3 millimetres of rain are expected this week and there is a 60% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Pochalla (Jonglei) - English
 
-Good day, listeners in Pochalla. This is a orange dry-spell message for Pochalla, Jonglei. About 1 millimetres of rain are expected this week and there is a 98% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Pochalla. This is a orange dry-spell message for Pochalla, Jonglei. About 0 millimetres of rain are expected this week and there is a 98% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Twic East (Jonglei) - English
 
@@ -76,7 +80,7 @@ Good day, listeners in Uror. This is a orange dry-spell message for Uror, Jongle
 
 ## Awerial (Lakes) - English
 
-Good day, listeners in Awerial. This is a orange dry-spell message for Awerial, Lakes. About 0 millimetres of rain are expected this week and there is a 100% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Awerial. This is a orange dry-spell message for Awerial, Lakes. About 0 millimetres of rain are expected this week and there is a 86% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Cueibet (Lakes) - English
 
@@ -88,7 +92,7 @@ Good day, listeners in Rumbek Centre. This is a orange dry-spell message for Rum
 
 ## Rumbek East (Lakes) - English
 
-Good day, listeners in Rumbek East. This is a orange dry-spell message for Rumbek East, Lakes. About 0 millimetres of rain are expected this week and there is a 100% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Rumbek East. This is a orange dry-spell message for Rumbek East, Lakes. About 0 millimetres of rain are expected this week and there is a 98% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Rumbek North (Lakes) - English
 
@@ -220,11 +224,11 @@ Good day, listeners in Ezo. This is a orange dry-spell message for Ezo, Western 
 
 ## Maridi (Western Equatoria) - English
 
-Good day, listeners in Maridi. This is a orange dry-spell message for Maridi, Western Equatoria. About 1 millimetres of rain are expected this week and there is a 92% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Maridi. This is a orange dry-spell message for Maridi, Western Equatoria. About 0 millimetres of rain are expected this week and there is a 98% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Mundri East (Western Equatoria) - English
 
-Good day, listeners in Mundri East. This is a orange dry-spell message for Mundri East, Western Equatoria. About 0 millimetres of rain are expected this week and there is a 98% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Mundri East. This is a orange dry-spell message for Mundri East, Western Equatoria. About 0 millimetres of rain are expected this week and there is a 90% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Mvolo (Western Equatoria) - English
 
@@ -244,15 +248,19 @@ Good day, listeners in Yambio. This is a orange dry-spell message for Yambio, We
 
 ## Kapoeta North (Eastern Equatoria) - English
 
-Good day, listeners in Kapoeta North. This is a yellow dry-spell message for Kapoeta North, Eastern Equatoria. About 3 millimetres of rain are expected this week. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Kapoeta North. This is a yellow flood message for Kapoeta North, Eastern Equatoria. About 7 millimetres of rain are expected this week. Over the coming days, please: move children, the elderly and people with disabilities to high ground first; keep food, seed and important papers high and dry; move animals early and keep boats ready; and use safe water to avoid cholera. Listen again tomorrow at the same time and follow your chief and local authorities. Message prepared by SS Climate Monitor (advisory).
 
 ## Kapoeta South (Eastern Equatoria) - English
 
-Good day, listeners in Kapoeta South. This is a yellow flood message for Kapoeta South, Eastern Equatoria. About 6 millimetres of rain are expected this week. Over the coming days, please: move children, the elderly and people with disabilities to high ground first; keep food, seed and important papers high and dry; move animals early and keep boats ready; and use safe water to avoid cholera. Listen again tomorrow at the same time and follow your chief and local authorities. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Kapoeta South. This is a yellow flood message for Kapoeta South, Eastern Equatoria. About 7 millimetres of rain are expected this week. Over the coming days, please: move children, the elderly and people with disabilities to high ground first; keep food, seed and important papers high and dry; move animals early and keep boats ready; and use safe water to avoid cholera. Listen again tomorrow at the same time and follow your chief and local authorities. Message prepared by SS Climate Monitor (advisory).
+
+## Lafon (Eastern Equatoria) - English
+
+Good day, listeners in Lafon. This is a yellow dry-spell message for Lafon, Eastern Equatoria. About 4 millimetres of rain are expected this week. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Torit (Eastern Equatoria) - English
 
-Good day, listeners in Torit. This is a yellow dry-spell message for Torit, Eastern Equatoria. About 2 millimetres of rain are expected this week and there is a 60% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Torit. This is a yellow dry-spell message for Torit, Eastern Equatoria. About 3 millimetres of rain are expected this week. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Ayod (Jonglei) - English
 
@@ -296,7 +304,7 @@ Good day, listeners in Panyikang. This is a yellow dry-spell message for Panyika
 
 ## Ibba (Western Equatoria) - English
 
-Good day, listeners in Ibba. This is a yellow dry-spell message for Ibba, Western Equatoria. About 1 millimetres of rain are expected this week and there is a 98% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
+Good day, listeners in Ibba. This is a yellow dry-spell message for Ibba, Western Equatoria. About 0 millimetres of rain are expected this week and there is a 96% chance of a week without rain. Over the coming days, please: save water and protect water points; plan grazing moves early and peacefully; delay new planting until rain returns; and check on the elderly and the sick in the heat. Listen again tomorrow. Message prepared by SS Climate Monitor (advisory).
 
 ## Mundri West (Western Equatoria) - English
 
