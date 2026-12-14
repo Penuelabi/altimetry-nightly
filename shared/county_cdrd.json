@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 20:24 UTC",
+ "generated": "2026-12-14 23:23 UTC",
  "n": 79,
  "counties": [
   {
@@ -1359,7 +1359,7 @@
      "km": 0.0,
      "seasonal_pctile": 54.5455,
      "flood_status": "Above 2-yr level",
-     "last_date": "2026-11-12"
+     "last_date": "2026-12-09"
     }
    ],
    "now": [
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 130 d ago)",
+     "flood_status": "Stale (last pass 131 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2313,7 +2313,7 @@
      "km": 0.5,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-30"
+     "last_date": "2026-12-10"
     }
    ],
    "now": [],
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 70 d ago)",
+     "flood_status": "Stale (last pass 71 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 327 d ago)",
+     "flood_status": "Stale (last pass 328 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 327 d ago)",
+     "flood_status": "Stale (last pass 328 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4084,9 +4084,9 @@
      "relation": "upstream",
      "confidence": "high",
      "km": 17.2,
-     "seasonal_pctile": 3.4483,
+     "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-30"
+     "last_date": "2026-12-10"
     }
    ],
    "now": [
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 71 d ago)",
+     "flood_status": "Stale (last pass 72 d ago)",
      "last_date": "2026-10-02"
     }
    ],
