@@ -1,6 +1,6 @@
 # Warrap - anticipatory action situation brief
 
-Prepared 2026-12-14 09:49 UTC for the Warrap state TWG-AA. Rain and soil data to 2026-12-11; ECMWF run 2026-12-13 12 UTC.
+Prepared 2026-12-15 07:13 UTC for the Warrap state TWG-AA. Rain and soil data to 2026-12-12; ECMWF run 2026-12-14 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
