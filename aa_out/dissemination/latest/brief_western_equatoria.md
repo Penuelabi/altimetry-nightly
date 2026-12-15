@@ -1,6 +1,6 @@
 # Western Equatoria - anticipatory action situation brief
 
-Prepared 2026-12-15 07:13 UTC for the Western Equatoria state TWG-AA. Rain and soil data to 2026-12-12; ECMWF run 2026-12-14 00 UTC.
+Prepared 2026-12-15 15:41 UTC for the Western Equatoria state TWG-AA. Rain and soil data to 2026-12-12; ECMWF run 2026-12-14 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -16,7 +16,7 @@ Prepared 2026-12-15 07:13 UTC for the Western Equatoria state TWG-AA. Rain and s
 | Maridi | Western Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 4 |
 | Mundri East | Western Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 59 |
 | Mvolo | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 135 |
-| Nzara | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 12 |
+| Nzara | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 12 |
 | Tambura | Western Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 50 |
 | Yambio | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 15 |
 | Ibba | Western Equatoria | **YELLOW** | drought / dry spell | 3 | 0% | 0 |
