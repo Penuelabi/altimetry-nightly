@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261215_1541",
+ "name": "south-sudan-hydroclimate-aa-20261216_0444",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261215_1541",
- "created": "2026-12-15T15:41:29Z",
+ "version": "20261216_0444",
+ "created": "2026-12-16T04:44:44Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -134,7 +134,7 @@
      {
       "check": "data_end_date freshness",
       "status": "pass",
-      "detail": "latest 2026-12-12 (3 days old, limit 7)"
+      "detail": "latest 2026-12-13 (3 days old, limit 7)"
      },
      {
       "check": "county coverage",
@@ -149,8 +149,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 178734,
-   "hash": "sha256:199898622d9c86732da49766ba42086ffbce400fd559c7d114cf37b5f7cb921a",
+   "bytes": 178625,
+   "hash": "sha256:18752a1fc6a882e91b1dc688b18ddeb3fde3c84a1898009104e1fba9836e0de3",
    "rows": 79,
    "schema": {
     "fields": [
@@ -513,10 +513,6 @@
       "type": "string"
      },
      {
-      "name": "p_wet_1214",
-      "type": "number"
-     },
-     {
       "name": "p_wet_1215",
       "type": "number"
      },
@@ -570,6 +566,10 @@
      },
      {
       "name": "p_wet_1228",
+      "type": "number"
+     },
+     {
+      "name": "p_wet_1229",
       "type": "number"
      },
      {
@@ -699,7 +699,7 @@
      {
       "check": "updated_utc freshness",
       "status": "pass",
-      "detail": "latest 2026-12-14 (1 days old, limit 3)"
+      "detail": "latest 2026-12-15 (1 days old, limit 3)"
      }
     ]
    },
@@ -709,8 +709,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 129033,
-   "hash": "sha256:3edb1ec736d782f8b90a0ac39d8d2ea79b6cde4b556c5b56ddf36c71d94e58f1",
+   "bytes": 120115,
+   "hash": "sha256:4ae041914432ea39ca2133c48c85b2246ed003ed7bd4bd2c7e55c3e15dfa075b",
    "rows": 364,
    "schema": {
     "fields": [
@@ -927,8 +927,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 11042,
-   "hash": "sha256:4111bcebff74de1b406c5996db75762224ee329f5dfa08cefe75aa2dd61a238b",
+   "bytes": 11044,
+   "hash": "sha256:78b3f46159af3ff623838a2da7045437ee2e3696ec5efe201114623e9d6c18d3",
    "rows": 79,
    "schema": {
     "fields": [
@@ -1497,8 +1497,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1629,
-   "hash": "sha256:8873c128800ba8d6b58783532b433830c6fafacad1832bc6afe7ad2998b3b810",
+   "bytes": 1632,
+   "hash": "sha256:cc241330f2224dfe02f62a9a624678d3cebd3eef6c048e4e8c8ff7ab439c2996",
    "rows": 6,
    "schema": {
     "fields": [

@@ -1,11 +1,11 @@
-# Anticipatory action plans - status 2026-12-15 15:41 UTC
+# Anticipatory action plans - status 2026-12-16 04:44 UTC
 
 | Plan | County | Stage | Since | River level / readiness / activation (m) | Alert | Missing or stale |
 |---|---|---|---|---|---|---|
 | AAP-FL-PANYIJIAR | Panyijiar | **activated** | 2026-10-07 10:25 | 397.07// | yellow |  |
 | AAP-FL-FANGAK | Fangak | **activated** | 2026-10-07 10:25 | 393.09// | yellow |  |
-| AAP-FL-LEER | Leer | **activated** | 2026-10-09 14:03 | 400.49// | yellow |  |
-| AAP-FL-AYOD | Ayod | **activated** | 2026-10-09 14:03 | 399.16// | yellow |  |
+| AAP-FL-LEER | Leer | **activated** | 2026-10-09 14:03 | 400.46// | yellow |  |
+| AAP-FL-AYOD | Ayod | **activated** | 2026-10-09 14:03 | 399.14// | yellow |  |
 | AAP-FL-TWICEAST | Twic East | **activated** | 2026-10-09 14:03 | 409.99// | orange |  |
 | AAP-FL-GUIT | Guit | **activated** | 2026-10-07 10:25 | 393.94// | yellow |  |
 
