@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 01:34 UTC",
+ "generated": "2026-12-16 16:19 UTC",
  "n": 79,
  "counties": [
   {
@@ -198,9 +198,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 16.3934,
+     "seasonal_pctile": 18.0328,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-02"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [
@@ -213,7 +213,7 @@
    "vci_crop": null,
    "flood_freq": 0.247,
    "flood_type": "N",
-   "flood_type_note": "gauge at 16th percentile of its season, 30-day rain 11% of normal"
+   "flood_type_note": "gauge at 18th percentile of its season, 30-day rain 11% of normal"
   },
   {
    "county": "Ayod",
@@ -273,9 +273,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 90.8333,
+     "seasonal_pctile": 83.8983,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-02"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [],
@@ -286,7 +286,7 @@
    "vci_crop": null,
    "flood_freq": 0.236,
    "flood_type": "F",
-   "flood_type_note": "gauge at 91th percentile of its season, 30-day rain 11% of normal"
+   "flood_type_note": "gauge at 84th percentile of its season, 30-day rain 11% of normal"
   },
   {
    "county": "Twic East",
@@ -627,9 +627,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.1,
-     "seasonal_pctile": 37.7049,
+     "seasonal_pctile": 83.6066,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-02"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [],
@@ -639,8 +639,8 @@
    "vci": 36,
    "vci_crop": null,
    "flood_freq": 0.145,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 38th percentile of its season, 30-day rain 26% of normal"
+   "flood_type": "F",
+   "flood_type_note": "gauge at 84th percentile of its season, 30-day rain 26% of normal"
   },
   {
    "county": "Canal/Pigi",
@@ -904,7 +904,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-03"
+     "last_date": "2026-12-13"
     }
    ],
    "now": [
@@ -1580,7 +1580,7 @@
      "km": 0.0,
      "seasonal_pctile": 9.0909,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-14"
+     "last_date": "2026-12-11"
     }
    ],
    "now": [],
@@ -1640,9 +1640,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 12.5,
+     "seasonal_pctile": 6.25,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-15"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [],
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 132 d ago)",
+     "flood_status": "Stale (last pass 133 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 72 d ago)",
+     "flood_status": "Stale (last pass 73 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2651,7 +2651,7 @@
      "km": 127.0,
      "seasonal_pctile": 9.0909,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-14"
+     "last_date": "2026-12-11"
     }
    ],
    "now": [],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 329 d ago)",
+     "flood_status": "Stale (last pass 330 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -2854,7 +2854,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-22"
+     "last_date": "2026-12-13"
     }
    ],
    "now": [],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 329 d ago)",
+     "flood_status": "Stale (last pass 330 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3739,7 +3739,7 @@
      "km": 43.7,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-14"
+     "last_date": "2026-12-11"
     }
    ],
    "now": [
@@ -3809,7 +3809,7 @@
      "km": 150.9,
      "seasonal_pctile": 9.0909,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-14"
+     "last_date": "2026-12-11"
     }
    ],
    "now": [],
@@ -4019,9 +4019,9 @@
      "relation": "local",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 7.6923,
+     "seasonal_pctile": 46.1538,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-16"
+     "last_date": "2026-12-13"
     }
    ],
    "now": [
@@ -4039,7 +4039,7 @@
    "vci_crop": null,
    "flood_freq": 0.002,
    "flood_type": "N",
-   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 42% of normal"
+   "flood_type_note": "gauge at 46th percentile of its season, 30-day rain 42% of normal"
   },
   {
    "county": "Pariang",
@@ -4243,7 +4243,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-21"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [
@@ -4470,7 +4470,7 @@
      "km": 53.2,
      "seasonal_pctile": 33.3333,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-02"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [
@@ -4543,7 +4543,7 @@
      "km": 35.3,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-21"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 73 d ago)",
+     "flood_status": "Stale (last pass 74 d ago)",
      "last_date": "2026-10-02"
     }
    ],
@@ -4770,7 +4770,7 @@
      "km": 33.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-21"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [
@@ -5008,7 +5008,7 @@
      "km": 40.5,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-21"
+     "last_date": "2026-12-12"
     }
    ],
    "now": [
