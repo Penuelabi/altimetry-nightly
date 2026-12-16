@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 23:23 UTC",
+ "generated": "2026-12-16 01:34 UTC",
  "n": 79,
  "counties": [
   {
@@ -68,8 +68,8 @@
    "vci": 25,
    "vci_crop": null,
    "flood_freq": 0.181,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 13% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Fangak",
@@ -1124,8 +1124,8 @@
    "vci": 34,
    "vci_crop": 23,
    "flood_freq": 0.208,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 53th percentile of its season, 30-day rain 6% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Malakal",
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 131 d ago)",
+     "flood_status": "Stale (last pass 132 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -1782,8 +1782,8 @@
    "vci": 13,
    "vci_crop": null,
    "flood_freq": 0.094,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 6% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Uror",
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 71 d ago)",
+     "flood_status": "Stale (last pass 72 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 328 d ago)",
+     "flood_status": "Stale (last pass 329 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3015,8 +3015,8 @@
    "vci": 36,
    "vci_crop": 33,
    "flood_freq": 0.11,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 4% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Jur River",
@@ -3430,7 +3430,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-13"
+     "last_date": "2026-12-10"
     }
    ],
    "now": [
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 328 d ago)",
+     "flood_status": "Stale (last pass 329 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4180,8 +4180,8 @@
    "vci": 43,
    "vci_crop": 96,
    "flood_freq": 0.03,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 20% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Mundri East",
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 72 d ago)",
+     "flood_status": "Stale (last pass 73 d ago)",
      "last_date": "2026-10-02"
     }
    ],
