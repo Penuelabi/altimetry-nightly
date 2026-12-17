@@ -1,9 +1,9 @@
 {
  "profile": "tabular-data-package",
- "name": "south-sudan-hydroclimate-aa-20261216_1944",
+ "name": "south-sudan-hydroclimate-aa-20261217_0206",
  "title": "South Sudan hydro-climate and anticipatory action data package",
- "version": "20261216_1944",
- "created": "2026-12-16T19:44:18Z",
+ "version": "20261217_0206",
+ "created": "2026-12-17T02:06:45Z",
  "description": "County hydro-climate bulletin, altimetry flood thresholds, county-gauge links, county flood risk profile, proposed river triggers and anticipatory action plan status, checked and documented for the national early warning repository (SSRAA 2025-2030, Pillar 2, activity d). Decision support, not an official warning.",
  "publisher": "South Sudan Climate Monitor (hydro-climate platform)",
  "licenses": [
@@ -134,7 +134,7 @@
      {
       "check": "data_end_date freshness",
       "status": "pass",
-      "detail": "latest 2026-12-13 (3 days old, limit 7)"
+      "detail": "latest 2026-12-14 (3 days old, limit 7)"
      },
      {
       "check": "county coverage",
@@ -149,8 +149,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 178663,
-   "hash": "sha256:8f651e8f92e2c599c0d15a345e9e40cb7448383041cbb8153c64cce789f70b31",
+   "bytes": 178794,
+   "hash": "sha256:6c1e49d0632da243589aee6a0868ff567dcebd6131c1430b02b2aec76bab07fa",
    "rows": 79,
    "schema": {
     "fields": [
@@ -699,7 +699,7 @@
      {
       "check": "updated_utc freshness",
       "status": "pass",
-      "detail": "latest 2026-12-16 (0 days old, limit 3)"
+      "detail": "latest 2026-12-16 (1 days old, limit 3)"
      }
     ]
    },
@@ -928,7 +928,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 11047,
-   "hash": "sha256:2fb7c8d1d14d09695084e006a4e076a171159f98e37d3d591ecbae5f95187bd2",
+   "hash": "sha256:5ce1f9f903cbcde6c63dadae7a575436a26eaadb5d30cba26658e9d8903f0cd7",
    "rows": 79,
    "schema": {
     "fields": [
@@ -1497,8 +1497,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1632,
-   "hash": "sha256:7760d54a24f616969320e2c4e77cf36c789332f92cbb32d862cdfbaa0044335a",
+   "bytes": 1633,
+   "hash": "sha256:51020f6d2d25cf1cbcf5db623d41d30de741e702e816a2897a1831c97dfacf75",
    "rows": 6,
    "schema": {
     "fields": [
