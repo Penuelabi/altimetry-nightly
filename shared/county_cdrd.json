@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 11:40 UTC",
+ "generated": "2026-12-19 11:00 UTC",
  "n": 79,
  "counties": [
   {
@@ -1447,8 +1447,8 @@
    "vci": 21,
    "vci_crop": null,
    "flood_freq": 0.042,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 60% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Luakpiny/Nasir",
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 135 d ago)",
+     "flood_status": "Stale (last pass 136 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -1896,9 +1896,9 @@
      "relation": "upstream",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 37.5,
+     "seasonal_pctile": 14.2857,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-24"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -2375,7 +2375,7 @@
      "km": 0.1,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-05"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 75 d ago)",
+     "flood_status": "Stale (last pass 76 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 332 d ago)",
+     "flood_status": "Stale (last pass 333 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 332 d ago)",
+     "flood_status": "Stale (last pass 333 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 76 d ago)",
+     "flood_status": "Stale (last pass 77 d ago)",
      "last_date": "2026-10-02"
     }
    ],
