@@ -1,6 +1,6 @@
 # Lakes - anticipatory action situation brief
 
-Prepared 2026-12-18 16:09 UTC for the Lakes state TWG-AA. Rain and soil data to 2026-12-15; ECMWF run 2026-12-18 00 UTC.
+Prepared 2026-12-19 01:04 UTC for the Lakes state TWG-AA. Rain and soil data to 2026-12-16; ECMWF run 2026-12-18 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -15,11 +15,11 @@ Prepared 2026-12-18 16:09 UTC for the Lakes state TWG-AA. Rain and soil data to 
 | Awerial | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 5,340 |
 | Cueibet | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 531 |
 | Rumbek Centre | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 1,661 |
-| Rumbek East | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 3,596 |
+| Rumbek East | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 3,596 |
 | Rumbek North | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 6 |
-| Wulu | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 108 |
+| Wulu | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 108 |
 | Yirol East | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 3,725 |
-| Yirol West | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 2,910 |
+| Yirol West | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 2,910 |
 
 ## Decisions for the group
 - Agree the warning for the 8 counties with an alert and the channels (radio hubs, chiefs, SMS).
