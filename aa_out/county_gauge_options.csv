@@ -6,29 +6,29 @@ Aweil Centre,Northern Bahr el Ghazal,Chel km 4862,hydroweb:101700,0.0,9.0,Chel k
 Aweil East,Northern Bahr el Ghazal,Lol km 4620,hydroweb:203695,0.0,23.0,Lol km 4696,hydroweb:200088,0.0,16.0,False,medium,OK (gauge on the county),medium,False,False
 Aweil North,Northern Bahr el Ghazal,Lol km 4838,hydroweb:7906,0.0,7.0,Lol km 4729,hydroweb:111156,0.0,10.0,False,medium,OK (gauge on the county),medium,False,False
 Aweil South,Northern Bahr el Ghazal,Bahr km 4651,hydroweb:7813,0.0,30.0,Lol km 4620,hydroweb:203695,6.6,23.0,False,high,OK (gauge on the county),high,False,False
-Aweil West,Northern Bahr el Ghazal,"Wadi Boro, River",dahiti:23343,0.0,53.0,Lol km 4833,hydroweb:113744,0.0,12.0,False,high,REVIEW DATA AGE,medium,True,False
-Awerial,Lakes,Nile km 4919,hydroweb:112358,0.0,6.0,White Nile km 4725,hydroweb:7894,0.0,29.0,False,high,OK (gauge on the county),high,False,False
+Aweil West,Northern Bahr el Ghazal,"Wadi Boro, River",dahiti:23343,0.0,53.0,Lol km 4833,hydroweb:113744,0.0,2.0,False,high,REVIEW DATA AGE,medium,True,False
+Awerial,Lakes,Nile km 4919,hydroweb:112358,0.0,6.0,Nile km 4725,hydroweb:105858,0.0,4.0,False,high,OK (gauge on the county),high,False,False
 Ayod,Jonglei,White Nile km 4336,hydroweb:7874,0.0,7.0,White Nile km 4436,hydroweb:7876,0.1,7.0,False,medium,OK (gauge on the county),medium,False,False
 Baliet,Upper Nile,"Sobat, River",dahiti:18743,0.0,46.0,Sobat km 4133,hydroweb:7814,0.0,6.0,False,high,REVIEW DATA AGE,medium,True,False
-Bor South,Jonglei,White Nile km 4681,hydroweb:7889,0.0,31.0,White Nile km 4677,hydroweb:7960,0.0,6.0,False,medium,REVIEW DATA AGE,low,True,False
-Budi,Eastern Equatoria,Pager km 5350,hydroweb:102552,88.0,31.0,Pager km 5355,hydroweb:106718,86.2,27.0,False,medium,REVIEW DATA AGE,low,True,False
+Bor South,Jonglei,White Nile km 4681,hydroweb:7889,0.0,4.0,White Nile km 4677,hydroweb:7960,0.0,6.0,False,medium,OK (gauge on the county),medium,False,False
+Budi,Eastern Equatoria,Pager km 5350,hydroweb:102552,88.0,4.0,Pager km 5355,hydroweb:106718,86.2,27.0,False,medium,OK,medium,False,False
 Canal/Pigi,Jonglei,"White Nile, River",dahiti:12178,0.0,41.0,White Nile km 4029,hydroweb:7965,0.0,14.0,False,high,REVIEW DATA AGE,medium,True,False
 Cueibet,Lakes,Gulnam km 4631,hydroweb:110221,25.6,334.0,Gulnam km 4669,hydroweb:104259,48.8,22.0,False,high,REVIEW DATA AGE,medium,True,False
 Duk,Jonglei,White Nile km 4500,hydroweb:7877,0.1,7.0,White Nile km 4515,hydroweb:7878,0.4,7.0,False,medium,OK (gauge on the county),medium,False,False
 Ezo,Western Equatoria,Jur km 4964,hydroweb:108192,0.3,20.0,Jur km 4973,hydroweb:108191,1.7,20.0,False,high,OK (gauge on the county),high,False,False
-Fangak,Jonglei,Bahr El Zeraf km 4110,hydroweb:105860,0.0,31.0,White Nile km 4084,hydroweb:7971,0.0,20.0,False,medium,REVIEW DATA AGE,low,True,False
+Fangak,Jonglei,Bahr El Zeraf km 4110,hydroweb:105860,0.0,4.0,White Nile km 4084,hydroweb:7971,0.0,20.0,False,medium,OK (gauge on the county),medium,False,False
 Fashoda,Upper Nile,White Nile km 3905,hydroweb:7969,0.0,10.0,"White Nile, River",dahiti:14196,1.8,16.0,False,medium,OK (gauge on the county),medium,False,False
 Gogrial East,Warrap,Nahr Al Jur km 4456,hydroweb:203777,0.0,6.0,Jur km 4421,hydroweb:103099,0.0,28.0,False,medium,OK (gauge on the county),medium,False,False
 Gogrial West,Warrap,Lol km 4620,hydroweb:203695,2.5,23.0,Nahr Al Jur km 4456,hydroweb:203777,14.7,6.0,False,high,OK (gauge on the county),high,False,False
 Guit,Unity,White Nile km 4218,hydroweb:7900,0.0,10.0,Bhar El Gazal km 4206,hydroweb:7828,0.0,8.0,False,medium,OK (gauge on the county),medium,False,False
 Ibba,Western Equatoria,Ibba km 4410,hydroweb:111296,70.0,29.0,Jur km 4973,hydroweb:108191,100.8,20.0,False,high,OK,high,False,False
-Ikotos,Eastern Equatoria,Pager km 5350,hydroweb:102552,65.9,31.0,Pager km 5355,hydroweb:106718,60.9,27.0,False,medium,REVIEW DATA AGE,low,True,False
+Ikotos,Eastern Equatoria,Pager km 5350,hydroweb:102552,65.9,4.0,Pager km 5355,hydroweb:106718,60.9,27.0,False,medium,OK,medium,False,False
 Juba,Central Equatoria,Nile km 5018,hydroweb:203765,0.0,18.0,White Nile km 4909,hydroweb:7968,0.0,12.0,False,high,OK (gauge on the county),high,False,False
 Jur River,Western Bahr el Ghazal,Jur km 4780,hydroweb:102830,0.0,30.0,Nahr Al Jur km 4656,hydroweb:203696,0.0,23.0,False,high,OK (gauge on the county),high,False,False
 Kajo-keji,Central Equatoria,Nile km 5018,hydroweb:203765,0.3,18.0,Albert Nile km 5129,hydroweb:7803,22.3,25.0,False,medium,OK (gauge on the county),medium,False,False
 Kapoeta East,Eastern Equatoria,Pibor km 4625,hydroweb:101872,150.9,8.0,Lotilla km 4712,hydroweb:7909,129.6,8.0,False,high,REVIEW LINK,medium,True,True
 Kapoeta North,Eastern Equatoria,Pibor km 4625,hydroweb:101872,127.0,8.0,Lotilla km 4712,hydroweb:7909,99.8,8.0,False,high,REVIEW LINK,medium,True,True
-Kapoeta South,Eastern Equatoria,Pager km 5355,hydroweb:106718,133.7,27.0,Pager Trib01 km 5350,hydroweb:106717,166.0,27.0,False,indicative,REVIEW LINK,low,True,True
+Kapoeta South,Eastern Equatoria,Pager km 5355,hydroweb:106718,133.7,27.0,Pager km 5350,hydroweb:102552,136.0,4.0,False,indicative,REVIEW LINK,low,True,True
 Koch,Unity,Bhr Lgzl Trib 03 km 4333,hydroweb:111298,0.5,9.0,White Nile km 4218,hydroweb:7900,1.0,10.0,False,high,OK (gauge on the county),high,False,False
 Lafon,Eastern Equatoria,Nile km 4826,hydroweb:201328,32.9,18.0,White Nile km 4826,hydroweb:7966,32.9,12.0,False,medium,OK,medium,False,False
 Lainya,Central Equatoria,Yei km 4848,hydroweb:203361,33.0,7.0,Nile km 5018,hydroweb:203765,43.4,18.0,False,high,OK,high,False,False
@@ -67,7 +67,7 @@ Terekeka,Central Equatoria,"White Nile, River",dahiti:15556,0.0,58.0,White Nile 
 Tonj East,Warrap,Bahr Al Arab Trib 02 km 4435,hydroweb:104261,9.2,22.0,Bahr Al Arab Trib 02 km 4426,hydroweb:103843,9.8,24.0,False,high,OK (gauge on the county),high,False,False
 Tonj North,Warrap,"Unknown, River",dahiti:2687,0.0,39.0,Bahr Al Arab Trib 02 km 4426,hydroweb:103843,0.0,24.0,False,high,REVIEW DATA AGE,medium,True,False
 Tonj South,Warrap,"Unknown, River",dahiti:2686,30.2,39.0,Ibba km 4410,hydroweb:111296,30.2,29.0,False,high,REVIEW DATA AGE,medium,True,False
-Torit,Eastern Equatoria,White Nile km 4934,hydroweb:7853,53.2,7.0,Bahr Al Jabal km 4916,hydroweb:101187,57.7,12.0,False,medium,OK,medium,False,False
+Torit,Eastern Equatoria,White Nile km 4934,hydroweb:7853,53.2,7.0,Achwa km 5095,hydroweb:105857,56.4,4.0,False,medium,OK,medium,False,False
 Twic,Warrap,Lol Trib01 km 4417,hydroweb:103547,0.0,26.0,Lol km 4471,hydroweb:7824,0.0,26.0,False,high,OK (gauge on the county),high,False,False
 Twic East,Jonglei,"White Nile, River",dahiti:17749,0.0,60.0,"White Nile, River",dahiti:17752,0.0,16.0,False,medium,REVIEW DATA AGE,low,True,False
 Ulang,Upper Nile,Sobat Trib 01 km 4390,hydroweb:113241,0.1,4.0,Sobat km 4264,hydroweb:201706,0.0,4.0,False,high,OK (gauge on the county),high,False,False
@@ -76,5 +76,5 @@ Wau,Western Bahr el Ghazal,Jur km 4808,hydroweb:111154,0.0,10.0,Busseri km 4772,
 Wulu,Lakes,"Unknown, River",dahiti:2686,7.0,39.0,Ibba km 4410,hydroweb:111296,7.0,29.0,False,high,REVIEW DATA AGE,medium,True,False
 Yambio,Western Equatoria,Ibba km 4410,hydroweb:111296,21.3,29.0,Jur km 4973,hydroweb:108191,60.3,20.0,False,medium,OK,medium,False,False
 Yei,Central Equatoria,Yei km 4848,hydroweb:203361,35.3,7.0,Yei km 4779,hydroweb:105342,70.2,6.0,False,high,OK,high,False,False
-Yirol East,Lakes,White Nile km 4716,hydroweb:7890,21.3,31.0,Lnyl L Byd km 4552,hydroweb:203360,0.0,7.0,False,high,REVIEW DATA AGE,medium,True,False
+Yirol East,Lakes,White Nile km 4716,hydroweb:7890,21.3,4.0,Lnyl L Byd km 4552,hydroweb:203360,0.0,7.0,False,high,OK,high,False,False
 Yirol West,Lakes,Yei km 4546,hydroweb:104992,43.7,8.0,Gulnam km 4669,hydroweb:104259,33.2,22.0,False,high,OK,high,False,False
