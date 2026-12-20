@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 11:00 UTC",
+ "generated": "2026-12-20 11:08 UTC",
  "n": 79,
  "counties": [
   {
@@ -129,9 +129,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 43.75,
+     "seasonal_pctile": 29.4118,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-18"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -986,9 +986,9 @@
      "relation": "upstream",
      "confidence": "high",
      "km": 21.3,
-     "seasonal_pctile": 33.3333,
+     "seasonal_pctile": 23.5294,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-18"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -1001,7 +1001,7 @@
    "vci_crop": null,
    "flood_freq": 0.19,
    "flood_type": "N",
-   "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 68% of normal"
+   "flood_type_note": "gauge at 24th percentile of its season, 30-day rain 68% of normal"
   },
   {
    "county": "Aweil East",
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 136 d ago)",
+     "flood_status": "Stale (last pass 137 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2175,9 +2175,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 37.5,
+     "seasonal_pctile": 23.5294,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-18"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [],
@@ -2188,7 +2188,7 @@
    "vci_crop": null,
    "flood_freq": 0.098,
    "flood_type": "N",
-   "flood_type_note": "gauge at 38th percentile of its season, 30-day rain 60% of normal"
+   "flood_type_note": "gauge at 24th percentile of its season, 30-day rain 60% of normal"
   },
   {
    "county": "Maban",
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 76 d ago)",
+     "flood_status": "Stale (last pass 77 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 333 d ago)",
+     "flood_status": "Stale (last pass 334 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 333 d ago)",
+     "flood_status": "Stale (last pass 334 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 77 d ago)",
+     "flood_status": "Stale (last pass 78 d ago)",
      "last_date": "2026-10-02"
     }
    ],
@@ -4695,9 +4695,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 65.9,
-     "seasonal_pctile": 7.1429,
+     "seasonal_pctile": 92.8571,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-18"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -4712,8 +4712,8 @@
    "vci": 83,
    "vci_crop": 77,
    "flood_freq": 0.0,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 94% of normal"
+   "flood_type": "F",
+   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 94% of normal"
   },
   {
    "county": "Lainya",
@@ -4848,9 +4848,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 88.0,
-     "seasonal_pctile": 7.1429,
+     "seasonal_pctile": 92.8571,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-18"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -4865,8 +4865,8 @@
    "vci": 76,
    "vci_crop": 72,
    "flood_freq": 0.001,
-   "flood_type": "P",
-   "flood_type_note": "gauge at 7th percentile of its season, 30-day rain 139% of normal"
+   "flood_type": "B",
+   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 139% of normal"
   },
   {
    "county": "Ibba",
