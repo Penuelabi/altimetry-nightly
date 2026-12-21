@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 11:08 UTC",
+ "generated": "2026-12-21 13:32 UTC",
  "n": 79,
  "counties": [
   {
@@ -347,7 +347,7 @@
      "confidence": "medium",
      "km": 0.0,
      "seasonal_pctile": 75.0,
-     "flood_status": "Near 2-yr level (within error)",
+     "flood_status": "Stale (last pass 61 d ago)",
      "last_date": "2026-10-20"
     }
    ],
@@ -695,9 +695,9 @@
      "relation": "upstream",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 66.6667,
-     "flood_status": "Above 2-yr level",
-     "last_date": "2026-11-08"
+     "seasonal_pctile": 52.6316,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-12-05"
     }
    ],
    "now": [],
@@ -762,9 +762,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 40.0,
-     "flood_status": "Below 2-yr level",
-     "last_date": "2026-10-22"
+     "seasonal_pctile": 70.5882,
+     "flood_status": "Above 2-yr level",
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -831,7 +831,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-19"
+     "last_date": "2026-12-16"
     }
    ],
    "now": [],
@@ -1052,7 +1052,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-26"
+     "last_date": "2026-12-17"
     }
    ],
    "now": [],
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 137 d ago)",
+     "flood_status": "Stale (last pass 138 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2435,7 +2435,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 93.75,
-     "flood_status": "Stale (last pass 77 d ago)",
+     "flood_status": "Stale (last pass 78 d ago)",
      "last_date": "2026-10-03"
     }
    ],
@@ -2497,9 +2497,9 @@
      "relation": "local",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 43.75,
+     "seasonal_pctile": 41.1765,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-20"
+     "last_date": "2026-12-17"
     }
    ],
    "now": [
@@ -2713,7 +2713,7 @@
      "km": 2.5,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-26"
+     "last_date": "2026-12-17"
     }
    ],
    "now": [],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 334 d ago)",
+     "flood_status": "Stale (last pass 335 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3083,7 +3083,7 @@
      "km": 0.0,
      "seasonal_pctile": 12.5,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-19"
+     "last_date": "2026-12-16"
     }
    ],
    "now": [],
@@ -3585,9 +3585,9 @@
      "relation": "audit-override",
      "confidence": "medium",
      "km": 0.0,
-     "seasonal_pctile": 25.0,
+     "seasonal_pctile": 77.7778,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-10-22"
+     "last_date": "2026-12-15"
     }
    ],
    "now": [
@@ -3603,8 +3603,8 @@
    "vci": 52,
    "vci_crop": null,
    "flood_freq": 0.038,
-   "flood_type": "",
-   "flood_type_note": "gauge or rain missing or stale"
+   "flood_type": "F",
+   "flood_type_note": "gauge at 78th percentile of its season, 30-day rain 44% of normal"
   },
   {
    "county": "Rumbek Centre",
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 334 d ago)",
+     "flood_status": "Stale (last pass 335 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 78 d ago)",
+     "flood_status": "Stale (last pass 79 d ago)",
      "last_date": "2026-10-02"
     }
    ],
