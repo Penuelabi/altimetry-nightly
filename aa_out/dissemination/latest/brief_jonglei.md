@@ -1,6 +1,6 @@
 # Jonglei - anticipatory action situation brief
 
-Prepared 2026-12-20 15:34 UTC for the Jonglei state TWG-AA. Rain and soil data to 2026-12-17; ECMWF run 2026-12-20 00 UTC.
+Prepared 2026-12-21 00:51 UTC for the Jonglei state TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-20 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -15,12 +15,12 @@ Prepared 2026-12-20 15:34 UTC for the Jonglei state TWG-AA. Rain and soil data t
 |---|---|---|---|---|---|---|
 | Nyirol | Jonglei | **RED** | drought / dry spell | 0 | 0% | 814 |
 | Akobo | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,673 |
-| Bor South | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 7,498 |
+| Bor South | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 7,498 |
 | Canal/Pigi | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 2,399 |
 | Duk | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 5,015 |
-| Pibor | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 1,354 |
-| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 498 |
-| Twic East | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 6,132 |
+| Pibor | Jonglei | **ORANGE** | drought / dry spell | 3 | 0% | 1,354 |
+| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 4 | 0% | 498 |
+| Twic East | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 6,132 |
 | Uror | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,768 |
 | Ayod | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 7,356 |
 | Fangak | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 4,546 |
@@ -71,4 +71,4 @@ Prepared 2026-12-20 15:34 UTC for the Jonglei state TWG-AA. Rain and soil data t
 - AAP-FL-TWICEAST activated (draft plan: no community message)
 - AAP-FL-AYOD activated (draft plan: no community message)
 - AAP-FL-FANGAK activated (draft plan: no community message)
-- 1 county gauges have no satellite pass in the last weeks: Nyirol
+- 2 county gauges have no satellite pass in the last weeks: Akobo, Nyirol

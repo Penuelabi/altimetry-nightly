@@ -9,8 +9,8 @@ displacement or listed in a flood assessment,P90,level,108,52,35,6,11,33,23,0.67
 flood displacement only,P90,level,108,19,8,6,5,60,29,0.421,0.811,0.101,-0.253,2.0
 displacement or listed in a flood assessment,P95,level,108,52,25,9,18,19,37,0.481,0.358,0.352,0.141,37.5
 flood displacement only,P95,level,108,19,4,9,6,40,49,0.211,0.755,0.068,-0.239,37.5
-displacement or listed in a flood assessment,2yr-0.50m,level,108,52,45,3,4,54,2,0.865,0.529,0.425,-0.099,36.0
-flood displacement only,2yr-0.50m,level,108,19,14,3,2,85,4,0.737,0.833,0.135,-0.218,36.0
+displacement or listed in a flood assessment,2yr-0.50m,level,108,52,45,3,4,55,1,0.865,0.534,0.421,-0.117,36.0
+flood displacement only,2yr-0.50m,level,108,19,14,3,2,86,3,0.737,0.835,0.133,-0.229,36.0
 displacement or listed in a flood assessment,2yr-0.25m,level,108,52,45,3,4,49,7,0.865,0.505,0.446,-0.01,22.0
 flood displacement only,2yr-0.25m,level,108,19,14,3,2,80,9,0.737,0.825,0.141,-0.162,22.0
 displacement or listed in a flood assessment,2yr,level,108,52,42,6,4,40,16,0.808,0.455,0.457,0.093,26.0

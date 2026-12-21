@@ -1,6 +1,6 @@
 # River triggers - design note (proposal for validation)
 
-Generated 2026-12-14 09:49 UTC by aa_p2_trigger_scorecard.py (Roadmap on Anticipatory Action, Pillar 2: Trigger and Early Warning Systems).
+Generated 2026-12-21 00:51 UTC by aa_p2_trigger_scorecard.py (Roadmap on Anticipatory Action, Pillar 2: Trigger and Early Warning Systems).
 
 ## Proposed rule
 - **Activation (counties with a reliable gauge): S85+U55** (best TSS among rules with FAR <= 35% that caught >= 30% of flood seasons on time, a median of >= 14 days before displacement; median 24 days before displacement).
@@ -24,7 +24,7 @@ Generated 2026-12-14 09:49 UTC by aa_p2_trigger_scorecard.py (Roadmap on Anticip
 | level | 10yr | 108 | 52 | 1 | 1 | 50 | 3 | 2% | 60% | 0.02 | -0.03 |  |
 | level | P70 | 108 | 52 | 46 | 4 | 2 | 52 | 88% | 51% | 0.44 | -0.04 | 23 |
 | level | P60 | 108 | 52 | 47 | 3 | 2 | 56 | 90% | 53% | 0.44 | -0.10 | 36 |
-| level | 2yr-0.50m | 108 | 52 | 45 | 3 | 4 | 54 | 87% | 53% | 0.42 | -0.10 | 36 |
+| level | 2yr-0.50m | 108 | 52 | 45 | 3 | 4 | 55 | 87% | 53% | 0.42 | -0.12 | 36 |
 | regional | U75 | 108 | 52 | 40 | 7 | 5 | 25 | 77% | 35% | 0.52 | 0.32 | 0 |
 | regional | U80 | 108 | 52 | 37 | 10 | 5 | 25 | 71% | 35% | 0.48 | 0.27 | 0 |
 | regional | U70 | 108 | 52 | 46 | 6 | 0 | 38 | 88% | 42% | 0.51 | 0.21 | 31 |
