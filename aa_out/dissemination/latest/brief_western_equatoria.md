@@ -1,6 +1,6 @@
 # Western Equatoria - anticipatory action situation brief
 
-Prepared 2026-12-21 00:51 UTC for the Western Equatoria state TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-20 12 UTC.
+Prepared 2026-12-21 20:23 UTC for the Western Equatoria state TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-21 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -12,15 +12,15 @@ Prepared 2026-12-21 00:51 UTC for the Western Equatoria state TWG-AA. Rain and s
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
 |---|---|---|---|---|---|---|
-| Ezo | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 37 |
-| Maridi | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 4 |
-| Mundri East | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 59 |
-| Mvolo | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 135 |
+| Ezo | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 37 |
+| Maridi | Western Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 4 |
+| Mundri East | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 59 |
+| Mvolo | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 135 |
 | Nzara | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 12 |
 | Tambura | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 50 |
 | Yambio | Western Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 15 |
-| Ibba | Western Equatoria | **YELLOW** | drought / dry spell | 4 | 0% | 0 |
-| Mundri West | Western Equatoria | **YELLOW** | drought / dry spell | 2 | 0% | 42 |
+| Ibba | Western Equatoria | **YELLOW** | drought / dry spell | 5 | 0% | 0 |
+| Mundri West | Western Equatoria | **YELLOW** | drought / dry spell | 3 | 0% | 42 |
 | Nagero | Western Equatoria | **YELLOW** | drought / dry spell | 1 | 0% | 34 |
 
 ## Decisions for the group

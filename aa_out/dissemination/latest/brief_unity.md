@@ -1,6 +1,6 @@
 # Unity - anticipatory action situation brief
 
-Prepared 2026-12-21 00:51 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-20 12 UTC.
+Prepared 2026-12-21 20:23 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-21 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -20,7 +20,7 @@ Prepared 2026-12-21 00:51 UTC for the Unity state TWG-AA. Rain and soil data to 
 | Koch | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 513 |
 | Leer | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 985 |
 | Mayendit | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 2,032 |
-| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 1 | 0% | 4,064 |
+| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 4,064 |
 | Rubkona | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 16,480 |
 
 ## Anticipatory action plans
@@ -69,4 +69,3 @@ Prepared 2026-12-21 00:51 UTC for the Unity state TWG-AA. Rain and soil data to 
 - AAP-FL-GUIT activated (draft plan: no community message)
 - AAP-FL-LEER activated (draft plan: no community message)
 - AAP-FL-PANYIJIAR activated (draft plan: no community message)
-- 1 county gauges have no satellite pass in the last weeks: Abiemnhom

@@ -1,6 +1,6 @@
 # South Sudan - anticipatory action situation brief
 
-Prepared 2026-12-21 00:51 UTC for the national TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-20 12 UTC.
+Prepared 2026-12-21 20:23 UTC for the national TWG-AA. Rain and soil data to 2026-12-18; ECMWF run 2026-12-21 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -15,33 +15,33 @@ Prepared 2026-12-21 00:51 UTC for the national TWG-AA. Rain and soil data to 202
 |---|---|---|---|---|---|---|
 | Nyirol | Jonglei | **RED** | drought / dry spell | 0 | 0% | 814 |
 | Abyei Region | Abyei Region | **ORANGE** | drought / dry spell | 0 | 0% | 283 |
-| Juba | Central Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 2,953 |
-| Kajo-keji | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 190 |
-| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 72 |
-| Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 44 |
+| Juba | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 2,953 |
+| Kajo-keji | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 190 |
+| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 72 |
+| Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 44 |
 | Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 4,725 |
-| Yei | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 154 |
+| Yei | Central Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 154 |
 | Budi | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 4 |
-| Ikotos | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 42 |
+| Ikotos | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 42 |
 | Kapoeta East | Eastern Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 631 |
-| Kapoeta North | Eastern Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 403 |
-| Kapoeta South | Eastern Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 3 |
-| Lafon | Eastern Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 1,795 |
-| Magwi | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 843 |
+| Kapoeta North | Eastern Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 403 |
+| Kapoeta South | Eastern Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 3 |
+| Lafon | Eastern Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 1,795 |
+| Magwi | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 843 |
 | Akobo | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,673 |
-| Bor South | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 7,498 |
+| Bor South | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 7,498 |
 | Canal/Pigi | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 2,399 |
 | Duk | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 5,015 |
-| Pibor | Jonglei | **ORANGE** | drought / dry spell | 3 | 0% | 1,354 |
-| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 4 | 0% | 498 |
+| Pibor | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 1,354 |
+| Pochalla | Jonglei | **ORANGE** | drought / dry spell | 2 | 0% | 498 |
 | Twic East | Jonglei | **ORANGE** | drought / dry spell | 1 | 0% | 6,132 |
 | Uror | Jonglei | **ORANGE** | drought / dry spell | 0 | 0% | 1,768 |
 | Awerial | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 5,340 |
-| Cueibet | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 531 |
+| Cueibet | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 531 |
 | Rumbek Centre | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 1,661 |
 | Rumbek East | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 3,596 |
-| Rumbek North | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 6 |
-| Wulu | Lakes | **ORANGE** | drought / dry spell | 2 | 0% | 108 |
+| Rumbek North | Lakes | **ORANGE** | drought / dry spell | 0 | 0% | 6 |
+| Wulu | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 108 |
 | Yirol East | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 3,725 |
 | Yirol West | Lakes | **ORANGE** | drought / dry spell | 1 | 0% | 2,910 |
 | Aweil Centre | Northern Bahr el Ghazal | **ORANGE** | drought / dry spell | 0 | 0% | 382 |
@@ -68,17 +68,17 @@ Prepared 2026-12-21 00:51 UTC for the national TWG-AA. Rain and soil data to 202
 | Tonj North | Warrap | **ORANGE** | drought / dry spell | 0 | 0% | 7,001 |
 | Tonj South | Warrap | **ORANGE** | drought / dry spell | 1 | 0% | 3,140 |
 | Twic | Warrap | **ORANGE** | drought / dry spell | 0 | 0% | 11,366 |
-| Jur River | Western Bahr el Ghazal | **ORANGE** | drought / dry spell | 1 | 0% | 5,068 |
+| Jur River | Western Bahr el Ghazal | **ORANGE** | drought / dry spell | 0 | 0% | 5,068 |
 | Raja | Western Bahr el Ghazal | **ORANGE** | drought / dry spell | 0 | 0% | 23 |
 | Wau | Western Bahr el Ghazal | **ORANGE** | drought / dry spell | 0 | 0% | 1,411 |
-| Ezo | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 37 |
-| Maridi | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 4 |
-| Mundri East | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 59 |
-| Mvolo | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 135 |
+| Ezo | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 37 |
+| Maridi | Western Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 4 |
+| Mundri East | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 59 |
+| Mvolo | Western Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 135 |
 | Nzara | Western Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 12 |
 | Tambura | Western Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 50 |
 | Yambio | Western Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 15 |
-| Torit | Eastern Equatoria | **YELLOW** | drought / dry spell | 2 | 0% | 14 |
+| Torit | Eastern Equatoria | **YELLOW** | drought / dry spell | 4 | 0% | 14 |
 | Ayod | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 7,356 |
 | Fangak | Jonglei | **YELLOW** | flood / waterlogging | 0 | 0% | 4,546 |
 | Abiemnhom | Unity | **YELLOW** | drought / dry spell | 0 | 0% | 165 |
@@ -86,11 +86,11 @@ Prepared 2026-12-21 00:51 UTC for the national TWG-AA. Rain and soil data to 202
 | Koch | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 513 |
 | Leer | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 985 |
 | Mayendit | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 2,032 |
-| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 1 | 0% | 4,064 |
+| Panyijiar | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 4,064 |
 | Rubkona | Unity | **YELLOW** | flood / waterlogging | 0 | 0% | 16,480 |
 | Panyikang | Upper Nile | **YELLOW** | drought / dry spell | 0 | 0% | 1,376 |
-| Ibba | Western Equatoria | **YELLOW** | drought / dry spell | 4 | 0% | 0 |
-| Mundri West | Western Equatoria | **YELLOW** | drought / dry spell | 2 | 0% | 42 |
+| Ibba | Western Equatoria | **YELLOW** | drought / dry spell | 5 | 0% | 0 |
+| Mundri West | Western Equatoria | **YELLOW** | drought / dry spell | 3 | 0% | 42 |
 | Nagero | Western Equatoria | **YELLOW** | drought / dry spell | 1 | 0% | 34 |
 
 ## Anticipatory action plans
@@ -100,7 +100,7 @@ Prepared 2026-12-21 00:51 UTC for the national TWG-AA. Rain and soil data to 202
 | AAP-FL-FANGAK | Fangak | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 392.97// |
 | AAP-FL-LEER | Leer | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 400.46// |
 | AAP-FL-AYOD | Ayod | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 399.14// |
-| AAP-FL-TWICEAST | Twic East | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 409.99// |
+| AAP-FL-TWICEAST | Twic East | **activated** | 2026-10-09 14:03 | draft (example) - not validated | 409.51// |
 | AAP-FL-GUIT | Guit | **activated** | 2026-10-07 10:25 | draft (example) - not validated | 393.94// |
 
 ### Actions due within 7 days
@@ -172,4 +172,4 @@ Prepared 2026-12-21 00:51 UTC for the national TWG-AA. Rain and soil data to 202
 - AAP-FL-GUIT activated (draft plan: no community message)
 - AAP-FL-LEER activated (draft plan: no community message)
 - AAP-FL-PANYIJIAR activated (draft plan: no community message)
-- 5 county gauges have no satellite pass in the last weeks: Akobo, Nyirol, Manyo, Abiemnhom, Aweil West
+- 4 county gauges have no satellite pass in the last weeks: Akobo, Nyirol, Manyo, Aweil West

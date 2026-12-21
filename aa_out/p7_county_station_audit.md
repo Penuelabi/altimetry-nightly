@@ -4,9 +4,9 @@
 
 | Verdict | Counties |
 | --- | --- |
-| OK (gauge on the county) | 37 |
-| REVIEW DATA AGE | 20 |
+| OK (gauge on the county) | 39 |
 | OK | 19 |
+| REVIEW DATA AGE | 18 |
 | REVIEW LINK | 3 |
 
 ## Counties to review
@@ -25,16 +25,14 @@
 | Malakal | Sobat, River | 18.0 | 45.0 | White Nile, River | 0.0 | linked reading 45 days old |
 | Wulu | Unknown, River | 7.0 | 41.0 | Gulnam km 4669 | 44.2 | linked reading 41 days old |
 | Raja | Wadi Boro, River | 6.9 | 80.0 | Lol km 4861 | 38.8 | linked reading 80 days old |
-| Abiemnhom | Bhar-al-arab, River | 0.0 | 57.0 | Bhar Al Arab km 4390 | 0.0 | linked reading 57 days old |
 | Akobo | Pipor, River | 0.0 | 48.0 | Pibor km 4497 | 0.0 | linked reading 48 days old |
 | Aweil West | Wadi Boro, River | 0.0 | 55.0 | Lol km 4833 | 0.0 | linked reading 55 days old |
-| Baliet | Sobat, River | 0.0 | 48.0 | Sobat km 4133 | 0.0 | linked reading 48 days old |
 | Nyirol | Fulus km 4165 | 0.0 | 139.0 | Fulus km 4188 | 0.0 | linked reading 139 days old |
 | Luakpiny/Nasir | Baro km 4388 | 0.0 | 31.0 | Sobat km 4301 | 0.0 | linked reading 31 days old |
-| Manyo | White Nile, River | 0.0 | 79.0 | White Nile km 3670 | 0.0 | linked reading 79 days old |
+| Manyo | White Nile, River | 0.0 | 52.0 | White Nile km 3670 | 0.0 | linked reading 52 days old |
 | Tonj North | Unknown, River | 0.0 | 41.0 | Bahr Al Arab Trib 02 km 4426 | 0.0 | linked reading 41 days old |
 | Rumbek North | Gulnam km 4574 | 0.0 | 51.0 | Yei km 4546 | 35.6 | linked reading 51 days old |
 | Rumbek Centre | Gulnam km 4631 | 0.0 | 336.0 | Gulnam km 4669 | 2.9 | linked reading 336 days old |
-| Twic East | White Nile, River | 0.0 | 62.0 | White Nile, River | 0.0 | linked reading 62 days old |
+| Twic East | White Nile, River | 0.0 | 35.0 | White Nile, River | 0.0 | linked reading 35 days old |
 
 Rules: review when the linked gauge is over 100 km from the county, its latest reading is over 30 days old, or a fresh gauge is at least 25 km closer. The link file is not changed by this audit.
