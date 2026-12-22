@@ -1,5 +1,5 @@
 county,state,station_uid,station_name,river,relation,confidence,distance_km,last_date,last_level_m,flood_status,seasonal_pctile,rate_m_per_day
-Abiemnhom,Unity,dahiti:18741,"Bhar-al-arab, River","Bhar-al-arab, River",upstream,high,0.0,2026-10-25,393.902,Below 2-yr level,0.0,-0.0047
+Abiemnhom,Unity,dahiti:18741,"Bhar-al-arab, River","Bhar-al-arab, River",upstream,high,0.0,2026-11-21,393.837,Below 2-yr level,0.0,-0.0024
 Abyei Region,Abyei Region,hydroweb:7825,Bhar Al Arab km 4390,Bhar Al Arab km 4390,downstream,high,15.0,2026-11-21,394.22,Below 2-yr level,0.0,-0.007
 Akobo,Jonglei,dahiti:23353,"Pipor, River","Pipor, River",upstream,high,0.0,2026-11-03,401.961,Below 2-yr level,0.0,-0.02
 Aweil Centre,Northern Bahr el Ghazal,hydroweb:101700,Chel km 4862,Chel km 4862,local,high,0.0,2026-12-10,446.61,Below 2-yr level,0.0,-0.01
@@ -9,11 +9,11 @@ Aweil South,Northern Bahr el Ghazal,hydroweb:7813,Bahr km 4651,Bahr km 4651,loca
 Aweil West,Northern Bahr el Ghazal,dahiti:23343,"Wadi Boro, River","Wadi Boro, River",local,high,0.0,2026-10-27,453.687,Below 2-yr level,0.0,-0.0166
 Awerial,Lakes,hydroweb:112358,Nile km 4919,Nile km 4919,local,high,0.0,2026-12-13,423.43,Below 2-yr level,0.0,-0.007
 Ayod,Jonglei,hydroweb:7874,White Nile km 4336,White Nile km 4336,audit-override,medium,0.0,2026-12-12,399.14,Below 2-yr level,83.8983,-0.002
-Baliet,Upper Nile,dahiti:18743,"Sobat, River","Sobat, River",upstream,high,0.0,2026-11-03,391.631,Below 2-yr level,0.0,-0.0292
+Baliet,Upper Nile,dahiti:18743,"Sobat, River","Sobat, River",upstream,high,0.0,2026-12-17,391.473,Below 2-yr level,3.2258,-0.014
 Bor South,Jonglei,hydroweb:7889,White Nile km 4681,White Nile km 4681,audit-override,medium,0.0,2026-12-15,419.5,Below 2-yr level,23.5294,-0.007
 Budi,Eastern Equatoria,hydroweb:102552,Pager km 5350,Pager km 5350,audit-override,medium,88.0,2026-12-15,975.68,Below 2-yr level,92.8571,0.0263
 Canal/Pigi,Jonglei,dahiti:12178,"White Nile, River","White Nile, River",upstream,high,0.0,2026-12-05,389.885,Below 2-yr level,52.6316,-0.0094
-Cueibet,Lakes,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,local,high,25.6,2026-01-19,412.23,Stale (last pass 335 d ago),71.4286,-0.0004
+Cueibet,Lakes,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,local,high,25.6,2026-01-19,412.23,Stale (last pass 336 d ago),71.4286,-0.0004
 Duk,Jonglei,hydroweb:7877,White Nile km 4500,White Nile km 4500,audit-override,medium,0.1,2026-12-12,407.7,Below 2-yr level,83.6066,0.02
 Ezo,Western Equatoria,hydroweb:108192,Jur km 4964,Jur km 4964,downstream,high,0.3,2026-11-29,483.29,Below 2-yr level,26.9231,-0.0148
 Fangak,Jonglei,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,audit-override,medium,0.0,2026-12-15,392.97,Below 2-yr level,29.4118,-0.0044
@@ -39,7 +39,7 @@ Maban,Upper Nile,hydroweb:107566,R Adar km 3880,R Adar km 3880,downstream,high,5
 Magwi,Eastern Equatoria,hydroweb:203765,Nile km 5018,Nile km 5018,downstream,high,18.6,2026-12-01,509.79,Below 2-yr level,16.6667,0.0
 Maiwut,Upper Nile,hydroweb:7821,Baro km 4450,Baro km 4450,audit-override,medium,7.2,2026-11-28,409.31,Below 2-yr level,26.6667,-0.0393
 Malakal,Upper Nile,dahiti:11815,"Sobat, River","Sobat, River",upstream,high,18.0,2026-11-06,390.343,Below 2-yr level,58.6207,-0.0043
-Manyo,Upper Nile,dahiti:16323,"White Nile, River","White Nile, River",upstream,high,0.0,2026-10-03,386.263,Stale (last pass 78 d ago),93.75,0.0219
+Manyo,Upper Nile,dahiti:16323,"White Nile, River","White Nile, River",upstream,high,0.0,2026-10-30,385.833,Below 2-yr level,53.3333,-0.0159
 Maridi,Western Equatoria,hydroweb:203361,Yei km 4848,Yei km 4848,audit-override,medium,40.5,2026-12-12,627.82,Below 2-yr level,0.0,-0.0457
 Mayendit,Unity,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,local,high,2.3,2026-11-27,394.34,Below 2-yr level,30.0,0.0
 Mayom,Unity,hydroweb:7830,Bhar El Gazal km 4278,Bhar El Gazal km 4278,audit-override,medium,0.0,2026-11-27,391.5,Below 2-yr level,45.4545,-0.0015
@@ -49,17 +49,17 @@ Mundri East,Western Equatoria,hydroweb:203361,Yei km 4848,Yei km 4848,audit-over
 Mundri West,Western Equatoria,hydroweb:105342,Yei km 4779,Yei km 4779,local,high,0.0,2026-12-13,543.88,Below 2-yr level,46.1538,0.0085
 Mvolo,Western Equatoria,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,local,high,52.8,2026-11-27,423.67,Below 2-yr level,0.0,-0.0026
 Nagero,Western Equatoria,hydroweb:108192,Jur km 4964,Jur km 4964,audit-override,medium,7.5,2026-11-29,483.29,Below 2-yr level,26.9231,-0.0148
-Nyirol,Jonglei,hydroweb:106193,Fulus km 4165,Fulus km 4165,local,high,0.0,2026-08-04,392.98,Stale (last pass 138 d ago),0.0,0.0
+Nyirol,Jonglei,hydroweb:106193,Fulus km 4165,Fulus km 4165,local,high,0.0,2026-08-04,392.98,Stale (last pass 139 d ago),0.0,0.0
 Nzara,Western Equatoria,hydroweb:108191,Jur km 4973,Jur km 4973,downstream,high,23.4,2026-11-29,484.23,Below 2-yr level,15.3846,-0.0252
 Panyijiar,Unity,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,local,high,22.2,2026-10-31,397.07,Below 2-yr level,0.0,-0.0144
 Panyikang,Upper Nile,dahiti:15557,"White Nile, River","White Nile, River",audit-override,medium,0.0,2026-12-15,391.114,Above 2-yr level,70.5882,0.0133
 Pariang,Unity,hydroweb:111300,Bahr Al Arab km 4263,Bahr Al Arab km 4263,upstream,high,17.2,2026-12-10,391.25,Below 2-yr level,0.0,-0.006
 Pibor,Jonglei,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,upstream,high,0.0,2026-12-11,410.7,Below 2-yr level,9.0909,-0.0096
 Pochalla,Jonglei,hydroweb:102319,Baro Trib 01 km 4483,Baro Trib 01 km 4483,audit-override,medium,14.8,2026-12-13,409.65,Below 2-yr level,39.2857,0.0007
-Raja,Western Bahr el Ghazal,dahiti:23344,"Wadi Boro, River","Wadi Boro, River",downstream,high,6.9,2026-10-02,466.165,Stale (last pass 79 d ago),0.0,0.0033
+Raja,Western Bahr el Ghazal,dahiti:23344,"Wadi Boro, River","Wadi Boro, River",downstream,high,6.9,2026-10-02,466.165,Stale (last pass 80 d ago),0.0,0.0033
 Renk,Upper Nile,hydroweb:201707,White Nile km 3750,White Nile km 3750,upstream,high,0.0,2026-12-15,386.21,Below 2-yr level,14.2857,-0.0057
 Rubkona,Unity,hydroweb:104262,Bahr Al Arab km 4333,Bahr Al Arab km 4333,upstream,high,14.1,2026-11-27,390.82,Below 2-yr level,5.0,-0.0078
-Rumbek Centre,Lakes,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,local,high,0.0,2026-01-19,412.23,Stale (last pass 335 d ago),71.4286,-0.0004
+Rumbek Centre,Lakes,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,local,high,0.0,2026-01-19,412.23,Stale (last pass 336 d ago),71.4286,-0.0004
 Rumbek East,Lakes,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,local,high,0.0,2026-11-27,423.67,Below 2-yr level,0.0,-0.0026
 Rumbek North,Lakes,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,local,high,0.0,2026-10-31,397.07,Below 2-yr level,0.0,-0.0144
 Tambura,Western Equatoria,hydroweb:108191,Jur km 4973,Jur km 4973,downstream,high,0.0,2026-11-29,484.23,Below 2-yr level,15.3846,-0.0252
@@ -69,7 +69,7 @@ Tonj North,Warrap,dahiti:2687,"Unknown, River","Unknown, River",local,high,0.0,2
 Tonj South,Warrap,dahiti:2686,"Unknown, River","Unknown, River",local,high,30.2,2026-11-10,475.279,Below 2-yr level,19.2308,0.0308
 Torit,Eastern Equatoria,hydroweb:7853,White Nile km 4934,White Nile km 4934,audit-override,medium,53.2,2026-12-12,458.64,Below 2-yr level,33.3333,-0.024
 Twic,Warrap,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,local,high,0.0,2026-11-23,400.41,Below 2-yr level,40.9091,0.013
-Twic East,Jonglei,dahiti:17749,"White Nile, River","White Nile, River",audit-override,medium,0.0,2026-10-20,409.992,Stale (last pass 61 d ago),75.0,-0.0042
+Twic East,Jonglei,dahiti:17749,"White Nile, River","White Nile, River",audit-override,medium,0.0,2026-11-16,409.515,Below 2-yr level,12.5,-0.0177
 Ulang,Upper Nile,hydroweb:113241,Sobat Trib 01 km 4390,Sobat Trib 01 km 4390,upstream,high,0.1,2026-12-15,400.65,Below 2-yr level,0.0,-0.038
 Uror,Jonglei,hydroweb:106719,Fulus km 4188,Fulus km 4188,local,high,25.3,2026-11-22,394.97,Below 2-yr level,0.0,-0.0074
 Wau,Western Bahr el Ghazal,hydroweb:111154,Jur km 4808,Jur km 4808,upstream,high,0.0,2026-12-09,446.12,Below 2-yr level,10.7143,-0.018
