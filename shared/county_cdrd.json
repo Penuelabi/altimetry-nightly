@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 12:58 UTC",
+ "generated": "2026-12-23 12:40 UTC",
  "n": 79,
  "counties": [
   {
@@ -64,7 +64,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 25,
    "vci_crop": null,
    "flood_freq": 0.181,
@@ -139,7 +139,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 51,
    "vci_crop": null,
    "flood_freq": 0.301,
@@ -206,14 +206,14 @@
    "now": [
     "Vegetable: Sowing"
    ],
-   "rain_30d_pct_normal": 71,
+   "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 44,
    "vci_crop": null,
    "flood_freq": 0.247,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 18th percentile of its season, 30-day rain 71% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Ayod",
@@ -281,7 +281,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 43,
    "vci_crop": null,
    "flood_freq": 0.236,
@@ -352,14 +352,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 91,
+   "rain_30d_pct_normal": 98,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": null,
    "flood_freq": 0.185,
    "flood_type": "N",
-   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 91% of normal"
+   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 98% of normal"
   },
   {
    "county": "Guit",
@@ -427,7 +427,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 40,
    "vci_crop": null,
    "flood_freq": 0.287,
@@ -494,7 +494,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 42,
    "vci_crop": null,
    "flood_freq": 0.385,
@@ -562,7 +562,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 37,
    "vci_crop": null,
    "flood_freq": 0.189,
@@ -633,14 +633,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 56,
+   "rain_30d_pct_normal": 61,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 36,
    "vci_crop": null,
    "flood_freq": 0.145,
    "flood_type": "F",
-   "flood_type_note": "gauge at 84th percentile of its season, 30-day rain 56% of normal"
+   "flood_type_note": "gauge at 84th percentile of its season, 30-day rain 61% of normal"
   },
   {
    "county": "Canal/Pigi",
@@ -703,7 +703,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 52,
    "vci_crop": null,
    "flood_freq": 0.114,
@@ -775,7 +775,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 35,
    "vci_crop": null,
    "flood_freq": 0.079,
@@ -837,7 +837,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 18,
    "vci_crop": 11,
    "flood_freq": 0.165,
@@ -914,14 +914,14 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 58,
+   "rain_30d_pct_normal": 63,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 27,
    "vci_crop": null,
    "flood_freq": 0.144,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 58% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 63% of normal"
   },
   {
    "county": "Yirol East",
@@ -994,14 +994,14 @@
    "now": [
     "Vegetable: Sowing"
    ],
-   "rain_30d_pct_normal": 68,
+   "rain_30d_pct_normal": 83,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": null,
    "flood_freq": 0.19,
    "flood_type": "N",
-   "flood_type_note": "gauge at 24th percentile of its season, 30-day rain 68% of normal"
+   "flood_type_note": "gauge at 24th percentile of its season, 30-day rain 83% of normal"
   },
   {
    "county": "Aweil East",
@@ -1058,7 +1058,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": 20,
    "flood_freq": 0.167,
@@ -1120,7 +1120,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 34,
    "vci_crop": 23,
    "flood_freq": 0.208,
@@ -1183,7 +1183,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 27,
    "vci_crop": null,
    "flood_freq": 0.034,
@@ -1245,7 +1245,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 22,
    "vci_crop": 34,
    "flood_freq": 0.136,
@@ -1307,7 +1307,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 23,
    "vci_crop": 4,
    "flood_freq": 0.216,
@@ -1370,7 +1370,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 40,
    "vci_crop": null,
    "flood_freq": 0.069,
@@ -1441,9 +1441,9 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 60,
+   "rain_30d_pct_normal": 64,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 21,
    "vci_crop": null,
    "flood_freq": 0.042,
@@ -1508,7 +1508,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 38,
    "vci_crop": null,
    "flood_freq": 0.35,
@@ -1584,14 +1584,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 76,
+   "rain_30d_pct_normal": 67,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 54,
    "vci_crop": 70,
    "flood_freq": 0.026,
    "flood_type": "N",
-   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 76% of normal"
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 67% of normal"
   },
   {
    "county": "Aweil North",
@@ -1648,7 +1648,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 28,
    "vci_crop": 14,
    "flood_freq": 0.13,
@@ -1709,14 +1709,14 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 139 d ago)",
+     "flood_status": "Stale (last pass 140 d ago)",
      "last_date": "2026-08-04"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 19,
    "vci_crop": null,
    "flood_freq": 0.095,
@@ -1778,7 +1778,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 13,
    "vci_crop": null,
    "flood_freq": 0.094,
@@ -1844,14 +1844,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 63,
+   "rain_30d_pct_normal": 70,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 22,
    "vci_crop": null,
    "flood_freq": 0.094,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 63% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 70% of normal"
   },
   {
    "county": "Renk",
@@ -1909,7 +1909,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 39,
    "vci_crop": 21,
    "flood_freq": 0.085,
@@ -1972,14 +1972,14 @@
     "Flood recess-maize: Weeding",
     "Vegetables: Sowing"
    ],
-   "rain_30d_pct_normal": 62,
+   "rain_30d_pct_normal": 73,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 27,
    "vci_crop": null,
    "flood_freq": 0.084,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 62% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 73% of normal"
   },
   {
    "county": "Lafon",
@@ -2050,14 +2050,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 68,
+   "rain_30d_pct_normal": 67,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 46,
    "vci_crop": 60,
    "flood_freq": 0.001,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 68% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 67% of normal"
   },
   {
    "county": "Abyei Region",
@@ -2104,13 +2104,13 @@
      "km": 15.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-21"
+     "last_date": "2026-12-18"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 21,
    "vci_crop": 12,
    "flood_freq": 0.09,
@@ -2181,14 +2181,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 60,
+   "rain_30d_pct_normal": 64,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": null,
    "flood_freq": 0.098,
    "flood_type": "N",
-   "flood_type_note": "gauge at 24th percentile of its season, 30-day rain 60% of normal"
+   "flood_type_note": "gauge at 24th percentile of its season, 30-day rain 64% of normal"
   },
   {
    "county": "Maban",
@@ -2246,7 +2246,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 24,
    "vci_crop": 16,
    "flood_freq": 0.032,
@@ -2313,13 +2313,13 @@
      "km": 0.5,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-10"
+     "last_date": "2026-12-19"
     }
    ],
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 50,
    "vci_crop": null,
    "flood_freq": 0.218,
@@ -2384,7 +2384,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": null,
    "flood_freq": 0.117,
@@ -2447,7 +2447,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 40,
    "vci_crop": 18,
    "flood_freq": 0.084,
@@ -2510,7 +2510,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 36,
    "vci_crop": 58,
    "flood_freq": 0.049,
@@ -2591,14 +2591,14 @@
     "Rainy season",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 56,
+   "rain_30d_pct_normal": 66,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 46,
    "vci_crop": 56,
    "flood_freq": 0.005,
    "flood_type": "N",
-   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 56% of normal"
+   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 66% of normal"
   },
   {
    "county": "Kapoeta North",
@@ -2655,14 +2655,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 124,
+   "rain_30d_pct_normal": 89,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 51,
    "vci_crop": 21,
    "flood_freq": 0.001,
-   "flood_type": "P",
-   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 124% of normal"
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 89% of normal"
   },
   {
    "county": "Gogrial West",
@@ -2719,7 +2719,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 26,
    "vci_crop": 23,
    "flood_freq": 0.206,
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 336 d ago)",
+     "flood_status": "Stale (last pass 337 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -2796,9 +2796,9 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 97,
+   "rain_30d_pct_normal": 125,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 23,
    "vci_crop": 18,
    "flood_freq": 0.086,
@@ -2860,7 +2860,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 32,
    "vci_crop": 33,
    "flood_freq": 0.164,
@@ -2932,7 +2932,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 27,
    "vci_crop": null,
    "flood_freq": 0.06,
@@ -3009,14 +3009,14 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 93,
+   "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 36,
    "vci_crop": 33,
    "flood_freq": 0.11,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 93% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Jur River",
@@ -3087,14 +3087,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 81,
+   "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 32,
    "vci_crop": 38,
    "flood_freq": 0.018,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 12th percentile of its season, 30-day rain 81% of normal"
+   "flood_type": "",
+   "flood_type_note": "gauge or rain missing or stale"
   },
   {
    "county": "Abiemnhom",
@@ -3152,7 +3152,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 23,
    "vci_crop": null,
    "flood_freq": 0.049,
@@ -3223,14 +3223,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 81,
+   "rain_30d_pct_normal": 91,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 33,
    "vci_crop": null,
    "flood_freq": 0.118,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 81% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 91% of normal"
   },
   {
    "county": "Mayom",
@@ -3293,7 +3293,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 26,
    "vci_crop": null,
    "flood_freq": 0.119,
@@ -3361,14 +3361,14 @@
     "Sorghum: Harvest/Thresh.",
     "Vegetables: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 71,
+   "rain_30d_pct_normal": 69,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 46,
    "vci_crop": null,
    "flood_freq": 0.033,
    "flood_type": "N",
-   "flood_type_note": "gauge at 39th percentile of its season, 30-day rain 71% of normal"
+   "flood_type_note": "gauge at 39th percentile of its season, 30-day rain 69% of normal"
   },
   {
    "county": "Aweil Centre",
@@ -3440,14 +3440,14 @@
     "Sorghum: Harvest/Thresh.",
     "Sweet potatoes: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 95,
+   "rain_30d_pct_normal": 116,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 24,
    "vci_crop": 18,
    "flood_freq": 0.042,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 95% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 116% of normal"
   },
   {
    "county": "Aweil West",
@@ -3515,7 +3515,7 @@
    "now": [],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 21,
    "vci_crop": 18,
    "flood_freq": 0.111,
@@ -3597,14 +3597,14 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 44,
+   "rain_30d_pct_normal": 50,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 52,
    "vci_crop": null,
    "flood_freq": 0.038,
    "flood_type": "F",
-   "flood_type_note": "gauge at 78th percentile of its season, 30-day rain 44% of normal"
+   "flood_type_note": "gauge at 78th percentile of its season, 30-day rain 50% of normal"
   },
   {
    "county": "Rumbek Centre",
@@ -3665,14 +3665,14 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 336 d ago)",
+     "flood_status": "Stale (last pass 337 d ago)",
      "last_date": "2026-01-19"
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 70,
+   "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 14,
    "vci_crop": 3,
    "flood_freq": 0.118,
@@ -3749,14 +3749,14 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 83,
+   "rain_30d_pct_normal": 93,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 26,
    "vci_crop": null,
    "flood_freq": 0.135,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 83% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 93% of normal"
   },
   {
    "county": "Kapoeta East",
@@ -3813,14 +3813,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 123,
+   "rain_30d_pct_normal": 63,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 63,
    "vci_crop": 28,
    "flood_freq": 0.007,
-   "flood_type": "P",
-   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 123% of normal"
+   "flood_type": "N",
+   "flood_type_note": "gauge at 9th percentile of its season, 30-day rain 63% of normal"
   },
   {
    "county": "Mvolo",
@@ -3887,14 +3887,14 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 140,
+   "rain_30d_pct_normal": 159,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": 39,
    "flood_freq": 0.006,
    "flood_type": "P",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 140% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 159% of normal"
   },
   {
    "county": "Maiwut",
@@ -3952,14 +3952,14 @@
     "Flood recess-maize: Weeding",
     "Vegetables: Sowing"
    ],
-   "rain_30d_pct_normal": 58,
+   "rain_30d_pct_normal": 64,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 28,
    "vci_crop": null,
    "flood_freq": 0.137,
    "flood_type": "N",
-   "flood_type_note": "gauge at 27th percentile of its season, 30-day rain 58% of normal"
+   "flood_type_note": "gauge at 27th percentile of its season, 30-day rain 64% of normal"
   },
   {
    "county": "Mundri West",
@@ -4032,14 +4032,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 157,
+   "rain_30d_pct_normal": 191,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 36,
    "vci_crop": null,
    "flood_freq": 0.002,
    "flood_type": "P",
-   "flood_type_note": "gauge at 46th percentile of its season, 30-day rain 157% of normal"
+   "flood_type_note": "gauge at 46th percentile of its season, 30-day rain 191% of normal"
   },
   {
    "county": "Pariang",
@@ -4086,7 +4086,7 @@
      "km": 17.2,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-10"
+     "last_date": "2026-12-19"
     }
    ],
    "now": [
@@ -4097,7 +4097,7 @@
    ],
    "rain_30d_pct_normal": null,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 24,
    "vci_crop": 12,
    "flood_freq": 0.072,
@@ -4174,14 +4174,14 @@
     "Millet: Harvest/Thresh.",
     "Sorghum: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 130,
+   "rain_30d_pct_normal": 147,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 43,
    "vci_crop": 96,
    "flood_freq": 0.03,
    "flood_type": "P",
-   "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 130% of normal"
+   "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 147% of normal"
   },
   {
    "county": "Mundri East",
@@ -4254,14 +4254,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 90,
+   "rain_30d_pct_normal": 109,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 38,
    "vci_crop": null,
    "flood_freq": 0.001,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 90% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 109% of normal"
   },
   {
    "county": "Magwi",
@@ -4332,14 +4332,14 @@
     "Rainy season",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 55,
+   "rain_30d_pct_normal": 34,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 73,
    "vci_crop": 67,
    "flood_freq": 0.003,
    "flood_type": "N",
-   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 55% of normal"
+   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 34% of normal"
   },
   {
    "county": "Wau",
@@ -4394,9 +4394,9 @@
      "relation": "upstream",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 10.7143,
+     "seasonal_pctile": 7.6923,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-12-09"
+     "last_date": "2026-12-19"
     }
    ],
    "now": [
@@ -4406,14 +4406,14 @@
     "Sorghum: Harvest/Thresh.",
     "Sweet potatoes: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 109,
+   "rain_30d_pct_normal": 169,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 31,
    "vci_crop": 23,
    "flood_freq": 0.014,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 11th percentile of its season, 30-day rain 109% of normal"
+   "flood_type": "P",
+   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 169% of normal"
   },
   {
    "county": "Torit",
@@ -4479,14 +4479,14 @@
     "Rainy season",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 56,
+   "rain_30d_pct_normal": 43,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 73,
    "vci_crop": 70,
    "flood_freq": 0.0,
    "flood_type": "N",
-   "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 56% of normal"
+   "flood_type_note": "gauge at 33th percentile of its season, 30-day rain 43% of normal"
   },
   {
    "county": "Yei",
@@ -4554,14 +4554,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 117,
+   "rain_30d_pct_normal": 141,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 71,
    "vci_crop": 69,
    "flood_freq": 0.0,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 117% of normal"
+   "flood_type": "P",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 141% of normal"
   },
   {
    "county": "Raja",
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 80 d ago)",
+     "flood_status": "Stale (last pass 81 d ago)",
      "last_date": "2026-10-02"
     }
    ],
@@ -4628,9 +4628,9 @@
     "Sorghum: Harvest/Thresh.",
     "Sweet potatoes: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 96,
+   "rain_30d_pct_normal": 115,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 24,
    "vci_crop": 18,
    "flood_freq": 0.002,
@@ -4706,14 +4706,14 @@
     "Rainy season",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 94,
+   "rain_30d_pct_normal": 54,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 83,
    "vci_crop": 77,
    "flood_freq": 0.0,
    "flood_type": "F",
-   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 94% of normal"
+   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 54% of normal"
   },
   {
    "county": "Lainya",
@@ -4781,14 +4781,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 92,
+   "rain_30d_pct_normal": 105,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 64,
    "vci_crop": 65,
    "flood_freq": 0.0,
    "flood_type": "N",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 92% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 105% of normal"
   },
   {
    "county": "Budi",
@@ -4859,14 +4859,14 @@
     "Rainy season",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 139,
+   "rain_30d_pct_normal": 85,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 76,
    "vci_crop": 72,
    "flood_freq": 0.001,
-   "flood_type": "B",
-   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 139% of normal"
+   "flood_type": "F",
+   "flood_type_note": "gauge at 93th percentile of its season, 30-day rain 85% of normal"
   },
   {
    "county": "Ibba",
@@ -4939,14 +4939,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 199,
+   "rain_30d_pct_normal": 236,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 49,
    "vci_crop": null,
    "flood_freq": 0.001,
    "flood_type": "P",
-   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 199% of normal"
+   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 236% of normal"
   },
   {
    "county": "Maridi",
@@ -5019,14 +5019,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 202,
+   "rain_30d_pct_normal": 238,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 43,
    "vci_crop": null,
    "flood_freq": 0.002,
    "flood_type": "P",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 202% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 238% of normal"
   },
   {
    "county": "Nagero",
@@ -5093,14 +5093,14 @@
     "Sorghum: Harvest/Thresh.",
     "Sweet potatoes: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 97,
+   "rain_30d_pct_normal": 128,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 54,
    "vci_crop": 0,
    "flood_freq": 0.003,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 27th percentile of its season, 30-day rain 97% of normal"
+   "flood_type": "P",
+   "flood_type_note": "gauge at 27th percentile of its season, 30-day rain 128% of normal"
   },
   {
    "county": "Yambio",
@@ -5173,14 +5173,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 148,
+   "rain_30d_pct_normal": 165,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 64,
    "vci_crop": null,
    "flood_freq": 0.0,
    "flood_type": "P",
-   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 148% of normal"
+   "flood_type_note": "gauge at 8th percentile of its season, 30-day rain 165% of normal"
   },
   {
    "county": "Tambura",
@@ -5252,14 +5252,14 @@
     "Sorghum: Harvest/Thresh.",
     "Sweet potatoes: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 84,
+   "rain_30d_pct_normal": 101,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 62,
    "vci_crop": 81,
    "flood_freq": 0.001,
    "flood_type": "N",
-   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 84% of normal"
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 101% of normal"
   },
   {
    "county": "Kajo-keji",
@@ -5327,14 +5327,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 48,
+   "rain_30d_pct_normal": 43,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 63,
    "vci_crop": 89,
    "flood_freq": 0.001,
    "flood_type": "N",
-   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 48% of normal"
+   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 43% of normal"
   },
   {
    "county": "Morobo",
@@ -5402,14 +5402,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 78,
+   "rain_30d_pct_normal": 88,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 67,
    "vci_crop": 58,
    "flood_freq": 0.0,
    "flood_type": "N",
-   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 78% of normal"
+   "flood_type_note": "gauge at 17th percentile of its season, 30-day rain 88% of normal"
   },
   {
    "county": "Kapoeta South",
@@ -5475,14 +5475,14 @@
     }
    ],
    "now": [],
-   "rain_30d_pct_normal": 129,
+   "rain_30d_pct_normal": 83,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 60,
    "vci_crop": 79,
    "flood_freq": 0.003,
-   "flood_type": "P",
-   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 129% of normal"
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 83% of normal"
   },
   {
    "county": "Ezo",
@@ -5555,14 +5555,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 106,
+   "rain_30d_pct_normal": 116,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 65,
    "vci_crop": null,
    "flood_freq": 0.001,
    "flood_type": "N",
-   "flood_type_note": "gauge at 27th percentile of its season, 30-day rain 106% of normal"
+   "flood_type_note": "gauge at 27th percentile of its season, 30-day rain 116% of normal"
   },
   {
    "county": "Nzara",
@@ -5635,14 +5635,14 @@
     "Medium Sorghum: Harvest/Thresh.",
     "Sesame: Harvest/Thresh."
    ],
-   "rain_30d_pct_normal": 118,
+   "rain_30d_pct_normal": 131,
    "dry_pentads_running": 0,
-   "rain_newest_pentad_end": "2026-12-10",
+   "rain_newest_pentad_end": "2026-12-15",
    "vci": 69,
    "vci_crop": null,
    "flood_freq": 0.0,
-   "flood_type": "N",
-   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 118% of normal"
+   "flood_type": "P",
+   "flood_type_note": "gauge at 15th percentile of its season, 30-day rain 131% of normal"
   }
  ]
 }
