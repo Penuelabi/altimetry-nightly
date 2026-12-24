@@ -9,10 +9,10 @@
  * Flood extent : current extent compared with a same-season Sentinel-1 baseline.
  * Counties     : antecedent soil moisture, soil water deficit, rain, ET, runoff and 15-day wet/dry
  *                spell outlook with certainty and advisory flags (from the Colab county bulletin).
- * Exposure     : schools, health facilities, buildings (VIDA, GHS-OBAT) and population around each station.
- * Season/risk  : the Abuk Android app's Season screen and payam card (section 8d): payam flood frequency, rain,
- *                crop condition, CDRD climate hazards, county ECMWF rain forecast, FEWS NET crop calendar by crop,
- *                crops and trees from the project guides, nature-based practices, rainfall trend.
+ * Place card   : as in the Abuk Android app (section 8d): choose a state, county and payam or click the map for
+ *                the payam's flood, rain, dry-spell and crop condition, the county's antecedent soil and 15-day
+ *                rain forecast with advice, the linked river gauge, and the FEWS NET crop calendar.
+ * Simplified   : repeated panels, history-only figures and items that do not feed the outlook were removed.
  * Author       : Penuel Abi (penuelabi@gmail.com)
  */
 
@@ -28,14 +28,6 @@ var AOI_ASSET = 'users/penuelabi/ssd_payam';
 var EDU_ASSET = 'projects/ee-penuelabi/assets/SDD_Schools';
 var HEALTH_ASSET = 'projects/ee-penuelabi/assets/SSD_Health';
 var ADM2_FIELD = 'ADM2_EN';         // county name field in the AOI asset
-
-// Buildings: two footprint datasets, counted separately (they overlap; do not add them)
-var BUILDINGS_A = 'projects/sat-io/open-datasets/VIDA_COMBINED/SSD';
-var BUILDINGS_A_LABEL = 'VIDA, Google + Microsoft combined';
-var BUILDINGS_B = 'projects/sat-io/open-datasets/JRC/GHS-OBAT/GHS_OBAT_GPKG_SSD_E2020_R2024A_V1_0';
-var BUILDINGS_B_LABEL = 'JRC GHS-OBAT 2020';
-var BUILDINGS_B_CONF_FIELD = '';    // e.g. 'confidence' for Google Open Buildings; '' = no filter
-var BUILDINGS_B_MIN_CONF = 0.75;
 
 // --- Flood baseline: same sensor (Sentinel-1), same season ---
 var FLOOD_WINDOW = ['09-25', '10-29'];   // MM-DD window used to make the current extent
@@ -67,7 +59,7 @@ var MIN_BASE_YEARS = 2;
 var MIN_BASE_OBS = 6;
 var STALE_DAYS = 30;          // no pass in this many days -> grey
 
-var SAMPLE_BUFFER_M = 25000;  // radius for flood fractions, population, facilities and buildings
+var SAMPLE_BUFFER_M = 25000;  // radius for flood fractions around a station
 var FLOOD_SAMPLE_SCALE = 30;  // m, flood-class fractions
 var FLOOD_HIST_SCALE = 100;   // m, year-by-year flooded area comparison
 var SEARCH_RADIUS_M = 25000;  // click search radius for the nearest station
@@ -78,7 +70,7 @@ var CHART_SHOW_N = 10;        // passes per station drawn in the chart (like the
 var GFS_ACCUMULATED = false;
 var ECMWF_ACCUMULATED = true;
 var ECMWF_TO_MM = 1000;
-var SHOW_DIAGNOSTICS = true;
+var SHOW_DIAGNOSTICS = false;   // true: print forecast-hour charts to the Console
 var DIAG_POINT = ee.Geometry.Point([31.56, 6.21]);   // Bor
 
 var BUF_KM = SAMPLE_BUFFER_M / 1000;
@@ -88,7 +80,7 @@ var BASE_LABEL = FLOOD_WINDOW[0] + ' to ' + FLOOD_WINDOW[1] + ', ' + BASELINE_YE
 var YEAR_BAND_RE = /^w\d{4}$/;
 
 // ==========================================
-// 1. AREA, DATES, EXPOSURE DATASETS
+// 1. AREA, DATES, FACILITIES
 // ==========================================
 var aoi = ee.FeatureCollection(AOI_ASSET);
 var roi = ee.Geometry.Polygon([[[23.5, 12.5], [35.5, 12.5], [35.5, 3.0], [23.5, 3.0]]]);
@@ -99,17 +91,6 @@ var forecastEnd = now.advance(7, 'day');
 
 var schools = ee.FeatureCollection(EDU_ASSET);
 var health = ee.FeatureCollection(HEALTH_ASSET);
-var buildingsA = ee.FeatureCollection(BUILDINGS_A);
-var buildingsB = ee.FeatureCollection(BUILDINGS_B);
-if (BUILDINGS_B_CONF_FIELD) {
-  buildingsB = buildingsB.filter(ee.Filter.gte(BUILDINGS_B_CONF_FIELD, BUILDINGS_B_MIN_CONF));
-}
-
-if (EDU_ASSET === HEALTH_ASSET) {
-  print('WARNING: HEALTH_ASSET points to the same asset as EDU_ASSET; health counts will equal school counts.');
-}
-print('AOI fields (check ' + ADM2_FIELD + '):', aoi.first().propertyNames());
-
 // ==========================================
 // 2. TITLE
 // ==========================================
@@ -212,9 +193,7 @@ var diffVisParams = {
 
 Map.addLayer(gfsTotalPrec.clip(aoi), visParams, 'NOAA GFS: 7-day rainfall outlook (mm)', false, 0.8);
 Map.addLayer(ecmwfTotalPrec.clip(aoi), visParams, 'ECMWF IFS: 7-day rainfall outlook (mm)', false, 0.8);
-Map.addLayer(chirpsMean7Day.clip(aoi), visParams, 'CHIRPS: mean 7-day rainfall, same dates 1981–2025 (mm)', false, 0.8);
 Map.addLayer(gfsAnomaly.clip(aoi), diffVisParams, 'Rainfall outlook anomaly: GFS − CHIRPS mean (mm)', true, 0.8);
-Map.addLayer(roi, {color: 'red'}, 'ROI', false);
 
 var regionalMean = function(img, band, scale) {
   return img.select(band).reduceRegion({
@@ -243,22 +222,8 @@ if (SHOW_DIAGNOSTICS) {
 }
 
 // ==========================================
-// 4. SETTLEMENT, POPULATION, FACILITIES
+// 4. BOUNDARIES AND FACILITIES
 // ==========================================
-var ghslBuilt = ee.Image('JRC/GHSL/P2023A/GHS_BUILT_S/2025').select('built_surface').clip(roi);
-var settlementMasked = ghslBuilt.updateMask(ghslBuilt.gt(0));
-Map.addLayer(settlementMasked.clip(aoi), {min: 100, max: 400, palette: ['#ffffbe', '#fd8d3c', 'black']},
-  'GHSL Built-up Surface (2025)', true);
-
-var worldpop = ee.ImageCollection('WorldPop/GP/100m/pop')
-  .filter(ee.Filter.date('2020-01-01', '2020-12-31'))
-  .filterBounds(roi)
-  .mosaic()
-  .select('population')
-  .clip(roi);
-Map.addLayer(worldpop.updateMask(worldpop.gt(5)).clip(aoi),
-  {min: 5, max: 10, palette: ['blue', 'cyan', 'yellow', 'red']}, 'WorldPop population (2020)', false);
-
 Map.addLayer(aoi.style({color: '555555', fillColor: '00000000', width: 1}), {}, 'Administrative boundaries (AOI)', false);
 Map.addLayer(schools.filterBounds(roi), {color: '6a3d9a'}, 'Schools', false);
 Map.addLayer(health.filterBounds(roi), {color: 'e7298a'}, 'Health facilities', false);
@@ -318,7 +283,6 @@ try {
         'Set EXPORT_BASELINE = true once and run the export task.');
 }
 var baseline = hasBaselineAsset ? ee.Image(BASELINE_ASSET) : computeBaseline();
-print('Flood baseline bands:', baseline.bandNames());
 
 if (EXPORT_BASELINE) {
   var exportRegion = aoi.geometry().bounds();
@@ -361,7 +325,6 @@ var FLOOD_CLASSES = [
 Map.addLayer(freq.updateMask(freq.gt(0)).clip(aoi),
   {min: 0, max: 1, palette: ['f7fbff', '6baed6', '08306b']},
   'Flood frequency, same season ' + BASE_LABEL + ' (Sentinel-1)', false);
-Map.addLayer(flooded.selfMask().clip(aoi), {palette: 'darkblue'}, 'Flood extent (all water)', false, 0.8);
 Map.addLayer(floodClass.clip(aoi),
   {min: 1, max: FLOOD_CLASSES.length, palette: FLOOD_CLASSES.map(function(c) { return c[0]; })},
   'Current flood extent vs same-season baseline', true, 0.5);
@@ -378,9 +341,6 @@ Map.addLayer(paintProp('sm_rootzone_pctile'),
 Map.addLayer(paintProp('soil_deficit_mm'),
   {min: 0, max: 100, palette: ['f7f7f7', 'fdae61', 'd7191c', '67001f']},
   'County: soil water below normal, top 1 m (mm)', false, 0.8);
-Map.addLayer(paintProp('rain_30d_pct_of_normal'),
-  {min: 25, max: 175, palette: ['8c510a', 'd8b365', 'f7f7f7', '5ab4ac', '01665e']},
-  'County: 30-day rain, % of normal', false, 0.8);
 Map.addLayer(paintProp('p_dry_spell_7d_in_15d'),
   {min: 0, max: 1, palette: ['f7f7f7', 'fdae61', 'd7191c']},
   'County: chance of a 7-day dry spell (next 15 days)', false, 0.8);
@@ -482,7 +442,6 @@ var shownStations = stationsStyled
 Map.addLayer(shownStations.style({styleProperty: 'style'}), {}, 'Gauge stations: seasonal level status', true);
 
 //print('Latest station status:', stationsStyled.select(  ['station_uid', 'location_river_name', 'date', 'Water_Surface_Elevation_values_m', 'seasonal_median_m', 'seasonal_pctile', 'base_n_years', 'base_n_obs', 'level_status', 'minimium', 'maxmium', 'average', 'qc_status', 'uncertainty_m', 'days_since_pass']));
-print(shownStations.size())
 var hasCatchments = false;
 try {
   ee.data.getAsset(CATCHMENT_ASSET);
@@ -515,50 +474,17 @@ var getStationStats = function(geom, uid) {
     reducer: ee.Reducer.mean(), geometry: buf, scale: FLOOD_SAMPLE_SCALE, maxPixels: 1e10, tileScale: 4});
   var floodHist = floodHistBands.reduceRegion({
     reducer: ee.Reducer.mean(), geometry: buf, scale: FLOOD_HIST_SCALE, maxPixels: 1e10, tileScale: 4});
-  var pop = worldpop.rename('worldpop_buffer').reduceRegion({
-    reducer: ee.Reducer.sum(), geometry: buf, scale: 100, maxPixels: 1e9});
   var rain = gfsTotalPrec.rename('gfs_7d_mm').addBands(ecmwfTotalPrec.rename('ecmwf_7d_mm'))
     .reduceRegion({reducer: ee.Reducer.first(), geometry: geom, scale: 27830});
   var anom = gfsAnomaly.rename('gfs_minus_chirps_point_mm').reduceRegion({
     reducer: ee.Reducer.first(), geometry: geom, scale: 5000});
 
   var here = aoi.filterBounds(geom);
-  var exposure = ee.Dictionary({
+  var admin = ee.Dictionary({
     county_at_station: ee.Algorithms.If(here.size().gt(0),
       ee.Feature(here.first()).get(ADM2_FIELD), 'Outside AOI'),
-    counties_in_buffer: aoi.filterBounds(buf).aggregate_array(ADM2_FIELD).distinct().sort(),
-    n_schools: schools.filterBounds(buf).size(),
-    n_health: health.filterBounds(buf).size(),
-    n_buildings_a: buildingsA.filterBounds(buf).size(),
-    n_buildings_b: buildingsB.filterBounds(buf).size()
+    counties_in_buffer: aoi.filterBounds(buf).aggregate_array(ADM2_FIELD).distinct().sort()
   });
-  // At-risk figures (flooded now or in >= FREQ_RARE of baseline years) and a payam-by-payam breakdown
-  var schoolsR = riskImg.reduceRegions({collection: schools.filterBounds(buf), reducer: ee.Reducer.max(), scale: 30, tileScale: 4});
-  var healthR = riskImg.reduceRegions({collection: health.filterBounds(buf), reducer: ee.Reducer.max(), scale: 30, tileScale: 4});
-  var popRisk = worldpop.multiply(riskImg).rename('pop_risk').reduceRegion({
-    reducer: ee.Reducer.sum(), geometry: buf, scale: 100, maxPixels: 1e9, tileScale: 4});
-  var bldA = buildingsA.filterBounds(buf);
-  var nBldA = bldA.size();
-  var bldRisk = ee.Number(ee.Algorithms.If(nBldA.lt(40000),
-    riskImg.reduceRegions({collection: bldA, reducer: ee.Reducer.max(), scale: 30, tileScale: 8})
-      .filter(ee.Filter.gt('max', 0)).size(), -1));
-  var payamRows = aoi.filterBounds(buf).limit(16).map(function(pf) {
-    var pg = pf.geometry().intersection(buf, 200);
-    var pop = worldpop.rename('p').reduceRegion({reducer: ee.Reducer.sum(), geometry: pg, scale: 100, maxPixels: 1e9, tileScale: 4}).get('p');
-    var popR = worldpop.multiply(riskImg).rename('p').reduceRegion({reducer: ee.Reducer.sum(), geometry: pg, scale: 100, maxPixels: 1e9, tileScale: 4}).get('p');
-    return ee.Feature(null, {
-      payam: pf.get(ADM3_FIELD), county: pf.get(ADM2_FIELD),
-      pop: pop, pop_risk: popR,
-      bld: bldA.filterBounds(pg).size(),
-      sch: schoolsR.filterBounds(pg).size(), sch_r: schoolsR.filterBounds(pg).filter(ee.Filter.gt('max', 0)).size(),
-      hl: healthR.filterBounds(pg).size(), hl_r: healthR.filterBounds(pg).filter(ee.Filter.gt('max', 0)).size()
-    });
-  });
-  exposure = exposure.set('n_schools_risk', schoolsR.filter(ee.Filter.gt('max', 0)).size())
-    .set('n_health_risk', healthR.filter(ee.Filter.gt('max', 0)).size())
-    .set('pop_risk', popRisk.get('pop_risk'))
-    .set('n_buildings_a_risk', bldRisk)
-    .set('payam_rows', payamRows.toList(16).map(function(x) { return ee.Feature(x).toDictionary(); }));
 
   var catchFc = hasCatchments
     ? catchments.filter(ee.Filter.eq('station_uid', uid))
@@ -573,8 +499,8 @@ var getStationStats = function(geom, uid) {
     ee.Dictionary({})
   ));
 
-  return flood.combine(floodHist).combine(pop).combine(rain).combine(anom)
-    .combine(exposure).combine(catchStats)
+  return flood.combine(floodHist).combine(rain).combine(anom)
+    .combine(admin).combine(catchStats)
     .set('gfs_minus_chirps_regional_mm', meanDifference);
 };
 
@@ -609,8 +535,6 @@ var medianLag = function(uid) {
 
 var STAT_KEYS = [
   'county_at_station', 'counties_in_buffer',
-  'n_schools', 'n_health', 'n_buildings_a', 'n_buildings_b', 'worldpop_buffer',
-  'n_schools_risk', 'n_health_risk', 'n_buildings_a_risk', 'pop_risk',
   'flood_fraction', 'ff_normal', 'ff_recurrent', 'ff_occasional', 'ff_unusual', 'ff_drier', 'ff_nobase',
   'flood_area_now_km2', 'flood_hist_mean_km2', 'flood_hist_min_km2', 'flood_hist_max_km2',
   'flood_rank_pctile', 'flood_years_used',
@@ -620,11 +544,6 @@ var STAT_KEYS = [
 var STAT_LABELS = {
   county_at_station: 'County (' + ADM2_FIELD + ') at station',
   counties_in_buffer: 'Counties within ' + BUF_KM + ' km',
-  n_schools: 'Schools within ' + BUF_KM + ' km',
-  n_health: 'Health facilities within ' + BUF_KM + ' km',
-  n_buildings_a: 'Buildings within ' + BUF_KM + ' km (' + BUILDINGS_A_LABEL + ')',
-  n_buildings_b: 'Buildings within ' + BUF_KM + ' km (' + BUILDINGS_B_LABEL + ')',
-  worldpop_buffer: 'WorldPop population (2020), ' + BUF_KM + ' km radius',
   flood_fraction: 'Flooded now (share of ' + BUF_KM + ' km radius)',
   ff_normal: '  normally flooded at this time of year',
   ff_recurrent: '  recurrent flooding',
@@ -641,8 +560,6 @@ var STAT_LABELS = {
   catch_gfs_anom_mm: 'GFS − CHIRPS mean, upstream catchment (mm)',
   catchment_area_km2: 'Upstream catchment area (km²)'
 };
-var ADMIN_KEYS = ['county_at_station', 'counties_in_buffer'];
-var EXPOSURE_KEYS = ['n_schools', 'n_health', 'n_buildings_a', 'n_buildings_b', 'worldpop_buffer'];
 var RAIN_KEYS = ['gfs_7d_mm', 'ecmwf_7d_mm', 'gfs_minus_chirps_point_mm', 'gfs_minus_chirps_regional_mm'];
 var CATCH_KEYS = ['catch_gfs_7d_mm', 'catch_ecmwf_7d_mm', 'catch_gfs_anom_mm', 'catchment_area_km2'];
 var FLOOD_KEYS = ['flood_fraction', 'ff_normal', 'ff_recurrent', 'ff_occasional', 'ff_unusual', 'ff_nobase', 'ff_drier'];
@@ -779,10 +696,7 @@ var METHOD_TEXT = [
     'probabilities are the share of members showing the event; a day is wet when most of the county gets ' +
     'rain. Confidence reflects member agreement, not verified accuracy. Deficits are graded by how much of ' +
     'them the next two weeks of rain could refill: severe < 25%, moderate 25–75%, easing ≥ 75%. Local soils ' +
-    'can be dry while river flooding from upstream continues: the land model does not include river overflow.'],
-  ['Exposure', 'Schools, health facilities and buildings are counted within ' + BUF_KM + ' km of the station. ' +
-    BUILDINGS_A_LABEL + ' and ' + BUILDINGS_B_LABEL + ' are separate footprint datasets that overlap, so the ' +
-    'two building counts are alternatives, not additive. Counties come from the AOI field ' + ADM2_FIELD + '.']
+    'can be dry while river flooding from upstream continues: the land model does not include river overflow.']
 ];
 var methodBody = ui.Panel({style: {shown: false, margin: '4px 0 0 0'}});
 METHOD_TEXT.forEach(function(m) {
@@ -801,145 +715,6 @@ var methodButton = ui.Button({
 var methodPanel = ui.Panel({widgets: [methodButton, methodBody],
   style: {padding: '6px 10px', margin: '0 0 8px 0', border: '1px solid #ddd'}});
 
-var SCENARIOS = {"Abyei Region":[723,1125,2170,313],"Juba":[13095,20369,39283,5668],"Kajo-keji":[3656,5687,10968,1583],"Lainya":[446,693,1337,193],"Morobo":[464,721,1391,201],"Terekeka":[2471,3843,7412,1069],"Yei":[1219,1896,3657,528],"Budi":[407,633,1221,176],"Ikotos":[413,643,1240,179],"Kapoeta East":[658,1023,1973,285],"Kapoeta North":[601,935,1803,260],"Kapoeta South":[433,674,1300,188],"Lafon":[622,968,1867,269],"Magwi":[1084,1686,3252,469],"Torit":[275,427,824,119],"Akobo":[10941,17020,32824,4736],"Ayod":[18552,28858,55655,8030],"Bor South":[28774,44760,86323,12455],"Canal/Pigi":[9699,15088,29098,4198],"Duk":[13231,20582,39694,5727],"Fangak":[36008,56013,108025,15586],"Nyirol":[9578,14899,28734,4146],"Pibor":[35634,55430,106901,15424],"Pochalla":[4234,6586,12702,1833],"Twic East":[23245,36159,69735,10062],"Uror":[771,1200,2314,334],"Awerial":[1999,3109,5996,865],"Cueibet":[3076,4785,9228,1332],"Rumbek Centre":[24492,38099,73477,10602],"Rumbek East":[11349,17654,34047,4913],"Rumbek North":[11215,17445,33644,4854],"Wulu":[1319,2052,3957,571],"Yirol East":[11537,17946,34610,4994],"Yirol West":[22730,35358,68191,9839],"Aweil Centre":[364,566,1092,157],"Aweil East":[1639,2549,4916,709],"Aweil North":[3727,5797,11180,1613],"Aweil South":[571,888,1713,247],"Aweil West":[864,1344,2592,374],"Abiemnhom":[1367,2127,4102,592],"Guit":[3888,6048,11664,1683],"Koch":[12999,20221,38998,5627],"Leer":[14888,23159,44664,6444],"Mayendit":[13551,21080,40654,5866],"Mayom":[7471,11622,22414,3234],"Panyijiar":[20175,31383,60524,8733],"Pariang":[3124,4860,9373,1352],"Rubkona":[28002,43558,84005,12121],"Baliet":[1960,3049,5880,848],"Fashoda":[4020,6254,12061,1740],"Longochuk":[2917,4538,8752,1263],"Luakpiny/Nasir":[11575,18005,34724,5010],"Maban":[420,654,1261,182],"Maiwut":[2369,3685,7107,1025],"Malakal":[14001,21779,42002,6060],"Manyo":[7178,11165,21533,3107],"Melut":[8403,13071,25208,3637],"Panyikang":[5059,7870,15178,2190],"Renk":[15954,24817,47861,6906],"Ulang":[5205,8096,15614,2253],"Gogrial East":[3336,5189,10007,1444],"Gogrial West":[1384,2153,4152,599],"Tonj East":[1724,2682,5172,746],"Tonj North":[6289,9783,18867,2722],"Tonj South":[472,734,1416,204],"Twic":[15501,24112,46502,6709],"Jur River":[1144,1779,3431,495],"Raja":[340,529,1020,147],"Wau":[5398,8397,16194,2337],"Ezo":[550,855,1649,238],"Ibba":[260,405,781,113],"Maridi":[429,668,1288,186],"Mundri East":[402,625,1205,174],"Mundri West":[191,297,573,83],"Mvolo":[3036,4723,9109,1314],"Nagero":[265,412,795,115],"Nzara":[319,496,957,138],"Tambura":[478,744,1435,207],"Yambio":[656,1021,1969,284]};
-var SETTLE = {"Ayod":{"Ayod":{"n":2,"pop":1800,"fl":0,"hg":1000,"st":800},"Kuach-deng":{"n":3,"pop":24300,"fl":0,"hg":8300,"st":16000},"Kurwai":{"n":2,"pop":800,"fl":800,"hg":0,"st":0},"Mogok":{"n":2,"pop":3800,"fl":0,"hg":2400,"st":1400},"Pagil":{"n":6,"pop":24100,"fl":22500,"hg":0,"st":1600},"Pajiek":{"n":6,"pop":12200,"fl":8500,"hg":2000,"st":1700},"Wau":{"n":1,"pop":700,"fl":0,"hg":700,"st":0}},"Duk":{"Ageer":{"n":1,"pop":2200,"fl":0,"hg":2200,"st":0},"Dongchak":{"n":3,"pop":2600,"fl":1300,"hg":1300,"st":0},"Padiet":{"n":4,"pop":39500,"fl":1000,"hg":9600,"st":28900},"Pagak":{"n":4,"pop":12000,"fl":1800,"hg":5700,"st":4500},"Panyang":{"n":3,"pop":9100,"fl":0,"hg":6200,"st":2900},"Payuel":{"n":4,"pop":23100,"fl":0,"hg":12300,"st":10800}},"Fangak":{"Manajang":{"n":10,"pop":27300,"fl":7000,"hg":0,"st":20300},"Mareang":{"n":3,"pop":9140,"fl":600,"hg":0,"st":8540},"Old Fangak":{"n":2,"pop":3000,"fl":3000,"hg":0,"st":0},"Paguir":{"n":4,"pop":17360,"fl":1100,"hg":0,"st":16260},"Phom":{"n":1,"pop":0,"fl":0,"hg":0,"st":0}},"Guit":{"Guit":{"n":1,"pop":5600,"fl":5600,"hg":0,"st":0},"Kedad":{"n":3,"pop":3700,"fl":3700,"hg":0,"st":0},"Kuach":{"n":9,"pop":18500,"fl":2800,"hg":14200,"st":1500},"Kuerguini":{"n":7,"pop":20040,"fl":8170,"hg":11870,"st":0},"Niemni":{"n":5,"pop":13700,"fl":7900,"hg":0,"st":5800},"Nyathoar":{"n":3,"pop":3650,"fl":3650,"hg":0,"st":0},"Wathnyona":{"n":3,"pop":8800,"fl":7800,"hg":1000,"st":0}},"Koch":{"Boaw":{"n":2,"pop":15197,"fl":15197,"hg":0,"st":0},"Gany":{"n":2,"pop":7681,"fl":0,"hg":7681,"st":0},"Jaak":{"n":8,"pop":33479,"fl":19047,"hg":14432,"st":0},"Kuachlual":{"n":1,"pop":12382,"fl":12382,"hg":0,"st":0},"Ngony":{"n":3,"pop":18886,"fl":3900,"hg":14986,"st":0},"Norbor":{"n":1,"pop":4700,"fl":0,"hg":4700,"st":0},"Pakur":{"n":1,"pop":3680,"fl":0,"hg":3680,"st":0}},"Leer":{"Adok":{"n":6,"pop":15600,"fl":5000,"hg":10600,"st":0},"Bou":{"n":1,"pop":1400,"fl":1400,"hg":0,"st":0},"Guat":{"n":1,"pop":4400,"fl":0,"hg":4400,"st":0},"Juong Kang":{"n":2,"pop":20000,"fl":100,"hg":19900,"st":0},"Leer":{"n":2,"pop":12900,"fl":0,"hg":12900,"st":0},"Padeah":{"n":3,"pop":2900,"fl":0,"hg":2900,"st":0},"Pilieny":{"n":3,"pop":13100,"fl":2800,"hg":10300,"st":0},"Yang":{"n":3,"pop":9400,"fl":0,"hg":9400,"st":0}},"Mayendit":{"Bor 2":{"n":2,"pop":4700,"fl":0,"hg":4700,"st":0},"Dablual":{"n":5,"pop":13300,"fl":7000,"hg":6300,"st":0},"Rubkuay":{"n":9,"pop":25700,"fl":0,"hg":25700,"st":0},"Tutnyang":{"n":4,"pop":11800,"fl":2500,"hg":9300,"st":0}},"Panyijiar":{"Ganyliel":{"n":2,"pop":4100,"fl":2300,"hg":1800,"st":0},"Kol":{"n":2,"pop":27600,"fl":27600,"hg":0,"st":0},"Mayom 2":{"n":1,"pop":4800,"fl":4800,"hg":0,"st":0},"Nyal":{"n":5,"pop":22100,"fl":3200,"hg":15000,"st":3900},"Pachaar":{"n":3,"pop":7900,"fl":1200,"hg":2600,"st":4100},"Pachak":{"n":3,"pop":14300,"fl":10100,"hg":4200,"st":0},"Pachienjok":{"n":3,"pop":8900,"fl":5700,"hg":3200,"st":0},"Panyijiar":{"n":1,"pop":1800,"fl":0,"hg":1800,"st":0},"Thoarnhoum":{"n":2,"pop":9700,"fl":2200,"hg":0,"st":7500},"Tiap":{"n":1,"pop":6100,"fl":6100,"hg":0,"st":0}},"Twic East":{"Ajuong":{"n":1,"pop":11100,"fl":0,"hg":0,"st":11100},"Kongor":{"n":2,"pop":21300,"fl":0,"hg":0,"st":21300},"Lith":{"n":3,"pop":10950,"fl":9200,"hg":0,"st":1750},"Nyuak":{"n":3,"pop":16800,"fl":1600,"hg":2200,"st":13000},"Pakeer":{"n":2,"pop":14900,"fl":1300,"hg":0,"st":13600}}};
-var FLOOD_HISTORY = {"Abyei Region":{"a":{"2024":24468}},"Akobo":{"a":{"2021":13986,"2024":97730,"2025":17652}},"Aweil Centre":{"a":{"2021":1800,"2022":45288,"2024":48864}},"Aweil East":{"a":{"2021":40000,"2022":135030,"2024":91128}},"Aweil North":{"a":{"2022":14041,"2024":30846,"2025":16820}},"Aweil South":{"a":{"2021":23000,"2022":45246,"2024":85302}},"Aweil West":{"a":{"2022":12158,"2024":30168}},"Awerial":{"a":{"2025":8130}},"Ayod":{"a":{"2021":55000,"2024":26700,"2025":57270},"d":{"2021-07":39292,"2021-08":420,"2022-10":23400,"2024-11":8951,"2025-09":34586}},"Baliet":{"a":{"2022":13152}},"Bor South":{"a":{"2021":42051,"2024":2946,"2025":76000},"d":{"2021-09":574,"2023-11":5672,"2024-08":4233}},"Canal/Pigi":{"a":{"2021":35462,"2024":39971,"2025":25500},"d":{"2021-09":4496,"2025-09":3488}},"Cueibet":{"a":{"2021":33000,"2022":68988,"2024":52395,"2025":13655}},"Duk":{"a":{"2021":45000,"2024":16771,"2025":22548},"d":{"2022-10":8566}},"Ezo":{"a":{"2022":600}},"Fangak":{"a":{"2021":73191,"2022":17669,"2024":154005,"2025":145316},"d":{"2020-12":50000,"2021-02":38457,"2021-03":32286,"2021-07":15000,"2024-07":6987,"2024-08":7270,"2024-09":6500,"2025-08":4470,"2025-11":38199}},"Fashoda":{"a":{"2021":13476,"2024":2620,"2025":8690},"d":{"2021-04":8172,"2024-11":3619}},"Gogrial East":{"a":{"2022":46583,"2024":25218}},"Gogrial West":{"a":{"2021":13000,"2022":71821,"2024":48828}},"Guit":{"a":{"2021":8000,"2024":5010,"2025":3336},"d":{"2020-08":3082,"2021-08":395,"2021-11":7818,"2024-10":1575,"2025-11":2311}},"Ibba":{"a":{"2022":7524}},"Juba":{"a":{"2021":10000,"2024":13320,"2025":16000},"d":{"2021-11":340}},"Jur River":{"a":{"2021":10000,"2022":8767,"2024":26850}},"Koch":{"a":{"2021":2898,"2024":36278,"2025":47984},"d":{"2021-08":162,"2021-09":2895,"2021-10":3504,"2021-11":306,"2024-11":14142}},"Lafon":{"a":{"2024":18178}},"Leer":{"a":{"2021":41000,"2022":48295,"2024":6611,"2025":62796},"d":{"2020-10":19717,"2021-06":933,"2021-07":1391,"2021-08":1070,"2021-10":2556,"2022-02":364,"2024-11":4223,"2025-08":3981}},"Longochuk":{"a":{"2021":31000,"2025":15000}},"Luakpiny/Nasir":{"a":{"2021":20000,"2022":3402,"2024":13800}},"Maban":{"a":{"2022":31452}},"Magwi":{"a":{"2022":2537}},"Maiwut":{"a":{"2021":18000,"2024":24213,"2025":10416}},"Malakal":{"a":{"2021":5000,"2025":5784},"d":{"2021-03":924,"2021-08":4119,"2021-09":3672,"2021-10":1962,"2021-11":384,"2024-10":6156,"2025-09":11090,"2025-10":740}},"Manyo":{"a":{"2022":24540,"2024":19236,"2025":18540},"d":{"2021-04":2532,"2022-09":9563}},"Mayendit":{"a":{"2021":31000,"2022":17004,"2024":23963,"2025":58438},"d":{"2024-11":1682,"2024-12":1413}},"Mayom":{"a":{"2021":60000,"2024":42844}},"Melut":{"a":{"2021":14872,"2025":21135},"d":{"2021-01":1500,"2021-10":14597,"2022-11":8590}},"Mundri East":{"a":{"2022":29946}},"Mundri West":{"a":{"2022":41374,"2024":1530}},"Mvolo":{"a":{"2022":31959,"2025":15780}},"Nyirol":{"a":{"2022":8832,"2024":0,"2025":16500}},"Nzara":{"a":{"2024":1125}},"Panyijiar":{"a":{"2021":44836,"2022":6420,"2024":56318,"2025":82548},"d":{"2021-08":180,"2021-09":25084,"2022-09":6876,"2024-06":4476,"2024-07":468,"2024-08":402,"2024-11":14764,"2025-08":26496,"2025-10":10652}},"Panyikang":{"a":{"2021":31000,"2024":39680,"2025":15140},"d":{"2021-01":13400,"2021-10":23299,"2025-09":2948}},"Pariang":{"d":{"2022-02":330}},"Pibor":{"a":{"2024":0,"2025":146851}},"Pochalla":{"a":{"2022":31326,"2024":15335,"2025":22477}},"Renk":{"a":{"2021":8000,"2022":18581,"2025":1500},"d":{"2022-02":10243,"2022-09":16036,"2023-09":4256,"2024-08":39736}},"Rubkona":{"a":{"2021":32648,"2022":52247,"2024":28000,"2025":1000},"d":{"2021-03":285,"2021-04":364,"2021-06":169,"2021-08":14962,"2021-09":3054,"2021-10":3418,"2021-11":3355,"2021-12":537,"2022-01":3883,"2022-02":416,"2022-03":5734,"2022-04":921,"2022-05":5388,"2022-10":2414,"2022-11":934,"2022-12":1573,"2023-01":587,"2023-03":1178,"2023-04":258,"2023-05":125,"2024-07":458,"2024-11":4844,"2024-12":1597}},"Rumbek Centre":{"a":{"2025":88865}},"Rumbek East":{"a":{"2021":15000,"2024":93459,"2025":22655}},"Rumbek North":{"a":{"2021":12000,"2025":45225}},"Terekeka":{"a":{"2024":8503,"2025":8505}},"Tonj East":{"a":{"2021":10000,"2022":31785,"2024":15000,"2025":5634}},"Tonj North":{"a":{"2022":12207,"2024":30000}},"Tonj South":{"a":{"2022":16693,"2024":15600}},"Twic":{"a":{"2022":29044,"2024":24000,"2025":4944}},"Twic East":{"a":{"2021":58069,"2024":55349,"2025":101675},"d":{"2025-08":11516}},"Uror":{"a":{"2024":24516}},"Wulu":{"a":{"2025":5570}},"Yirol East":{"a":{"2021":1398,"2025":26155},"d":{"2021-08":431,"2024-11":1683}},"Yirol West":{"a":{"2025":87830}}};
-var HIST_MONTHS = [];
-for (var hy = 2020; hy <= 2025; hy++) { for (var hm = 1; hm <= 12; hm++) { HIST_MONTHS.push(hy + '-' + (hm < 10 ? '0' : '') + hm); } }
-var normName = function(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]/g, ''); };
-var byNorm = function(obj) { var o = {}; Object.keys(obj).forEach(function(k) { o[normName(k)] = obj[k]; }); return o; };
-var SCEN_N = byNorm(SCENARIOS), SETTLE_N = byNorm(SETTLE), HIST_N = byNorm(FLOOD_HISTORY);
-var COUNTY_ALIAS = {abyeiadministrativearea: 'abyeiregion', panyijar: 'panyijiar', mayiendit: 'mayendit',
-                    pariangruweng: 'pariang', kajokeji: 'kajokeji'};
-var cKey = function(c) { var k = normName(c); return COUNTY_ALIAS[k] || k; };
-var ADM3_FIELD = 'ADM3_EN';
-
-// "At risk" = flooded now OR flooded in at least FREQ_RARE of baseline years (same season)
-var riskImg = flooded.max(freq.gte(FREQ_RARE).and(hasBase)).rename('risk');
-var GRIP_ROADS = 'projects/sat-io/open-datasets/GRIP4/Africa';
-
-var fmtN = function(v) { return (typeof v === 'number' && !isNaN(v)) ? Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',') : 'n/a'; };
-var fmtK = function(v, d) { return (typeof v === 'number' && !isNaN(v)) ? v.toFixed(d === undefined ? 1 : d) : 'n/a'; };
-
-var infraPanel = ui.Panel({style: {padding: '6px 10px', margin: '0 0 8px 0', border: '1px solid #ddd'}});
-infraPanel.add(ui.Label('Click the map to see flood-affected figures, scenarios and infrastructure at risk by payam.',
-  {fontSize: '11px', color: 'gray'}));
-
-var showPayam = function(point) {
-  infraPanel.clear();
-  infraPanel.add(ui.Label('Loading payam figures...', {fontSize: '11px', color: 'gray'}));
-  var feat = aoi.filterBounds(point).first();
-  feat.evaluate(function(f, err) {
-    infraPanel.clear();
-    if (err || !f) { infraPanel.add(ui.Label('No payam at this point.', {fontSize: '11px', color: 'gray'})); return; }
-    var pr = f.properties;
-    var payamName = pr[ADM3_FIELD] || pr.Payam || pr.payam || pr.NAME || 'Payam';
-    var county = pr[ADM2_FIELD];
-    var ck = cKey(county);
-    var H = function(t) { infraPanel.add(ui.Label(t, {fontSize: '12px', fontWeight: 'bold', margin: '6px 4px 1px 4px'})); };
-    var T = function(t, color) { infraPanel.add(ui.Label(t, {fontSize: '12px', margin: '1px 4px', color: color || 'black'})); };
-    H(payamName + ' payam, ' + county + ' County' + (pr.ADM1_EN ? ', ' + pr.ADM1_EN : ''));
-
-    // --- previous assessments (flood-affected people) ---
-    var h = HIST_N[ck];
-    H('People affected by floods, previous assessments (county)');
-    if (h && h.a) {
-      var parts = [];
-      [2021, 2022, 2024, 2025].forEach(function(y) {
-        parts.push(y + ': ' + (h.a[y] !== undefined ? fmtN(h.a[y]) : 'not listed'));
-      });
-      T(parts.join(' | '));
-    } else { T('No assessed flood-affected figures for this county in the source files.', 'gray'); }
-    // --- 2026 plan scenarios ---
-    var sc = SCEN_N[ck];
-    H('Flood scenarios, 2026 Floods & Drought Plan (county, people affected)');
-    if (sc) {
-      T('Scenario 1 (lower): ' + fmtN(sc[0]));
-      T('Scenario 2 (planning): ' + fmtN(sc[1]));
-      T('Scenario 3 (severe): ' + fmtN(sc[2]));
-      T('Displaced in the planning case: ' + fmtN(sc[3]));
-      infraPanel.add(ui.Label('Planning figures, not forecasts or probabilities. Scenarios 1 and 3 apply the plan\'s state coefficients to the county planning case.',
-        {fontSize: '10px', color: 'gray', margin: '1px 4px'}));
-    } else { T('Not available for this county.', 'gray'); }
-
-    // --- settlements assessed Sept 2025 ---
-    var st = SETTLE_N[ck];
-    H('Settlements assessed Sept 2025 (' + payamName + ')');
-    var sp = null;
-    if (st) { Object.keys(st).forEach(function(k) { if (normName(k) === normName(payamName)) sp = st[k]; }); }
-    if (sp) {
-      T(sp.n + ' settlements, ' + fmtN(sp.pop) + ' people: flooded settlements ' + fmtN(sp.fl) +
-        ', high ground ' + fmtN(sp.hg) + ', small towns ' + fmtN(sp.st));
-    } else if (st) {
-      T('No assessed settlement in this payam.', 'gray');
-    }
-    if (st) {
-      var cn = 0, cp = 0, cf = 0, ch = 0, cs = 0;
-      Object.keys(st).forEach(function(k) { cn += st[k].n; cp += st[k].pop; cf += st[k].fl; ch += st[k].hg; cs += st[k].st; });
-      T('Settlements assessed Sept 2025, ' + county + ' County: ' + cn + ' settlements; ' + fmtN(cp) + ' people; ' +
-        fmtN(cf) + ' flooded / ' + fmtN(ch) + ' high ground / ' + fmtN(cs) + ' small towns');
-    } else { T('County not covered by the settlement assessment.', 'gray'); }
-
-    // --- infrastructure at risk (live, this payam) ---
-    H('Infrastructure at risk of flooding (flooded now or in >= ' + (FREQ_RARE * 100) + '% of years)');
-    var lbl1 = ui.Label('Settlement area, schools, health facilities: loading...', {fontSize: '12px', margin: '1px 4px'});
-    var lbl2 = ui.Label('Buildings and roads: loading...', {fontSize: '12px', margin: '1px 4px'});
-    infraPanel.add(lbl1); infraPanel.add(lbl2);
-    var g = ee.Feature(feat).geometry();
-    var cnt = function(fc) {
-      var s = riskImg.reduceRegions({collection: fc.filterBounds(g), reducer: ee.Reducer.max(), scale: 30, tileScale: 4});
-      return {total: s.size(), risk: s.filter(ee.Filter.gt('max', 0)).size()};
-    };
-    var sch = cnt(schools), hl = cnt(health);
-    var area = ee.Image.pixelArea().divide(1e6);
-    var aRes = area.rename('a').addBands(area.multiply(riskImg).rename('a_risk'))
-      .addBands(ghslBuilt.divide(1e6).rename('b')).addBands(ghslBuilt.divide(1e6).multiply(riskImg).rename('b_risk'))
-      .reduceRegion({reducer: ee.Reducer.sum(), geometry: g, scale: 100, maxPixels: 1e10, tileScale: 8});
-    ee.Dictionary({sch_t: sch.total, sch_r: sch.risk, hl_t: hl.total, hl_r: hl.risk, a: aRes}).evaluate(function(d, e1) {
-      if (e1 || !d) { lbl1.setValue('Settlement area, schools, health facilities: not available (' + e1 + ')'); return; }
-      lbl1.setValue('Built-up (settlement) area: ' + fmtK(d.a.b) + ' km2, of which ' + fmtK(d.a.b_risk) + ' km2 at risk | ' +
-        'payam area ' + fmtN(d.a.a) + ' km2, ' + fmtN(d.a.a_risk) + ' km2 at risk | ' +
-        'schools: ' + fmtN(d.sch_t) + ' (' + fmtN(d.sch_r) + ' at risk) | ' +
-        'health facilities: ' + fmtN(d.hl_t) + ' (' + fmtN(d.hl_r) + ' at risk)');
-    });
-    var lblC = ui.Label('Health facilities and schools (counts), county: loading...', {fontSize: '12px', margin: '1px 4px'});
-    infraPanel.add(lblC);
-    var cg = aoi.filter(ee.Filter.eq(ADM2_FIELD, county)).geometry();
-    var cnt2 = function(fc) {
-      var s2 = riskImg.reduceRegions({collection: fc.filterBounds(cg), reducer: ee.Reducer.max(), scale: 30, tileScale: 4});
-      return {total: s2.size(), risk: s2.filter(ee.Filter.gt('max', 0)).size()};
-    };
-    var hc = cnt2(health), sc2 = cnt2(schools);
-    ee.Dictionary({ht: hc.total, hr: hc.risk, st: sc2.total, sr: sc2.risk}).evaluate(function(d, e3) {
-      if (e3 || !d) { lblC.setValue('Health facilities and schools, county: not available (' + e3 + ')'); return; }
-      lblC.setValue('Health facilities (counts): ' + fmtN(d.ht) + ' in the county, ' + fmtN(d.hr) + ' on flood-prone ground | ' +
-        'Schools (counts): ' + fmtN(d.st) + ' in the county, ' + fmtN(d.sr) + ' on flood-prone ground');
-    });
-    var bA = buildingsA.filterBounds(g);
-    var nB = bA.size();
-    var bRisk = ee.Number(ee.Algorithms.If(nB.lt(40000),
-      riskImg.reduceRegions({collection: bA, reducer: ee.Reducer.max(), scale: 30, tileScale: 8})
-        .filter(ee.Filter.gt('max', 0)).size(), -1));
-    var rd = ee.FeatureCollection(GRIP_ROADS).filterBounds(g);
-    var roadKm = rd.map(function(r) { return r.set('len_m', r.geometry().length(10)); }).aggregate_sum('len_m').divide(1000);
-    var roadRisk = ee.Image().byte().paint(rd, 1, 1).unmask(0).multiply(riskImg)
-      .reduceRegion({reducer: ee.Reducer.sum(), geometry: g, scale: 100, maxPixels: 1e10, tileScale: 8}).values().get(0);
-    ee.Dictionary({nb: nB, br: bRisk, km: roadKm, kr: roadRisk}).evaluate(function(d, e2) {
-      if (e2 || !d) { lbl2.setValue('Buildings and roads: not available (' + e2 + ')'); return; }
-      lbl2.setValue('Buildings (' + BUILDINGS_A_LABEL + '): ' + fmtN(d.nb) + ' (' +
-        (d.br >= 0 ? fmtN(d.br) + ' at risk' : 'at-risk count skipped, too many') + ') | ' +
-        'roads (GRIP4): ' + fmtK(d.km) + ' km, about ' + fmtK((d.kr || 0) * 0.1) + ' km at risk');
-    });
-  });
-};
-
-// County bulletin panel
-var countyPanel = ui.Panel({style: {padding: '6px 10px', margin: '0 0 8px 0', border: '1px solid #ddd'}});
-countyPanel.add(ui.Label('Click the map to see the county bulletin.', {fontSize: '11px', color: 'gray'}));
-
-var r0 = function(v) { return (typeof v === 'number') ? Math.round(v) : 'n/a'; };
-var pc = function(v) { return (typeof v === 'number') ? Math.round(v * 100) + '%' : 'n/a'; };
-
 // County -> nearest / upstream river gauge (from county_station_link, refreshed each nightly run)
 var gaugeByCounty = {};
 ee.FeatureCollection(COUNTY_GAUGE_ASSET).evaluate(function (fc, err) {
@@ -949,69 +724,6 @@ ee.FeatureCollection(COUNTY_GAUGE_ASSET).evaluate(function (fc, err) {
 });
 var RELATION_TXT = {upstream: 'upstream', downstream: 'downstream', local: 'in the county\u2019s sub-basin',
                    'same-river': 'same river', nearest: 'nearest gauge, off-basin'};
-
-var showCounty = function(point) {
-  countyPanel.clear();
-  countyPanel.add(ui.Label('Loading county bulletin...', {fontSize: '11px', color: 'gray'}));
-  countyFc.filterBounds(point).first().evaluate(function(f, err) {
-    countyPanel.clear();
-    if (err || !f) {
-      countyPanel.add(ui.Label('No county bulletin at this point.', {fontSize: '11px', color: 'gray'}));
-      return;
-    }
-    var q = f.properties;
-    var L = function(t, color, bold) {
-      countyPanel.add(ui.Label(t, {fontSize: '12px', margin: '1px 4px', color: color || 'black',
-                                   fontWeight: bold ? 'bold' : 'normal'}));
-    };
-    L(q.county + ' County, ' + q.state, null, true);
-    if (q.data_end_date) {
-      L('Antecedent conditions to ' + q.data_end_date + ' (' + (q.data_source || 'ERA5-Land') + ')', 'gray');
-      L('Root-zone soil: ' + (q.soil_rootzone_class || 'n/a') + ' (percentile ' + r0(q.sm_rootzone_pctile) + ')');
-      if (typeof q.soil_deficit_mm === 'number') {
-        L('Soil water below normal (top 1 m): ' + r0(q.soil_deficit_mm) + ' mm');
-      }
-      L('30-day rain: ' + r0(q.rain_30d_mm) + ' mm, ' + r0(q.rain_30d_pct_of_normal) + '% of normal');
-      L('30-day ET ' + r0(q.et_30d_mm) + ' mm; runoff ' + r0(q.runoff_30d_mm) + ' mm; water balance ' +
-        r0(q.wb_30d_mm) + ' mm');
-    } else {
-      L('Antecedent conditions not available in this bulletin.', 'gray');
-    }
-    if (q.run_utc) {
-      L('Outlook: ECMWF ensemble (' + r0(q.n_members) + ' members), run ' + q.run_utc + ' UTC', 'gray');
-      L('Week 1 rain: ' + r0(q.week1_rain_median_mm) + ' mm (likely ' + r0(q.week1_rain_p20_mm) + '–' +
-        r0(q.week1_rain_p80_mm) + ' mm)');
-      L('Week 2 rain: ' + r0(q.week2_rain_median_mm) + ' mm (likely ' + r0(q.week2_rain_p20_mm) + '–' +
-        r0(q.week2_rain_p80_mm) + ' mm)');
-      L('Chance of a 7-day dry spell in 15 days: ' + pc(q.p_dry_spell_7d_in_15d));
-      L('Chance of a 3-day wet spell in week 1: ' + pc(q.p_wet_spell_3d_week1));
-      L('Chance of ≥ 50 mm in week 1: ' + pc(q.p_heavy_50mm_week1));
-      L('Windows: ' + (q.spell_windows || 'n/a'));
-    } else {
-      L('Spell outlook not available in this bulletin.', 'gray');
-    }
-    var adv = q.advisory_flags || 'no flag';
-    L('Advisory: ' + adv, adv.indexOf('WATCH') >= 0 ? '#d7191c' : (adv.indexOf('STRESS') >= 0 ? '#e66101' : 'black'), true);
-    // nearest / upstream river gauge for this county (even when no station is within 25 km)
-    var g = gaugeByCounty[q.county];
-    if (g && g.station_uid) {
-      var gname = g.river || g.station_name || g.station_uid;
-      var rel = RELATION_TXT[g.relation] || g.relation;
-      var where = (typeof g.distance_km === 'number') ? Math.round(g.distance_km) + ' km ' + rel : rel;
-      L('River gauge: ' + gname + ' (' + where + ', ' + (g.confidence || 'indicative') + ')', '#0b6a3c', true);
-      var lvl = (typeof g.last_level_m === 'number') ? g.last_level_m.toFixed(2) + ' m' : 'n/a';
-      var detail = lvl + ' \u00b7 ' + (g.flood_status || '') +
-        ((typeof g.seasonal_pctile === 'number') ? ' \u00b7 ' + Math.round(g.seasonal_pctile) + 'th pct' : '') +
-        ((typeof g.rate_m_per_day === 'number') ? ' \u00b7 ' + (g.rate_m_per_day >= 0 ? '+' : '') + g.rate_m_per_day.toFixed(3) + ' m/day' : '') +
-        (g.last_date ? ' \u00b7 last pass ' + g.last_date : '');
-      L('  ' + detail, 'gray');
-    } else if (g) {
-      L('River gauge: no gauge matched to this county.', 'gray');
-    }
-
-  });
-};
-
 
 // ==========================================
 // 8b. WATCH LISTS (top of the side panel): drought and flood
@@ -1057,59 +769,18 @@ countyFc.select(['county', 'state', 'sm_rootzone_pctile', 'soil_deficit_mm', 'wb
 });
 
 // ==========================================
-// 8c. NILE PULSE COUNTDOWN FROM LAKE VICTORIA (top of the side panel)
-//   Clock 1: travel time from a start date (103 days to Nimule, 9 more to Rejaf, 112 to Juba).
-//   Clock 2: when Lake Victoria reaches the May 2023 mean level (Hydroweb), a new 30-day countdown to Juba starts
-//            (double alert). Read automatically from the observation asset; LEVEL_TRIGGER_DATE overrides it by hand.
-//   Keep SIGNAL and the levels in step with data/lake_victoria_pulse.json in the GitHub repo.
+// 8c. LAKE VICTORIA LEVEL (top of the side panel): last 10 passes; red once the running median of the last
+//     3 passes reaches the May 2023 mean level, which starts the Nile pulse towards Juba.
 // ==========================================
-var NILE_SIGNAL = '2026-09-20';          // clock 1 start
-var NILE_TO_NIMULE = 103;                // days, Lake Victoria to Nimule
-var NILE_TO_JUBA = 112;                  // days, Lake Victoria to Rejaf (Juba): 103 + 9
 var LV_UID = 'hydroweb:1300000000016';   // Hydroweb Lake Victoria
 var LV_TRIGGER_M = 1136.43;              // May 2023 mean level, Hydroweb (DAHITI 2 equivalent: 1136.12 m)
 var LV_LABEL = 'May 2023 mean level';
-var LV_COUNTDOWN = 30;                   // days to Juba after the level trigger
-var LEVEL_TRIGGER_DATE = null;           // manual override, e.g. '2026-10-10'; null = automatic
+var LEVEL_TRIGGER_DATE = null;           // set a date (e.g. '2026-10-10') to draw the line red by hand
 
 var nilePanel = ui.Panel({style: {padding: '6px 10px', margin: '0 0 8px 0', border: '1px solid #ddd'}});
-//nilePanel.add(ui.Label('Nile pulse countdown from Lake Victoria', {fontWeight: 'bold', fontSize: '13px', margin: '0 0 2px 0'}));
-var nileBanner = ui.Label('', {fontSize: '12px', fontWeight: 'bold', color: '#ffffff', backgroundColor: '#b00020',
-  margin: '2px 0', padding: '3px 6px', shown: false});
-var nileNimule = ui.Label('', {fontSize: '12px', fontWeight: 'bold', margin: '2px 0'});
-var nileJuba = ui.Label('', {fontSize: '12px', fontWeight: 'bold', margin: '2px 0'});
-var nileJuba2 = ui.Label('', {fontSize: '12px', fontWeight: 'bold', margin: '2px 0', shown: false});
-var nileLevel = ui.Label('Lake Victoria level: loading...', {fontSize: '11px', margin: '2px 0', color: '#444444'});
-//nilePanel.add(nileBanner); 
-//nilePanel.add(nileNimule); 
-//nilePanel.add(nileJuba); 
-//nilePanel.add(nileJuba2); 
-//nilePanel.add(nileLevel);
-// chart of the last 10 Lake Victoria observations (filled in below once the data arrive)
-var nileChartPanel = ui.Panel({style: {margin: '4px 0 0 0'}});
+var nileChartPanel = ui.Panel({style: {margin: '0'}});
 nilePanel.add(nileChartPanel);
-
-var DAY_MS = 86400000;
 var isoDay = function(ms) { return new Date(ms).toISOString().slice(0, 10); };
-var clockColor = function(left) { return left < 0 ? '#555555' : left <= 10 ? '#b00020' : left <= 30 ? '#b36b00' : '#1a6e3c'; };
-var clockText = function(name, whenMs) {
-  var left = Math.ceil((whenMs - Date.now()) / DAY_MS);
-  return {left: left, text: name + ': ' + (left < 0 ? 'expected ' + isoDay(whenMs) + ' (' + (-left) + ' days ago)'
-                                                   : left + ' days left, expected ' + isoDay(whenMs))};
-};
-var nileStart = new Date(NILE_SIGNAL + 'T00:00:00Z').getTime();
-var c1 = clockText('Nimule', nileStart + NILE_TO_NIMULE * DAY_MS);
-var c2 = clockText('Juba (Rejaf)', nileStart + NILE_TO_JUBA * DAY_MS);
-nileNimule.setValue(c1.text); nileNimule.style().set('color', clockColor(c1.left));
-nileJuba.setValue(c2.text); nileJuba.style().set('color', clockColor(c2.left));
-
-var showDouble = function(triggerMs) {
-  var c3 = clockText('Juba (new ' + LV_COUNTDOWN + '-day clock)', triggerMs + LV_COUNTDOWN * DAY_MS);
-  nileBanner.setValue('DOUBLE ALERT: Lake Victoria reached the ' + LV_LABEL + ' on ' + isoDay(triggerMs) +
-    '; a second ' + LV_COUNTDOWN + '-day countdown to Juba is running');
-  nileBanner.style().set('shown', true);
-  nileJuba2.setValue(c3.text); nileJuba2.style().set('color', clockColor(c3.left)); nileJuba2.style().set('shown', true);
-};
 
 // Last 10 observations of Lake Victoria. Line is blue while the level is below the trigger and turns red once
 // it is at or above it (same test as the double alert: running median of the last 3 passes; or the manual date).
@@ -1180,40 +851,14 @@ var fetchNileRows = function(cb) {
     });
 };
 
-if (LEVEL_TRIGGER_DATE) {
-  showDouble(new Date(LEVEL_TRIGGER_DATE + 'T00:00:00Z').getTime());
-  nileLevel.setValue('Level trigger date set by hand: ' + LEVEL_TRIGGER_DATE + '.');
-  fetchNileRows(function(rows) { drawNileChart(rows, true); });
-} else {
-  fetchNileRows(function(rows) {
-      drawNileChart(rows, false);
-      if (!rows.length) {
-        nileLevel.setValue('Lake Victoria level: not in the observation asset. Set LEVEL_TRIGGER_DATE by hand when a report shows a double alert.');
-        return;
-      }
-      // running median of the last 3 passes, so one noisy pass does not start or stop the alert
-      var sm = rows.map(function(r, i) {
-        var w = rows.slice(Math.max(0, i - 2), i + 1).map(function(x) { return x.w; }).sort(function(a, b) { return a - b; });
-        return {t: r.t, w: w[Math.floor(w.length / 2)]};
-      });
-      var last = sm[sm.length - 1], diff = last.w - LV_TRIGGER_M;
-      nileLevel.setValue('Lake Victoria ' + last.w.toFixed(2) + ' m on ' + isoDay(last.t) + ' (' + Math.abs(diff).toFixed(2) + ' m ' +
-        (diff >= 0 ? 'above' : 'below') + ' the ' + LV_LABEL + ' of ' + LV_TRIGGER_M.toFixed(2) + ' m).');
-      if (last.w >= LV_TRIGGER_M) {
-        var i = sm.length - 1;
-        while (i > 0 && sm[i - 1].w >= LV_TRIGGER_M) i--;
-        showDouble(sm[i].t);
-      }
-  });
-}
+fetchNileRows(function(rows) { drawNileChart(rows, !!LEVEL_TRIGGER_DATE); });
 
 // ==========================================
-// 8d. SEASON, RISK AND RAIN FORECAST (the same as the Abuk Android app)
-//   Choose a state, county and payam, or click the map. Shows the payam card (flood frequency, flooded this season,
-//   flood rank, what is on flood-prone land, dated 30-day rain, dry pentads, crop condition, county risk, flood type,
-//   CDRD climate hazards), the county's ECMWF ensemble rain forecast with advice, the FEWS NET crop calendar by crop,
-//   other crops and trees from the project guides, the climate ranking of crops, nature-based practices and the
-//   1981-2025 rainfall trend. Tables: county_cdrd and payam_cdrd (publish_shared_gee.py), county_hydroclimate.
+// 8d. PLACE CARD: PAYAM STATUS, COUNTY FORECAST, GAUGE, CROP CALENDAR (as in the Abuk Android app)
+//   Choose a state, county and payam, or click the map. One card per place: payam flood and rain status, the county's
+//   antecedent soil and ECMWF ensemble 15-day rain forecast with advice and advisory, the linked river gauge
+//   (county_gauge_link) and the FEWS NET crop calendar that the advice reads. This replaces the old county bulletin
+//   and payam infrastructure panels. Tables: county_cdrd, payam_cdrd (publish_shared_gee.py), county_hydroclimate.
 //   Everything lives inside one function so its names cannot clash with the rest of the app.
 // ==========================================
 var CDRD_COUNTY_ASSET = 'projects/sudan-1575919084043/assets/county_cdrd';
@@ -1223,18 +868,15 @@ var cdrdPayams = ee.FeatureCollection(CDRD_PAYAM_ASSET);
 var abPaint = function(fc, prop, palette, min, max) {
   return ee.Image().float().paint(fc.filter(ee.Filter.notNull([prop])), prop).visualize({min: min, max: max, palette: palette});
 };
-Map.addLayer(abPaint(cdrdCounties, 'risk_score', ['1a9641', 'a6d96a', 'ffffbf', 'fdae61', 'd7191c'], 2, 8), {}, 'Season & risk: county risk score', false, 0.75);
-Map.addLayer(abPaint(cdrdPayams, 'cdrd_risk', ['1a9641', 'a6d96a', 'ffffbf', 'fdae61', 'd7191c'], 0.15, 0.65), {}, 'Season & risk: CDRD climate risk (payam)', false, 0.75);
-Map.addLayer(abPaint(cdrdPayams, 'flood_freq', ['f7fbff', '6baed6', '08306b'], 0, 0.3), {}, 'Season & risk: how often a payam floods', false, 0.75);
-Map.addLayer(abPaint(cdrdPayams, 'rain_30d_pct_normal', ['8c510a', 'd8b365', 'f6e8c3', 'c7eae5', '5ab4ac', '01665e'], 0, 150), {}, 'Season & risk: 30-day rain, % of normal (payam)', false, 0.75);
-Map.addLayer(abPaint(cdrdPayams, 'dry_pentads_running', ['ffffff', 'fee08b', 'f46d43', 'a50026'], 0, 4), {}, 'Season & risk: dry pentads in a row (payam)', false, 0.75);
-Map.addLayer(abPaint(cdrdPayams, 'vci_crop', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], 0, 100), {}, 'Season & risk: crop condition, VCI on cropland', false, 0.75);
-var abSelected = ui.Map.Layer(ee.Image(0).selfMask(), {}, 'Season & risk: selected place', true);
+Map.addLayer(abPaint(cdrdPayams, 'cdrd_risk', ['1a9641', 'a6d96a', 'ffffbf', 'fdae61', 'd7191c'], 0.15, 0.65), {}, 'Payam: CDRD climate risk', false, 0.75);
+Map.addLayer(abPaint(cdrdPayams, 'rain_30d_pct_normal', ['8c510a', 'd8b365', 'f6e8c3', 'c7eae5', '5ab4ac', '01665e'], 0, 150), {}, 'Payam: 30-day rain, % of normal', false, 0.75);
+Map.addLayer(abPaint(cdrdPayams, 'dry_pentads_running', ['ffffff', 'fee08b', 'f46d43', 'a50026'], 0, 4), {}, 'Payam: dry pentads in a row (payam)', false, 0.75);
+Map.addLayer(abPaint(cdrdPayams, 'vci_crop', ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'], 0, 100), {}, 'Payam: crop condition, VCI on cropland', false, 0.75);
+var abSelected = ui.Map.Layer(ee.Image(0).selfMask(), {}, 'Selected place', true);
 Map.layers().add(abSelected);
 
 var abuk = (function() {
   var counties = cdrdCounties, payams = cdrdPayams, bulletin = countyFc;
-  var stations = ee.FeatureCollection('projects/sudan-1575919084043/assets/altimetry/station_status');
   var layers = {selected: abSelected};
   var stateSel = ui.Select({placeholder: 'State', style: {stretch: 'horizontal'}});
   var countySel = ui.Select({placeholder: 'County', style: {stretch: 'horizontal'}});
@@ -1245,25 +887,12 @@ var MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep'
 var NOW = new Date();
 var NOW_MONTH = NOW.getMonth();                                  // 0 = January
 var DRY_MONTHS = [10, 11, 0, 1, 2];                              // Nov-Mar: a dry week is normal, not news
-var AB_AB_RISK_PALETTE = ['1a9641', 'a6d96a', 'ffffbf', 'fdae61', 'd7191c'];
-var RAIN_PALETTE = ['8c510a', 'd8b365', 'f6e8c3', 'c7eae5', '5ab4ac', '01665e'];
-var VCI_PALETTE = ['8c510a', 'd8b365', 'ffffbf', '78c679', '006837'];
-var DRY_PALETTE = ['ffffff', 'fee08b', 'f46d43', 'a50026'];
-var FREQ_PALETTE = ['f7fbff', '6baed6', '08306b'];
 var STAGE = {   // FEWS NET calendar letters in county_cdrd.cal
   L: ['#c49a6c', 'land preparation'], S: ['#7bc96f', 'sowing'], W: ['#3b8f3b', 'weeding'],
   H: ['#e0a800', 'harvest'], x: ['#9ecae1', 'season on'], '.': ['#f1f1f1', '']
 };
-var EXTRA_STAGE = {
-  Nursery: ['#8c6d31', 'nursery'], Plant: ['#2ca25f', 'plant out'], Sow: ['#7bc96f', 'sow'], Grow: ['#c7e9c0', 'growing'],
-  Harvest: ['#e0a800', 'harvest'], Work: ['#9e9ac8', 'field work'], Hazard: ['#f4a582', 'hazard']
-};
-var RANK_COLOR = {Anchor: '#1a9641', Conditional: '#d8a100', Pilot: '#3182bd', 'Not recommended': '#b30000'};
 var FLOOD_TYPE = {F: 'river flood (gauge high, local rain not)', P: 'local rain flood (rain high, gauge not)',
   B: 'river and local rain both high', N: 'neither the river nor local rain is high'};
-
-var EXTRA_ROWS = [{"row": "Tree nursery (moringa; desert date; tamarind)", "kind": "tree", "counties": ["Awerial"], "zones": [], "note": "", "ref": "6B.8 Calendar", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Nursery", [0, 1, 2], ""]]}, {"row": "Plant out trees and moringa beds", "kind": "tree", "counties": ["Awerial"], "zones": [], "note": "", "ref": "6B.8 Calendar", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Plant", [4, 5, 6], ""]]}, {"row": "Roselle (karkade)", "kind": "crop", "counties": ["Awerial"], "zones": [], "note": "Harvest and dry the calyces", "ref": "6B.8 Calendar", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Sow", [4, 5], ""], ["Harvest", [9, 10, 11], ""]]}, {"row": "Moringa leaf", "kind": "tree", "counties": ["Awerial"], "zones": [], "note": "Water the beds in the dry season", "ref": "6B.8 Calendar", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Harvest", [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], ""]]}, {"row": "Desert date (lalob) fruit and oil", "kind": "tree", "counties": ["Awerial"], "zones": [], "note": "Collect fruit; crack and press", "ref": "6B.8 Calendar", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Harvest", [1, 2, 3, 4], ""]]}, {"row": "Fire breaks around trees", "kind": "activity", "counties": ["Awerial"], "zones": [], "note": "", "ref": "6B.8 Calendar", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Work", [9, 10, 11], ""]]}, {"row": "Watermelon (flood recession)", "kind": "crop", "counties": ["Awerial"], "zones": [], "note": "Plant as the flood water drops; Nile and Alel I payams", "ref": "4.9 Practice notes", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Sow", [10, 11], ""]]}, {"row": "Sweet potato vine plot", "kind": "activity", "counties": ["Awerial"], "zones": [], "note": "Keep vines alive near water; water once or twice a week", "ref": "4.9 Practice notes", "src": "Agribusiness & Extension Guide - Awerial County", "seg": [["Work", [0, 1, 2, 3], ""]]}, {"row": "Dry-season vegetables (irrigated)", "kind": "crop", "counties": ["Juba", "Torit", "Yambio"], "zones": [], "note": "", "ref": "Hazards across the calendar", "src": "Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio", "seg": [["Sow", [10], ""], ["Grow", [11, 0, 1], ""], ["Harvest", [2], ""]]}, {"row": "Main hazards", "kind": "hazard", "counties": ["Juba", "Torit", "Yambio"], "zones": [], "note": "", "ref": "Hazards across the calendar", "src": "Climate Risk & Vulnerability Assessment - CDRD Juba Torit Yambio", "seg": [["Hazard", [0], "Heat; fire"], ["Hazard", [1], "Heat; fire; late onset"], ["Hazard", [2], "False start"], ["Hazard", [3], "Dry spell"], ["Hazard", [4], "Dry spell; pests"], ["Hazard", [5], "Dry spell"], ["Hazard", [6], "Heavy rain at harvest"], ["Hazard", [7], "Floods"], ["Hazard", [8], "Floods; waterlogging"], ["Hazard", [9], "Floods"], ["Hazard", [10], "Early cessation"], ["Hazard", [11], "Fire"]]}];
-var CLIMATE_RANK = {"Awerial": [["Millet", "Anchor", 0.33, "Most climate-safe cereal; promote for dry-spell years and sandy soils"], ["Cassava", "Anchor", 0.34, "Reserve food crop; plant on higher ground and protect with fire breaks"], ["Sesame", "Anchor", 0.35, "Cash crop; plant on higher ground because floods damage it"], ["Sorghum", "Anchor", 0.36, "Main staple; early-maturing varieties"], ["Groundnut", "Anchor", 0.38, "Plant with the first reliable rains to avoid mid-season dry spells"], ["Fish", "Anchor", 0.39, "Cool handling; drying and smoking to cut spoilage"], ["Sweet potato", "Conditional", 0.38, "Plant on ridges after the rains settle; keep vines alive near water in the dry season"], ["Watermelon", "Conditional", 0.4, "Short-season crop on flood-recession land after the water drops"], ["Vegetables", "Conditional", 0.41, "Dry-season riverside plots with irrigation; shade and mulch only"], ["Maize", "Conditional", 0.42, "Early varieties at the first rains; harvested before the September flood peak; never as the only cereal"], ["Yams", "Pilot", 0.37, "Small trials on fertile higher ground only"], ["Rice", "Pilot", 0.45, "Only in toic basins or riverside fields where water can be controlled"], ["Irish potato", "Not recommended", 0.42, "A highland crop; Awerial has about 144 days a year above 35 C"], ["Pineapple", "Not recommended", 0.4, "Needs more rain than Awerial's 900 mm"]]};
 
 function fmt(v, d) { return (v === null || v === undefined || v === '' || isNaN(v)) ? '—' : Number(v).toFixed(d === undefined ? 0 : d); }
 function cnt(v) { return (v === null || v === undefined || v < 0) ? '—' : fmt(v); }           // -1 = too many to count
@@ -1314,7 +943,7 @@ function parseCal(c) { try { return c.cal ? JSON.parse(c.cal) : null; } catch (e
 
 // 4.1 Payam card ----------------------------------------------------------------------------------------------
 function payamCard(p, c, payamName) {
-  var w = [kick((p ? p.payam + ', ' + p.county : c.county + ' county') + ' · shared risk data')];
+  var w = [kick((p ? p.payam + ', ' + p.county : c.county + ' county') + ' · status now')];
   if (!p && payamName) { w.push(line('No payam-level figures for ' + payamName + '; showing the county.')); }
   if (p) {
     if (isTrue(p.flood_hotspot)) { w.push(line('Flood hotspot: among the fifth of payams that flood most often.', {fontWeight: 'bold'})); }
@@ -1334,8 +963,6 @@ function payamCard(p, c, payamName) {
     }
   }
   w.push(row('County risk', c.risk_class + ' (rank ' + fmt(c.risk_rank) + ' of 79)'));
-  w.push(line('Hazard ' + fmt(c.hazard, 1) + ' | Exposure ' + fmt(c.exposure, 1) + ' | Vulnerability ' + fmt(c.vulnerability, 1) +
-              ' | Lack of coping ' + fmt(c.lack_of_coping, 1) + '   (0–10)', {fontSize: '11px', color: '#555'}));
   if (c.flood_type) { w.push(row('Flood type now', FLOOD_TYPE[c.flood_type] || c.flood_type)); }
   else if (c.flood_type_note) { w.push(row('Flood type now', 'not told (' + c.flood_type_note + ')')); }
   if (p && p.H_composite !== undefined && p.H_composite !== null) {
@@ -1344,9 +971,8 @@ function payamCard(p, c, payamName) {
     w.push(bar('Flood and heavy rain', p.H_flood));
     w.push(bar('Heat', p.H_heat));
     w.push(bar('Fire', p.H_fire));
-    w.push(bar('Future drying (2041–2060)', p.H_future_drying));
     w.push(row('Overall climate risk', (p.cdrd_risk_class || '—') + (p.cdrd_main_hazard ? ' · mainly ' + p.cdrd_main_hazard : '')));
-    w.push(note('0 = lowest, 1 = highest across South Sudan (1991–2025 records, CMIP6 for the future). Risk = hazard × exposure × ' +
+    w.push(note('0 = lowest, 1 = highest across South Sudan (1991–2025 records). Risk = hazard × exposure × ' +
                 'vulnerability. Vulnerability: ' + (p.cdrd_v_source || 'not available') + '.'));
   }
   return card(w);
@@ -1361,6 +987,10 @@ function forecastCard(b, cal, county) {
     return fmt(m) + ' mm' + (a !== undefined && a !== null && z !== undefined && z !== null ? ' (likely ' + fmt(a) + '–' + fmt(z) + ')' : '');
   }
   var pDry = b.p_dry_spell_7d_in_15d, pWet = b.p_wet_spell_3d_week1, pHeavy = b.p_heavy_50mm_week1;
+  if (b.data_end_date) {
+    w.push(row('Root-zone soil, to ' + day(b.data_end_date), (b.soil_rootzone_class || '—') + ' (percentile ' + fmt(b.sm_rootzone_pctile) + ')'));
+    if (b.soil_deficit_mm !== undefined && b.soil_deficit_mm !== null) { w.push(row('Soil water below normal (top 1 m)', fmt(b.soil_deficit_mm) + ' mm')); }
+  }
   w.push(row('Next 7 days', wk(b.week1_rain_median_mm, b.week1_rain_p20_mm, b.week1_rain_p80_mm)));
   w.push(row('Days 8–14', wk(b.week2_rain_median_mm, b.week2_rain_p20_mm, b.week2_rain_p80_mm)));
   w.push(row('Chance of a 7-day dry spell (15 days)', pct(pDry)));
@@ -1395,8 +1025,12 @@ function forecastCard(b, cal, county) {
     advice.push('Several wet days in a row are likely in week 1' + (sow.length ? ': a good window to sow ' + sow.join(', ') + ' if the land is ready' : '') + '.');
   }
   advice.forEach(function(a) { w.push(line(a, {margin: '5px 0 0 0'})); });
-  w.push(note('ECMWF ensemble forecast, run ' + (b.run_utc || '—') + '; county average from the county bulletin. A forecast, not a ' +
-              'promise: chances are the share of forecast runs showing it.'));
+  var adv = b.advisory_flags || 'no flag';
+  w.push(line('Advisory: ' + adv, {margin: '5px 0 0 0', fontWeight: 'bold',
+    color: adv.indexOf('WATCH') >= 0 ? '#d7191c' : (adv.indexOf('STRESS') >= 0 ? '#e66101' : 'black')}));
+  w.push(note('ECMWF ensemble (' + fmt(b.n_members) + ' members), run ' + (b.run_utc || '—') + ' UTC; soil from NASA SMAP L4 (' +
+              (b.data_source || 'county bulletin') + '). County averages. A forecast, not a promise: chances are the share of ' +
+              'members showing it.'));
   return card(w);
 }
 
@@ -1428,91 +1062,18 @@ function calendarCard(c) {
   return card(w);
 }
 
-// 4.4 Other crops and trees from the project guides -----------------------------------------------------------
-function extraCard(c) {
-  var mine = EXTRA_ROWS.filter(function(r) {
-    return r.counties.some(function(k) { return key(k) === key(c.county); }) ||
-           r.zones.some(function(z) { return String(c.zones || '').indexOf(z) >= 0; });
-  });
-  var rankKey = Object.keys(CLIMATE_RANK).filter(function(k) { return key(k) === key(c.county); })[0];
-  if (!mine.length && !rankKey) { return null; }
-  var w = [];
-  if (mine.length) {
-    w.push(monthHeader('150px'));
-    [['crop', 'Other crops'], ['tree', 'Trees and agroforestry'], ['activity', 'Field work'], ['hazard', 'Hazards by month']].forEach(function(g) {
-      var rs = mine.filter(function(r) { return r.kind === g[0]; });
-      if (!rs.length) { return; }
-      w.push(kick(g[1]));
-      rs.forEach(function(r) {
-        var colors = [], labels = [];
-        for (var i = 0; i < 12; i++) { colors.push(STAGE['.'][0]); labels.push(''); }
-        r.seg.forEach(function(s) { s[1].forEach(function(m) { colors[m] = (EXTRA_STAGE[s[0]] || ['#ccc'])[0]; labels[m] = s[2]; }); });
-        var p = ui.Panel([ui.Label(r.row, {width: '150px', fontSize: '11px', margin: '1px 0'})], ui.Panel.Layout.flow('horizontal'));
-        for (var j = 0; j < 12; j++) { p.add(cell(colors[j], j === NOW_MONTH)); }
-        w.push(p);
-        if (r.kind === 'hazard') { w.push(note('Now (' + MONTH_NAMES[NOW_MONTH] + '): ' + (labels[NOW_MONTH] || '—'))); }
-        if (r.note) { w.push(note(r.note)); }
-        w.push(note((r.zones.length ? 'Zone ' + r.zones.join(', ') + ' (from ' + r.counties.join(', ') + ')' : r.counties.join(', ') + ' only') + ' · ' + r.ref));
-      });
-    });
-    w.push(note('Colours: nursery, plant out, sow, growing, harvest, field work, hazard. Source: ' +
-      mine.map(function(r) { return r.src; }).filter(function(s, i, a) { return a.indexOf(s) === i; }).join('; ') +
-      '. Months are starting points: confirm each season with the County Agriculture Department and experienced farmers.'));
-  }
-  if (rankKey) {
-    w.push(kick('Which crops suit this county\'s climate'));
-    CLIMATE_RANK[rankKey].slice().sort(function(a, b) { return a[2] - b[2]; }).forEach(function(r) {
-      w.push(ui.Panel([ui.Label(r[0], {width: '90px', fontSize: '11px', margin: '1px 0'}),
-                       ui.Label(r[1], {width: '100px', fontSize: '11px', margin: '1px 0', fontWeight: 'bold', color: RANK_COLOR[r[1]] || '#333'}),
-                       ui.Label(r[3], {width: '210px', fontSize: '11px', margin: '1px 0', color: '#555', whiteSpace: 'pre-wrap'})],
-                      ui.Panel.Layout.flow('horizontal')));
-    });
-    w.push(note('Climate pressure 0–1, lower is safer; Agribusiness & Extension Guide - Awerial County 4.3a.'));
-  }
-  return card(w);
-}
-
-// 4.5 Practices, gauge and rain trend -------------------------------------------------------------------------
-function practicesCard(c) {
-  var w = [];
-  (c.nbs_text ? String(c.nbs_text).split(' || ') : []).forEach(function(t) { w.push(line(t)); });
-  if (!w.length) { w.push(line('No practice list for this county.')); }
-  w.push(note('Practices follow the Abuk app\'s field guide and serve the GCF adaptation result areas: food and water security, ' +
-              'livelihoods, infrastructure, ecosystems.'));
-  return card(w);
-}
-function gaugeCard(s) {
+// 4.4 River gauge linked to the county (county_gauge_link) -----------------------------------------------------
+function gaugeCard(g) {
+  var rel = RELATION_TXT[g.relation] || g.relation || '';
+  var where = (typeof g.distance_km === 'number') ? Math.round(g.distance_km) + ' km ' + rel : rel;
   var bits = [];
-  if (s.flood_status) { bits.push(s.flood_status); }
-  if (s.last_level_m !== undefined) { bits.push('level ' + fmt(s.last_level_m, 2) + ' m'); }
-  if (s.last_date) { bits.push('on ' + s.last_date); }
-  if (s.seasonal_pctile !== undefined) { bits.push('seasonal percentile ' + fmt(s.seasonal_pctile)); }
-  return card([line((s.station_name || s.name || s.station_uid) + ': ' + bits.join(' | '))]);
-}
-var trendBox = ui.Panel();
-function drawTrend(county) {
-  trendBox.clear();
-  trendBox.add(line('Computing…', {color: '#555'}));
-  var geom = counties.filter(ee.Filter.eq('county', county)).geometry();
-  var chirps = ee.ImageCollection('UCSB-CHG/CHIRPS/PENTAD').select('precipitation');
-  var fc = ee.FeatureCollection(ee.List.sequence(1981, 2025).map(function(y) {
-    var s = ee.Date.fromYMD(y, 1, 1);
-    var total = chirps.filterDate(s, s.advance(1, 'year')).sum()
-      .reduceRegion({reducer: ee.Reducer.mean(), geometry: geom, scale: 5566, maxPixels: 1e9, tileScale: 4}).get('precipitation');
-    return ee.Feature(null, {year: y, rain_mm: total});
-  }));
-  var chart = ui.Chart.feature.byFeature(fc, 'year', 'rain_mm').setChartType('ColumnChart').setOptions({
-    title: county + ': annual rain, CHIRPS 1981–2025', legend: {position: 'none'}, hAxis: {title: 'Year', format: '####'},
-    vAxis: {title: 'mm per year'}, trendlines: {0: {color: '#b30000', lineWidth: 2}}, colors: ['#4c78a8']});
-  ee.Dictionary({early: fc.filter(ee.Filter.lte('year', 2014)).aggregate_mean('rain_mm'),
-                 late: fc.filter(ee.Filter.gte('year', 2015)).aggregate_mean('rain_mm')}).evaluate(function(m, err) {
-    trendBox.clear();
-    trendBox.add(chart);
-    if (err || !m) { trendBox.add(line('Could not compute the period means: ' + err, {color: '#b30000'})); return; }
-    var d = m.late - m.early;
-    trendBox.add(note('Mean 1981–2014: ' + fmt(m.early) + ' mm | 2015–2025: ' + fmt(m.late) + ' mm | change ' + (d >= 0 ? '+' : '') +
-      fmt(d) + ' mm (' + (d >= 0 ? '+' : '') + fmt(100 * d / m.early, 1) + '%). Eleven years is short: a signal to watch, not a proven trend.'));
-  });
+  if (typeof g.last_level_m === 'number') { bits.push(g.last_level_m.toFixed(2) + ' m'); }
+  if (g.flood_status) { bits.push(g.flood_status); }
+  if (typeof g.seasonal_pctile === 'number') { bits.push(Math.round(g.seasonal_pctile) + 'th percentile'); }
+  if (typeof g.rate_m_per_day === 'number') { bits.push((g.rate_m_per_day >= 0 ? '+' : '') + g.rate_m_per_day.toFixed(3) + ' m/day'); }
+  if (g.last_date) { bits.push('last pass ' + g.last_date); }
+  return card([line((g.river || g.station_name || g.station_uid) + ' (' + where + ', ' + (g.confidence || 'indicative') + ')', {fontWeight: 'bold'}),
+               line(bits.join(' · '), {color: '#555'})]);
 }
 
 function first(fc) {
@@ -1533,9 +1094,8 @@ function show(countyName, payamPcode, payamName, clickPoint) {
   var cFC = byNameOrPlace(counties);
   var pFC = payamPcode ? payams.filter(ee.Filter.eq('pcode', payamPcode)) : ee.FeatureCollection([]);
   var bFC = byNameOrPlace(bulletin);
-  var near = clickPoint ? stations.filterBounds(clickPoint.buffer(15000)) : stations.filterBounds(cFC.geometry());
   layers.selected.setEeObject(ee.Image().paint(payamPcode ? pFC : cFC, 0, 3).visualize({palette: 'ff00ff'}));
-  ee.Dictionary({county: first(cFC), payam: first(pFC), bulletin: first(bFC), station: first(near)}).evaluate(function(r, err) {
+  ee.Dictionary({county: first(cFC), payam: first(pFC), bulletin: first(bFC)}).evaluate(function(r, err) {
     if (token !== busy) { return; }                       // a newer choice came in meanwhile
     abBox.clear();
     if (err || !r || !r.county) { abBox.add(line('Could not read the tables' + (err ? ': ' + err : '.'), {color: '#b30000'})); return; }
@@ -1547,15 +1107,8 @@ function show(countyName, payamPcode, payamName, clickPoint) {
     abBox.add(forecastCard(r.bulletin, cal, c.county));
     abBox.add(heading('FEWS NET crop calendar'));
     abBox.add(calendarCard(c));
-    var x = extraCard(c);
-    if (x) { abBox.add(heading('Other crops and trees · from project guides')); abBox.add(x); }
-    abBox.add(heading('Nature-based practices to promote'));
-    abBox.add(practicesCard(c));
-    if (r.station) { abBox.add(heading('River gauge')); abBox.add(gaugeCard(r.station)); }
-    trendBox.clear();
-    abBox.add(ui.Button({label: 'Show rainfall trend 1981–2025', style: {stretch: 'horizontal', margin: '8px 0 2px 0'},
-                             onClick: function() { drawTrend(c.county); }}));
-    abBox.add(trendBox);
+    var g = gaugeByCounty[(r.bulletin && r.bulletin.county) || c.county];
+    if (g && g.station_uid) { abBox.add(heading('River gauge')); abBox.add(gaugeCard(g)); }
   });
 }
 
@@ -1607,7 +1160,7 @@ payams.map(function(f) { return ee.Feature(null, {s: f.get('state'), c: f.get('c
 
 
   var panel = ui.Panel({style: {padding: '6px 10px', margin: '0 0 8px 0', border: '1px solid #ddd'}});
-  panel.add(ui.Label('Season, risk and rain forecast (as in the Abuk app)', {fontWeight: 'bold', fontSize: '13px', margin: '0 0 2px 0'}));
+  panel.add(ui.Label('Place: status, forecast and crop calendar', {fontWeight: 'bold', fontSize: '13px', margin: '0 0 2px 0'}));
   panel.add(ui.Label('Choose a place, or click the map. 79 counties, 512 payams.', {fontSize: '11px', color: 'gray', margin: '0 0 4px 0'}));
   panel.add(ui.Panel([ui.Panel([ui.Label('State', {fontSize: '11px', margin: '0'}), stateSel], null, {width: '205px'}),
                       ui.Panel([ui.Label('County', {fontSize: '11px', margin: '0'}), countySel], null, {width: '205px'})],
@@ -1615,10 +1168,9 @@ payams.map(function(f) { return ee.Feature(null, {s: f.get('state'), c: f.get('c
   panel.add(ui.Label('Payam', {fontSize: '11px', margin: '0 8px'}));
   panel.add(payamSel);
   panel.add(abBox);
-  panel.add(note('El Niño 2026–27: see FEWS NET, the FAO–WFP Joint Anticipatory Action appeal (Jun 2026 – Mar 2027), Hunger Hotspots ' +
-    '(Dec 2026 – May 2027) and JRC "The Effects of El Niño on Global Food Security and Nutrition". Rain: CHIRPS pentads, ERA5-Land where ' +
-    'CHIRPS is not out yet. Floods: Sentinel-1, built-up land not counted. Crop condition: MODIS on ESA WorldCover cropland. ' +
-    'Vulnerability, coping and risk class are county measures unless a payam survey replaced them. Calendar months are typical, not a forecast.'));
+  panel.add(note('Payam rain: CHIRPS pentads, ERA5-Land where CHIRPS is not out yet. Floods: Sentinel-1, built-up land not counted. ' +
+    'Crop condition: MODIS on ESA WorldCover cropland. Risk class is a county measure unless a payam survey replaced it. ' +
+    'Calendar months are typical, not a forecast; the advice uses them with the forecast.'));
 
   var showAt = function(g) {
     ee.Dictionary({c: first(counties.filterBounds(g)), p: first(payams.filterBounds(g))}).evaluate(function(r) {
@@ -1639,23 +1191,19 @@ inspectorPanel.add(ui.Label('Click a station on the map to view its status and c
 var sidePanel = ui.Panel({style: {width: '460px', padding: '8px'}});
 sidePanel.add(watchPanel);
 sidePanel.add(nilePanel);
+sidePanel.add(abuk.panel);
 sidePanel.add(legend);
 sidePanel.add(floodLegend);
 //sidePanel.add(advisoryLegend);
 sidePanel.add(diffLegend);
-sidePanel.add(abuk.panel);
-sidePanel.add(countyPanel);
-sidePanel.add(infraPanel);
 sidePanel.add(inspectorPanel);
 sidePanel.add(methodPanel);
 ui.root.add(sidePanel);
 
 // ==========================================
-// 9. CLICK INSPECTOR (county bulletin + nearest station)
+// 9. CLICK: PLACE CARD + NEAREST STATION
 // ==========================================
 Map.onClick(function(coords) {
-  showCounty(ee.Geometry.Point([coords.lon, coords.lat]));
-  showPayam(ee.Geometry.Point([coords.lon, coords.lat]));
   abuk.showAt(ee.Geometry.Point([coords.lon, coords.lat]));
 
   inspectorPanel.clear();
@@ -1696,7 +1244,7 @@ Map.onClick(function(coords) {
     if (down) seriesDefs.push({uid: down, label: 'Downstream (' + down + ')', col: 'downstream_anom_m'});
 
     inspectorPanel.add(ui.Label(stationName, {fontWeight: 'bold', fontSize: '16px'}));
-    inspectorPanel.add(ui.Label(uid + ' — sampling layers and counting facilities...', {fontSize: '10px', color: 'gray'}));
+    inspectorPanel.add(ui.Label(uid + ' — sampling layers...', {fontSize: '10px', color: 'gray'}));
 
     var request = {stats: getStationStats(ee.Geometry(feature.geometry), uid)};
     seriesDefs.forEach(function(sd, k) { request['s' + k] = getSeries(sd.uid); });
@@ -1812,25 +1360,7 @@ Map.onClick(function(coords) {
         line('No baseline years available for this area.', 'gray');
       }
 
-      // --- Administrative area and exposure ---
-      hdr('Exposure and infrastructure at risk of flooding (' + BUF_KM + ' km radius; at risk = flooded now or in >= ' +
-        (FREQ_RARE * 100) + '% of years)');
-      line(STAT_LABELS.county_at_station + ': ' + fmtDisplay(stats.county_at_station));
-      line('WorldPop population (2020): ' + fmtInt(stats.worldpop_buffer) + ', of which ' + fmtInt(stats.pop_risk) + ' at risk');
-      line('Schools: ' + fmtInt(stats.n_schools) + ' (' + fmtInt(stats.n_schools_risk) + ' at risk) | Health facilities: ' +
-        fmtInt(stats.n_health) + ' (' + fmtInt(stats.n_health_risk) + ' at risk)');
-      line('Buildings (' + BUILDINGS_A_LABEL + '): ' + fmtInt(stats.n_buildings_a) + ' (' +
-        (isNum(stats.n_buildings_a_risk) && stats.n_buildings_a_risk >= 0 ? fmtInt(stats.n_buildings_a_risk) + ' at risk' : 'at-risk count skipped, too many') + ')');
-      line('Buildings (' + BUILDINGS_B_LABEL + '): ' + fmtInt(stats.n_buildings_b));
-      line('Counties within ' + BUF_KM + ' km: ' + fmtDisplay(stats.counties_in_buffer));
-      var prow = stats.payam_rows || [];
-      if (prow.length) {
-        line('Payams within ' + BUF_KM + ' km (part inside the radius): population (at risk) | buildings | schools (at risk) | health (at risk)', 'gray');
-        prow.sort(function(a, b) { return (b.pop || 0) - (a.pop || 0); }).forEach(function(r) {
-          line('  ' + r.payam + ' (' + r.county + '): ' + fmtInt(r.pop) + ' (' + fmtInt(r.pop_risk) + ') | ' + fmtInt(r.bld) + ' | ' +
-            fmtInt(r.sch) + ' (' + fmtInt(r.sch_r) + ') | ' + fmtInt(r.hl) + ' (' + fmtInt(r.hl_r) + ')', 'black');
-        });
-      }
+      line('Counties within ' + BUF_KM + ' km: ' + fmtDisplay(stats.counties_in_buffer), 'gray');
 
       // --- Rainfall outlook ---
       hdr('Rainfall outlook (next 7 days)');
