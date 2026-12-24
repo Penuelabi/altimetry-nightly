@@ -45,10 +45,11 @@ var FLOOD_WINDOW = ['09-15', '09-26'];   // baseline window (labels only)
 var BASELINE_YEARS = [2017, 2025];       // baseline years (labels only)
 var HAND_MAX_M = 15;                     // year-by-year comparison: only terrain within this height above drainage
 var MIN_FLOOD_YEARS = 5;                 // pixels with fewer imaged years have no baseline (as in the v6 pipeline)
-var PRONE_MIN_YEARS = 2;                 // flood-prone = flooded in >= 2 baseline years (as in the payam figures)
 var FREQ_NORMAL = 0.70;                  // flooded in >= 70% of years -> normal for this season
 var FREQ_RECURRENT = 0.40;               // 40–70% -> recurrent
-var FREQ_RARE = 0.15;                    // < 15% -> unusual
+var FREQ_RARE = 0.15;                    // < 15% of years = 'unusual': not shown and not counted (mostly false alarms)
+var CONF_MIN = 0.85;                     // flooded now only where >= 85% of the 3x3 block (30 m pixels) is flooded
+var CONF_KERNEL_PX = 1;                  // 1 = 3x3 pixels (90 m)
 
 // --- River-level classification from the seasonal percentile ---
 var PCT_HIGH = 70;            // >= this -> Unusually high
@@ -255,26 +256,33 @@ var hasBase = nYearsImg.gte(MIN_FLOOD_YEARS);
 var yearBands = baseBands.filter(ee.Filter.stringContains('item', '20'))
   .filter(ee.Filter.inList('item', ['n_years', 'n_flood', 'freq', 'water_mask']).not());
 
-var flooded = ee.Image(FLOOD_EXTENT_ASSET).select(0).gt(0).unmask(0).rename('flooded');
+// Confident current flooding: the v6 extent is flooded or not, with no per-pixel confidence. A pixel counts only where
+// at least CONF_MIN of its 3x3 block is flooded (8 of 9 pixels), worked out at the asset's own 30 m pixels so the
+// map pyramids (max) cannot spread speckle. Places that flooded in < FREQ_RARE of baseline years are dropped too.
+var floodRaw = ee.Image(FLOOD_EXTENT_ASSET).select(0).gt(0).unmask(0);
+var floodProj = ee.Image(FLOOD_EXTENT_ASSET).select(0).projection();
+var floodAgree = floodRaw.reduceNeighborhood({reducer: ee.Reducer.mean(), kernel: ee.Kernel.square(CONF_KERNEL_PX, 'pixels')})
+  .reproject(floodProj);
+var rareHere = hasBase.and(freq.lt(FREQ_RARE));
+var flooded = floodRaw.and(floodAgree.gte(CONF_MIN)).and(rareHere.not()).rename('flooded');
 
 
 var cNormal = flooded.and(hasBase).and(freq.gte(FREQ_NORMAL));
 var cRecurrent = flooded.and(hasBase).and(freq.gte(FREQ_RECURRENT)).and(freq.lt(FREQ_NORMAL));
 var cOccasional = flooded.and(hasBase).and(freq.gte(FREQ_RARE)).and(freq.lt(FREQ_RECURRENT));
-var cUnusual = flooded.and(hasBase).and(freq.lt(FREQ_RARE));
 var cDrier = flooded.not().and(hasBase).and(freq.gte(FREQ_NORMAL));   // reported in the inspector only
 var cNoBase = flooded.and(hasBase.not());                              // reported in the inspector only
-// "At risk" = flooded now OR flood-prone (flooded in >= PRONE_MIN_YEARS baseline years), as in the payam figures
-var riskImg = flooded.max(nFloodImg.gte(PRONE_MIN_YEARS).and(hasBase)).rename('risk');
+// Exposure ("at risk") = confidently flooded now, nothing else
+var riskImg = flooded.rename('risk');
 
 var floodClass = flooded.multiply(0)
-  .where(cNormal, 1).where(cRecurrent, 2).where(cOccasional, 3).where(cUnusual, 4)
+  .where(cNormal, 1).where(cRecurrent, 2).where(cOccasional, 3).where(cNoBase, 4)
   .selfMask().rename('flood_class');
 var FLOOD_CLASSES = [
   ['08306b', 'Normally flooded at this time of year (≥ ' + FREQ_NORMAL * 100 + '% of years)'],
   ['4292c6', 'Recurrent flooding (' + FREQ_RECURRENT * 100 + '–' + FREQ_NORMAL * 100 + '% of years)'],
   ['fdae61', 'Occasional flooding (' + FREQ_RARE * 100 + '–' + FREQ_RECURRENT * 100 + '% of years)'],
-  ['e31a1c', 'Unusual flooding (< ' + FREQ_RARE * 100 + '% of years)']
+  ['9e9ac8', 'Flooded, no baseline (fewer than ' + MIN_FLOOD_YEARS + ' imaged years)']
 ];
 
 Map.addLayer(freq.updateMask(freq.gt(0).and(hasBase)).clip(aoi),
@@ -282,7 +290,7 @@ Map.addLayer(freq.updateMask(freq.gt(0).and(hasBase)).clip(aoi),
   'Flood frequency, ' + BASE_LABEL + ' (Sentinel-1 v6)', false);
 Map.addLayer(floodClass.clip(aoi),
   {min: 1, max: FLOOD_CLASSES.length, palette: FLOOD_CLASSES.map(function(c) { return c[0]; })},
-  'Current flood extent (v6, last 12 days) vs baseline', true, 0.5);
+  'Flood extent now, confident (v6, last 12 days) vs baseline', true, 0.5);
 
 // ==========================================
 // 5c. COUNTY BULLETIN (antecedent conditions + spell outlook, from Colab)
@@ -413,7 +421,6 @@ var floodBands = flooded.rename('flood_fraction')
   .addBands(cNormal.rename('ff_normal'))
   .addBands(cRecurrent.rename('ff_recurrent'))
   .addBands(cOccasional.rename('ff_occasional'))
-  .addBands(cUnusual.rename('ff_unusual'))
   .addBands(cDrier.rename('ff_drier'))
   .addBands(cNoBase.rename('ff_nobase'));
 var floodHistBands = flooded.and(lowland).rename('flood_fraction_lowland')
@@ -446,7 +453,7 @@ var getStationStats = function(geom, uid) {
     n_buildings_a: buildingsA.filterBounds(buf).size(),
     n_buildings_b: buildingsB.filterBounds(buf).size()
   });
-  // At-risk figures (flooded now or in >= FREQ_RARE of baseline years) and a payam-by-payam breakdown
+  // At-risk figures (confidently flooded now) and a payam-by-payam breakdown
   var schoolsR = riskImg.reduceRegions({collection: schools.filterBounds(buf), reducer: ee.Reducer.max(), scale: 30, tileScale: 4});
   var healthR = riskImg.reduceRegions({collection: health.filterBounds(buf), reducer: ee.Reducer.max(), scale: 30, tileScale: 4});
   var popRisk = worldpop.multiply(riskImg).rename('pop_risk').reduceRegion({
@@ -525,7 +532,7 @@ var STAT_KEYS = [
   'county_at_station', 'counties_in_buffer',
   'n_schools', 'n_health', 'n_buildings_a', 'n_buildings_b', 'worldpop_buffer',
   'n_schools_risk', 'n_health_risk', 'n_buildings_a_risk', 'pop_risk',
-  'flood_fraction', 'ff_normal', 'ff_recurrent', 'ff_occasional', 'ff_unusual', 'ff_drier', 'ff_nobase',
+  'flood_fraction', 'ff_normal', 'ff_recurrent', 'ff_occasional', 'ff_drier', 'ff_nobase',
   'flood_area_now_km2', 'flood_hist_mean_km2', 'flood_hist_min_km2', 'flood_hist_max_km2',
   'flood_rank_pctile', 'flood_years_used',
   'gfs_7d_mm', 'ecmwf_7d_mm', 'gfs_minus_chirps_point_mm', 'gfs_minus_chirps_regional_mm',
@@ -539,11 +546,10 @@ var STAT_LABELS = {
   n_buildings_a: 'Buildings within ' + BUF_KM + ' km (' + BUILDINGS_A_LABEL + ')',
   n_buildings_b: 'Buildings within ' + BUF_KM + ' km (' + BUILDINGS_B_LABEL + ')',
   worldpop_buffer: 'WorldPop population (2020), ' + BUF_KM + ' km radius',
-  flood_fraction: 'Flooded now (share of ' + BUF_KM + ' km radius)',
+  flood_fraction: 'Flooded now, confident (share of ' + BUF_KM + ' km radius)',
   ff_normal: '  normally flooded at this time of year',
   ff_recurrent: '  recurrent flooding',
   ff_occasional: '  occasional flooding',
-  ff_unusual: '  unusual flooding',
   ff_nobase: '  flooded, no baseline',
   ff_drier: 'Normally flooded but dry now (drier than usual)',
   gfs_7d_mm: 'GFS 7-day outlook at station (mm)',
@@ -557,7 +563,7 @@ var STAT_LABELS = {
 };
 var RAIN_KEYS = ['gfs_7d_mm', 'ecmwf_7d_mm', 'gfs_minus_chirps_point_mm', 'gfs_minus_chirps_regional_mm'];
 var CATCH_KEYS = ['catch_gfs_7d_mm', 'catch_ecmwf_7d_mm', 'catch_gfs_anom_mm', 'catchment_area_km2'];
-var FLOOD_KEYS = ['flood_fraction', 'ff_normal', 'ff_recurrent', 'ff_occasional', 'ff_unusual', 'ff_nobase', 'ff_drier'];
+var FLOOD_KEYS = ['flood_fraction', 'ff_normal', 'ff_recurrent', 'ff_occasional', 'ff_nobase', 'ff_drier'];
 
 var isNum = function(v) { return v !== null && v !== undefined && typeof v === 'number' && !isNaN(v); };
 var fmtCsv = function(v) {
@@ -619,7 +625,8 @@ legend.add(ui.Label('Thick black outline = quality warning (unconfirmed jump or 
 var floodLegend = ui.Panel({style: {padding: '6px 10px', margin: '0 0 8px 0', border: '1px solid #ddd'}});
 floodLegend.add(ui.Label('Flood extent (last 12 days) vs the September flood season',
   {fontWeight: 'bold', fontSize: '12px', margin: '0 0 2px 0'}));
-floodLegend.add(ui.Label('Sentinel-1 method v6, built-up land removed; baseline ' + BASE_LABEL + ', share of years each place was flooded',
+floodLegend.add(ui.Label('Sentinel-1 method v6, built-up land removed; only where ≥ ' + CONF_MIN * 100 + '% of the 3×3 block is flooded; ' +
+  'baseline ' + BASE_LABEL + ', share of years each place was flooded; unusual flooding not shown',
   {fontSize: '10px', color: 'gray', margin: '0 0 4px 0'}));
 FLOOD_CLASSES.forEach(function(c) { floodLegend.add(legendRow(c[0], c[1])); });
 
@@ -679,8 +686,9 @@ var METHOD_TEXT = [
     '2017-2019 dry reference; in the upland states only inside the known water mask), HAND <= 5 m, built-up land removed ' +
     '(WorldCover, GHSL 2025). Baseline v6 = years flooded / years imaged in the ' + FLOOD_WINDOW[0] + ' to ' + FLOOD_WINDOW[1] +
     ' window, ' + BASELINE_YEARS[0] + '-' + BASELINE_YEARS[1] + ' (at least ' + MIN_FLOOD_YEARS + ' imaged years). The ' +
-    'current extent covers the last 12 days of any month, so outside September "unusual" means wetter than the September ' +
-    'flood season in other years. Flood-prone = flooded in at least ' + PRONE_MIN_YEARS + ' baseline years. The year-by-year ' +
+    'current extent covers the last 12 days of any month and is compared with the September flood season. Shown and counted as flooded now only where at least ' + CONF_MIN * 100 + '% of the 3x3 block ' +
+    'of 30 m pixels (90 m) is flooded, and not where the place flooded in fewer than ' + FREQ_RARE * 100 + '% of baseline years ' +
+    '("unusual"): in the dry season these are mostly false alarms from vegetation and soil changes. The year-by-year ' +
     'ranking around a station is shown only if the baseline asset holds per-year bands.'],
   [ 'County bulletin', 'Antecedent conditions per county: rainfall from GSMaP (gauge-corrected satellite ' +
     'rainfall) and soil moisture, ET and runoff from NASA SMAP L4, for 7/15/30-day windows, as percentiles ' +
@@ -692,7 +700,7 @@ var METHOD_TEXT = [
     'them the next two weeks of rain could refill: severe < 25%, moderate 25–75%, easing ≥ 75%. Local soils ' +
     'can be dry while river flooding from upstream continues: the land model does not include river overflow.'],
   ['Exposure', 'Schools, health facilities, buildings and WorldPop 2020 population are counted within ' + BUF_KM + ' km of the ' +
-    'station; at risk = flooded now or flood-prone. ' + BUILDINGS_A_LABEL + ' and ' + BUILDINGS_B_LABEL + ' overlap, so the two ' +
+    'station; at risk = confidently flooded now (see Flood extent). ' + BUILDINGS_A_LABEL + ' and ' + BUILDINGS_B_LABEL + ' overlap, so the two ' +
     'building counts are alternatives, not additive. Counties come from the AOI field ' + ADM2_FIELD + '.'],
   ['Past floods and plan figures', 'People affected by floods in earlier assessments (county), the 2026 Floods & Drought Plan ' +
     'scenarios (planning figures, not forecasts) and the settlements assessed in September 2025, as in the source files.']
@@ -963,7 +971,6 @@ function payamCard(p, c, payamName) {
     if (p.flood_freq !== undefined && p.flood_freq !== null) { w.push(row('Floods in a typical year', pct(p.flood_freq) + ' of the payam')); }
     if (p.flooded_now_share !== undefined && p.flooded_now_share !== null) { w.push(row('Flooded this season', pct(p.flooded_now_share) + ' of the payam')); }
     w.push(row('Flood rank among 512 payams (100 = most often)', fmt(p.flood_risk_pctile)));
-    w.push(row('On flood-prone land: schools / health / buildings', cnt(p.schools_at_risk) + ' / ' + cnt(p.health_at_risk) + ' / ' + cnt(p.buildings_at_risk)));
     w.push(row('Rain ' + (p.rain_30d_start ? day(p.rain_30d_start) + '–' + day(p.rain_newest_pentad_end) : 'last 30 days'),
                p.rain_30d_mm === undefined || p.rain_30d_mm === null ? '—' : fmt(p.rain_30d_mm) + ' mm' +
                (p.rain_30d_pct_normal === undefined || p.rain_30d_pct_normal === null ? ' (normal near zero)' : ' (' + fmt(p.rain_30d_pct_normal) + '% of normal)')));
@@ -1398,7 +1405,7 @@ Map.onClick(function(coords) {
 
       // --- Flood extent vs same season ---
       hdr('Flooding vs the same season, ' + BASE_LABEL);
-      FLOOD_KEYS.forEach(function(k) { line(STAT_LABELS[k] + ': ' + fmtPctArea(stats[k]), k === 'ff_unusual' ? '#c0392b' : null); });
+      FLOOD_KEYS.forEach(function(k) { line(STAT_LABELS[k] + ': ' + fmtPctArea(stats[k]), null); });
       if (fh) {
         line('Flooded lowland now: ' + fmtInt(fh.nowKm2) + ' km²; baseline mean ' + fmtInt(fh.meanKm2) +
           ' km² (range ' + fmtInt(fh.minKm2) + '–' + fmtInt(fh.maxKm2) + ')');
@@ -1410,19 +1417,18 @@ Map.onClick(function(coords) {
       }
 
       // --- Administrative area and exposure ---
-      hdr('Exposure and infrastructure at risk of flooding (' + BUF_KM + ' km radius; at risk = flooded now or in >= ' +
-        (FREQ_RARE * 100) + '% of years)');
+      hdr('Exposure: flooded now within ' + BUF_KM + ' km (confident, ≥ ' + CONF_MIN * 100 + '% of the 3×3 block)');
       line(STAT_LABELS.county_at_station + ': ' + fmtDisplay(stats.county_at_station));
-      line('WorldPop population (2020): ' + fmtInt(stats.worldpop_buffer) + ', of which ' + fmtInt(stats.pop_risk) + ' at risk');
-      line('Schools: ' + fmtInt(stats.n_schools) + ' (' + fmtInt(stats.n_schools_risk) + ' at risk) | Health facilities: ' +
-        fmtInt(stats.n_health) + ' (' + fmtInt(stats.n_health_risk) + ' at risk)');
+      line('WorldPop population (2020): ' + fmtInt(stats.worldpop_buffer) + ', of which ' + fmtInt(stats.pop_risk) + ' flooded now');
+      line('Schools: ' + fmtInt(stats.n_schools) + ' (' + fmtInt(stats.n_schools_risk) + ' flooded now) | Health facilities: ' +
+        fmtInt(stats.n_health) + ' (' + fmtInt(stats.n_health_risk) + ' flooded now)');
       line('Buildings (' + BUILDINGS_A_LABEL + '): ' + fmtInt(stats.n_buildings_a) + ' (' +
-        (isNum(stats.n_buildings_a_risk) && stats.n_buildings_a_risk >= 0 ? fmtInt(stats.n_buildings_a_risk) + ' at risk' : 'at-risk count skipped, too many') + ')');
+        (isNum(stats.n_buildings_a_risk) && stats.n_buildings_a_risk >= 0 ? fmtInt(stats.n_buildings_a_risk) + ' flooded now' : 'flooded count skipped, too many') + ')');
       line('Buildings (' + BUILDINGS_B_LABEL + '): ' + fmtInt(stats.n_buildings_b));
       line('Counties within ' + BUF_KM + ' km: ' + fmtDisplay(stats.counties_in_buffer));
       var prow = stats.payam_rows || [];
       if (prow.length) {
-        line('Payams within ' + BUF_KM + ' km (part inside the radius): population (at risk) | buildings | schools (at risk) | health (at risk)', 'gray');
+        line('Payams within ' + BUF_KM + ' km (part inside the radius): population (flooded now) | buildings | schools (flooded now) | health (flooded now)', 'gray');
         prow.sort(function(a, b) { return (b.pop || 0) - (a.pop || 0); }).forEach(function(r) {
           line('  ' + r.payam + ' (' + r.county + '): ' + fmtInt(r.pop) + ' (' + fmtInt(r.pop_risk) + ') | ' + fmtInt(r.bld) + ' | ' +
             fmtInt(r.sch) + ' (' + fmtInt(r.sch_r) + ') | ' + fmtInt(r.hl) + ' (' + fmtInt(r.hl_r) + ')', 'black');
