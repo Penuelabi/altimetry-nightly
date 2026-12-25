@@ -65,15 +65,15 @@ Rumbek North,Lakes,Gulnam km 4574,hydroweb:104260,0.0,55.0,Yei km 4546,hydroweb:
 Tambura,Western Equatoria,Jur km 4973,hydroweb:108191,0.0,26.0,Jur km 4964,hydroweb:108192,0.0,26.0,False,high,OK (gauge on the county),high,False,False
 Terekeka,Central Equatoria,"White Nile, River",dahiti:15556,0.0,10.0,White Nile km 4845,hydroweb:7967,0.0,18.0,False,medium,OK (gauge on the county),medium,False,False
 Tonj East,Warrap,Bahr Al Arab Trib 02 km 4435,hydroweb:104261,9.2,28.0,Bahr Al Arab Trib 02 km 4426,hydroweb:103843,9.8,30.0,False,high,OK (gauge on the county),high,False,False
-Tonj North,Warrap,"Unknown, River",dahiti:2687,0.0,45.0,Bahr Al Arab Trib 02 km 4426,hydroweb:103843,0.0,30.0,False,high,REVIEW DATA AGE,medium,True,False
-Tonj South,Warrap,"Unknown, River",dahiti:2686,30.2,45.0,Jur km 4780,hydroweb:102830,50.0,9.0,False,high,REVIEW DATA AGE,medium,True,False
+Tonj North,Warrap,"Unknown, River",dahiti:2687,0.0,35.0,Bahr Al Arab Trib 02 km 4426,hydroweb:103843,0.0,30.0,False,high,REVIEW DATA AGE,medium,True,False
+Tonj South,Warrap,"Unknown, River",dahiti:2686,30.2,35.0,Jur km 4780,hydroweb:102830,50.0,9.0,False,high,REVIEW DATA AGE,medium,True,False
 Torit,Eastern Equatoria,White Nile km 4934,hydroweb:7853,53.2,13.0,Achwa km 5095,hydroweb:105857,56.4,10.0,False,medium,OK,medium,False,False
 Twic,Warrap,Lol Trib01 km 4417,hydroweb:103547,0.0,32.0,Bhr Lgzl Trib 04 km 4404,hydroweb:103100,8.3,7.0,False,high,REVIEW DATA AGE,medium,True,False
 Twic East,Jonglei,"White Nile, River",dahiti:17749,0.0,39.0,"White Nile, River",dahiti:17752,0.0,22.0,False,medium,REVIEW DATA AGE,low,True,False
 Ulang,Upper Nile,Sobat Trib 01 km 4390,hydroweb:113241,0.1,10.0,"Sobat, River",dahiti:23359,0.0,4.0,False,high,OK (gauge on the county),high,False,False
 Uror,Jonglei,Fulus km 4188,hydroweb:106719,25.3,33.0,Pibor km 4497,hydroweb:7938,41.0,29.0,False,high,REVIEW DATA AGE,medium,True,False
 Wau,Western Bahr el Ghazal,Jur km 4808,hydroweb:111154,0.0,6.0,Busseri km 4772,hydroweb:111155,0.0,26.0,False,high,OK (gauge on the county),high,False,False
-Wulu,Lakes,"Unknown, River",dahiti:2686,7.0,45.0,Gulnam km 4669,hydroweb:104259,44.2,28.0,False,high,REVIEW DATA AGE,medium,True,False
+Wulu,Lakes,"Unknown, River",dahiti:2686,7.0,35.0,Gulnam km 4669,hydroweb:104259,44.2,28.0,False,high,REVIEW DATA AGE,medium,True,False
 Yambio,Western Equatoria,Ibba km 4410,hydroweb:111296,21.3,35.0,Jur km 4973,hydroweb:108191,60.3,26.0,False,medium,REVIEW DATA AGE,low,True,False
 Yei,Central Equatoria,Yei km 4848,hydroweb:203361,35.3,13.0,Yei km 4779,hydroweb:105342,70.2,12.0,False,high,OK,high,False,False
 Yirol East,Lakes,White Nile km 4716,hydroweb:7890,21.3,10.0,Lnyl L Byd km 4552,hydroweb:203360,0.0,13.0,False,high,OK,high,False,False
