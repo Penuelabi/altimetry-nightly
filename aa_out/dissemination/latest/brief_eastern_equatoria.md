@@ -1,6 +1,6 @@
 # Eastern Equatoria - anticipatory action situation brief
 
-Prepared 2026-12-24 18:32 UTC for the Eastern Equatoria state TWG-AA. Rain and soil data to 2026-12-21; ECMWF run 2026-12-24 00 UTC.
+Prepared 2026-12-25 02:39 UTC for the Eastern Equatoria state TWG-AA. Rain and soil data to 2026-12-22; ECMWF run 2026-12-24 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -17,7 +17,7 @@ Prepared 2026-12-24 18:32 UTC for the Eastern Equatoria state TWG-AA. Rain and s
 | Kapoeta East | Eastern Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 631 |
 | Kapoeta North | Eastern Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 403 |
 | Kapoeta South | Eastern Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 3 |
-| Lafon | Eastern Equatoria | **ORANGE** | drought / dry spell | 1 | 0% | 1,795 |
+| Lafon | Eastern Equatoria | **ORANGE** | drought / dry spell | 0 | 0% | 1,795 |
 | Magwi | Eastern Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 843 |
 | Torit | Eastern Equatoria | **YELLOW** | drought / dry spell | 2 | 0% | 14 |
 
