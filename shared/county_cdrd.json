@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 12:48 UTC",
+ "generated": "2026-12-25 12:37 UTC",
  "n": 79,
  "counties": [
   {
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 140 d ago)",
+     "flood_status": "Stale (last pass 142 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 337 d ago)",
+     "flood_status": "Stale (last pass 339 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 337 d ago)",
+     "flood_status": "Stale (last pass 339 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 81 d ago)",
+     "flood_status": "Stale (last pass 83 d ago)",
      "last_date": "2026-10-02"
     }
    ],
