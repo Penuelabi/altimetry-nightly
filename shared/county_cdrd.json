@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 12:37 UTC",
+ "generated": "2026-12-26 11:55 UTC",
  "n": 79,
  "counties": [
   {
@@ -1112,9 +1112,9 @@
      "relation": "local",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 48.8889,
+     "seasonal_pctile": 44.6809,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-10"
+     "last_date": "2026-11-20"
     }
    ],
    "now": [],
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 142 d ago)",
+     "flood_status": "Stale (last pass 143 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 339 d ago)",
+     "flood_status": "Stale (last pass 340 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -2997,9 +2997,9 @@
      "relation": "local",
      "confidence": "high",
      "km": 30.2,
-     "seasonal_pctile": 19.2308,
+     "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-10"
+     "last_date": "2026-11-20"
     }
    ],
    "now": [
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 339 d ago)",
+     "flood_status": "Stale (last pass 340 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4162,9 +4162,9 @@
      "relation": "local",
      "confidence": "high",
      "km": 7.0,
-     "seasonal_pctile": 19.2308,
+     "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-10"
+     "last_date": "2026-11-20"
     }
    ],
    "now": [
@@ -4181,7 +4181,7 @@
    "vci_crop": 96,
    "flood_freq": 0.03,
    "flood_type": "P",
-   "flood_type_note": "gauge at 19th percentile of its season, 30-day rain 147% of normal"
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 147% of normal"
   },
   {
    "county": "Mundri East",
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 83 d ago)",
+     "flood_status": "Stale (last pass 84 d ago)",
      "last_date": "2026-10-02"
     }
    ],
