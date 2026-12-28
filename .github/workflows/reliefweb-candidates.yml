@@ -1,0 +1,40 @@
+name: ReliefWeb news candidates
+
+# Saves recent ReliefWeb reports on South Sudan to data/reliefweb_candidates.json before the Sunday news compile.
+# These are unverified candidates: nothing is added to data/news.json and nothing is emailed or posted.
+# Needs the repository variable RELIEFWEB_APPNAME (Settings > Secrets and variables > Actions > Variables).
+
+on:
+  schedule:
+    - cron: '23 3 * * 0'   # Sunday 05:23 Juba
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Fetch candidates
+        env:
+          RELIEFWEB_APPNAME: ${{ vars.RELIEFWEB_APPNAME }}
+        run: |
+          python3 reliefweb_candidates.py 10 --json > "$RUNNER_TEMP/candidates.json" || { cat "$RUNNER_TEMP/candidates.json"; exit 1; }
+
+      - name: Save the list to the repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILE=data/reliefweb_candidates.json
+          if cmp -s "$RUNNER_TEMP/candidates.json" "$FILE"; then echo 'No change'; exit 0; fi
+          SHA=$(gh api "repos/$GITHUB_REPOSITORY/contents/$FILE?ref=main" --jq .sha 2>/dev/null) || SHA=''
+          base64 -w0 "$RUNNER_TEMP/candidates.json" \
+            | jq -R --arg sha "$SHA" '{message: "Update ReliefWeb news candidates [skip ci]", branch: "main", content: .}
+                                      + (if $sha == "" then {} else {sha: $sha} end)' \
+            | gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$FILE" --input - --silent

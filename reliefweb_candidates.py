@@ -21,7 +21,7 @@ import sys
 import urllib.parse
 import urllib.request
 
-API = 'https://api.reliefweb.int/v1/reports'
+API = 'https://api.reliefweb.int/v2/reports'
 FIELDS = ['title', 'url_alias', 'url', 'date.created', 'date.original', 'source.name', 'format.name', 'disaster_type.name']
 KEYWORDS = ('flood OR flooding OR "heavy rain" OR rainfall OR drought OR "dry spell" OR cholera OR "hepatitis E" '
             'OR malaria OR "El Nino" OR "Lake Victoria" OR dyke OR "food insecurity"')
