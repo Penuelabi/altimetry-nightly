@@ -23,7 +23,7 @@ jobs:
 
       - name: Fetch candidates
         env:
-          RELIEFWEB_APPNAME: ${{ vars.RELIEFWEB_APPNAME }}
+          RELIEFWEB_APPNAME: ${{ vars.RELIEFWEB_APPNAME || vars.RELIEFWEB_APPNAM }}
         run: |
           python3 reliefweb_candidates.py 10 --json > "$RUNNER_TEMP/candidates.json" || { cat "$RUNNER_TEMP/candidates.json"; exit 1; }
 
