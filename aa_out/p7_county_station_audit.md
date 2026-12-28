@@ -33,12 +33,12 @@
 | Mayendit | Bahr Al Arab Trib 02 km 4435 | 2.3 | 31.0 | White Nile km 4336 | 24.3 | linked reading 31 days old |
 | Abiemnhom | Bhar-al-arab, River | 0.0 | 37.0 | Bhar Al Arab km 4390 | 0.0 | linked reading 37 days old |
 | Luakpiny/Nasir | Baro km 4388 | 0.0 | 38.0 | Sobat km 4301 | 0.0 | linked reading 38 days old |
-| Akobo | Pipor, River | 0.0 | 55.0 | Baro Trib 01 km 4483 | 12.8 | linked reading 55 days old |
-| Aweil West | Wadi Boro, River | 0.0 | 62.0 | Lol km 4833 | 0.0 | linked reading 62 days old |
+| Akobo | Pipor, River | 0.0 | 32.0 | Baro Trib 01 km 4483 | 12.8 | linked reading 32 days old |
+| Aweil West | Wadi Boro, River | 0.0 | 35.0 | Lol km 4833 | 0.0 | linked reading 35 days old |
 | Mayom | Bhar El Gazal km 4278 | 0.0 | 31.0 | Bhr Lgzl Trib 03 km 4333 | 0.0 | linked reading 31 days old |
 | Rumbek East | Gulnam km 4669 | 0.0 | 31.0 | Yei km 4546 | 1.2 | linked reading 31 days old |
 | Rumbek Centre | Gulnam km 4631 | 0.0 | 343.0 | Yei km 4546 | 17.6 | linked reading 343 days old |
-| Nyirol | Fulus km 4165 | 0.0 | 146.0 | Sobat km 4187 | 0.1 | linked reading 146 days old |
+| Nyirol | Fulus km 4165 | 0.0 | 146.0 | Sobat, River | 0.0 | linked reading 146 days old |
 | Rumbek North | Gulnam km 4574 | 0.0 | 58.0 | Yei km 4546 | 35.6 | linked reading 58 days old |
 | Tonj North | Unknown, River | 0.0 | 38.0 | Bahr Al Arab Trib 02 km 4355 | 0.0 | linked reading 38 days old |
 | Twic | Lol Trib01 km 4417 | 0.0 | 35.0 | Bhr Lgzl Trib 04 km 4404 | 8.3 | linked reading 35 days old |
