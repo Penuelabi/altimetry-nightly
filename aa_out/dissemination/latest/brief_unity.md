@@ -1,6 +1,6 @@
 # Unity - anticipatory action situation brief
 
-Prepared 2026-12-29 05:02 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-26; ECMWF run 2026-12-28 12 UTC.
+Prepared 2026-12-29 18:50 UTC for the Unity state TWG-AA. Rain and soil data to 2026-12-26; ECMWF run 2026-12-29 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 

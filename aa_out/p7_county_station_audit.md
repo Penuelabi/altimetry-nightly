@@ -23,7 +23,7 @@
 | Tonj South | Unknown, River | 30.2 | 39.0 | Jur km 4780 | 50.0 | linked reading 39 days old |
 | Cueibet | Gulnam km 4631 | 25.6 | 344.0 | Yei km 4546 | 87.5 | linked reading 344 days old |
 | Uror | Fulus km 4188 | 25.3 | 37.0 | Pibor km 4625 | 52.2 | linked reading 37 days old |
-| Panyijiar | Gulnam km 4574 | 22.2 | 59.0 | White Nile km 4528 | 0.0 | linked reading 59 days old |
+| Panyijiar | Gulnam km 4574 | 22.2 | 59.0 | White Nile km 4395 | 0.0 | linked reading 59 days old |
 | Yambio | Ibba km 4410 | 21.3 | 39.0 | Jur km 4973 | 60.3 | linked reading 39 days old |
 | Malakal | Sobat, River | 18.0 | 53.0 | White Nile, River | 0.0 | linked reading 53 days old |
 | Rubkona | Bahr Al Arab km 4333 | 14.1 | 32.0 | Bahr Al Arab km 4263 | 0.0 | linked reading 32 days old |
@@ -36,13 +36,13 @@
 | Luakpiny/Nasir | Baro km 4388 | 0.0 | 39.0 | Sobat km 4301 | 0.0 | linked reading 39 days old |
 | Abiemnhom | Bhar-al-arab, River | 0.0 | 38.0 | Bhar Al Arab km 4390 | 0.0 | linked reading 38 days old |
 | Akobo | Pipor, River | 0.0 | 33.0 | Baro Trib 01 km 4483 | 12.8 | linked reading 33 days old |
-| Mayom | Bhar El Gazal km 4278 | 0.0 | 32.0 | Bhr Lgzl Trib 03 km 4333 | 0.0 | linked reading 32 days old |
+| Mayom | Bhar El Gazal km 4278 | 0.0 | 32.0 | Bhr Lgzl Trib 04 km 4385 | 0.0 | linked reading 32 days old |
 | Rumbek East | Gulnam km 4669 | 0.0 | 32.0 | Yei km 4546 | 1.2 | linked reading 32 days old |
 | Rumbek Centre | Gulnam km 4631 | 0.0 | 344.0 | Yei km 4546 | 17.6 | linked reading 344 days old |
 | Nyirol | Fulus km 4165 | 0.0 | 147.0 | Sobat, River | 0.0 | linked reading 147 days old |
 | Rumbek North | Gulnam km 4574 | 0.0 | 59.0 | Yei km 4546 | 35.6 | linked reading 59 days old |
 | Tonj North | Unknown, River | 0.0 | 39.0 | Bahr Al Arab Trib 02 km 4355 | 0.0 | linked reading 39 days old |
 | Twic | Lol Trib01 km 4417 | 0.0 | 36.0 | Bhr Lgzl Trib 04 km 4404 | 8.3 | linked reading 36 days old |
-| Twic East | White Nile, River | 0.0 | 43.0 | White Nile, River | 0.0 | linked reading 43 days old |
+| Twic East | White Nile, River | 0.0 | 43.0 | White Nile km 4536 | 0.0 | linked reading 43 days old |
 
 Rules: review when the linked gauge is over 100 km from the county, its latest reading is over 30 days old, or a fresh gauge is at least 25 km closer. The link file is not changed by this audit.
