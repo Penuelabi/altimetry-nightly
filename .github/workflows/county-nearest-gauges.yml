@@ -1,0 +1,48 @@
+name: Nearest gauges within 150 km of each county with dated levels (manual, Drive read only, writes climate-data-nearest branch only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  nearest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+      DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+      ALTIMETRY_OUT_DIR: ${{ github.workspace }}/altdata
+      BULLETIN_OUT_DIR: ${{ github.workspace }}/bulletin
+      BULLETIN_FOLDER_ID: ${{ secrets.BULLETIN_FOLDER_ID }}
+      GAUGE_OUT_DIR: ${{ github.workspace }}/gauge_out
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-bulletin.txt
+      - name: Pull files from Drive (read only)
+        run: |
+          python drive_sync.py pull bulletin
+          python drive_sync.py pull
+      - run: python county_nearest_gauges.py
+      - name: Publish the CSVs to the climate-data-nearest branch (never main)
+        if: success()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp gauge_out/*.csv "$RUNNER_TEMP/out/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan climate-data-nearest
+          git rm -rf -q . || true
+          mkdir -p data/climate && cp "$RUNNER_TEMP"/out/*.csv data/climate/
+          git add -f data/climate
+          git commit -q -m "nearest-gauge CSVs from run ${{ github.run_id }} [skip ci]"
+          git push -f origin climate-data-nearest
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: county-nearest-gauges
+          path: |
+            gauge_out/county_nearest_gauges.csv
+            gauge_out/nearest_gauge_levels.csv
+# Reads Drive files (read only), uploads two CSVs as a run artifact and pushes them to the climate-data-nearest branch only. It never writes to Drive or main.
