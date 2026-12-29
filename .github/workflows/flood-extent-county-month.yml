@@ -1,0 +1,50 @@
+name: Monthly Sentinel-1 flooded area per county 2017 to now (manual, writes climate-data-flood branch only)
+on:
+  workflow_dispatch:
+    inputs:
+      years:
+        description: 'Years as a JSON list'
+        required: false
+        default: '[2017,2018,2019,2020,2021,2022,2023,2024,2025,2026]'
+permissions:
+  contents: write
+jobs:
+  extent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        year: ${{ fromJSON(github.event.inputs.years) }}
+    env:
+      GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+      FLOOD_YEAR: ${{ matrix.year }}
+      FLOOD_OUT_DIR: ${{ github.workspace }}/flood_out
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install earthengine-api pandas
+      - run: python flood_extent_county_month.py
+      - name: Publish the year's CSV to the climate-data-flood branch (never main)
+        if: success()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp flood_out/*.csv "$RUNNER_TEMP/out/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch origin climate-data-flood 2>/dev/null && git checkout -B climate-data-flood origin/climate-data-flood || { git checkout --orphan climate-data-flood; git rm -rf -q . || true; }
+            mkdir -p data/climate && cp "$RUNNER_TEMP"/out/*.csv data/climate/
+            git add -f data/climate
+            git commit -q -m "flood extent ${{ matrix.year }} [skip ci]" || true
+            git push origin climate-data-flood && break
+            sleep $((RANDOM % 20 + 5))
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: flood-extent-${{ matrix.year }}
+          path: flood_out/
+# Pushes only the year's CSV to the climate-data-flood branch. It never writes to main, never emails and never posts.
