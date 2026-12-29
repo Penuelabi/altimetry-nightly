@@ -1,0 +1,605 @@
+county,rank,station_uid,station_name,river,km,lat,lon
+Abiemnhom,1,hydroweb:7825,Bhar Al Arab km 4390,Bhar Al Arab km 4390,0.0,9.3144,28.8988
+Abiemnhom,2,dahiti:18741,"Bhar-al-arab, River","Bhar-al-arab, River",0.0,9.3144,28.9005
+Abiemnhom,3,hydroweb:104262,Bahr Al Arab km 4333,Bahr Al Arab km 4333,0.0,9.6582,29.3293
+Abiemnhom,4,hydroweb:109368,Bahr Al Arab km 4307,Bahr Al Arab km 4307,0.0,9.5869,29.4294
+Abiemnhom,5,hydroweb:109899,Bhr Lgzl Trib 02 km 4375,Bhr Lgzl Trib 02 km 4375,4.8,9.2746,28.9486
+Abiemnhom,6,hydroweb:103101,Bhr Lgzl Trib 04 km 4385,Bhr Lgzl Trib 04 km 4385,5.7,9.2613,28.8886
+Abiemnhom,7,hydroweb:103100,Bhr Lgzl Trib 04 km 4404,Bhr Lgzl Trib 04 km 4404,14.7,9.1788,28.87
+Abiemnhom,8,hydroweb:111300,Bahr Al Arab km 4263,Bahr Al Arab km 4263,27.3,9.4102,29.6182
+Abyei Region,1,hydroweb:7825,Bhar Al Arab km 4390,Bhar Al Arab km 4390,15.0,9.3144,28.8988
+Abyei Region,2,dahiti:18741,"Bhar-al-arab, River","Bhar-al-arab, River",15.2,9.3144,28.9005
+Abyei Region,3,hydroweb:103101,Bhr Lgzl Trib 04 km 4385,Bhr Lgzl Trib 04 km 4385,16.7,9.2613,28.8886
+Abyei Region,4,hydroweb:109899,Bhr Lgzl Trib 02 km 4375,Bhr Lgzl Trib 02 km 4375,21.7,9.2746,28.9486
+Abyei Region,5,hydroweb:103100,Bhr Lgzl Trib 04 km 4404,Bhr Lgzl Trib 04 km 4404,22.3,9.1788,28.87
+Abyei Region,6,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,25.4,9.1201,28.5157
+Abyei Region,7,hydroweb:104262,Bahr Al Arab km 4333,Bahr Al Arab km 4333,36.2,9.6582,29.3293
+Abyei Region,8,hydroweb:7824,Lol km 4471,Lol km 4471,40.3,8.9862,28.5451
+Akobo,1,hydroweb:7938,Pibor km 4497,Pibor km 4497,0.0,7.6798,33.0476
+Akobo,2,dahiti:23354,"Pibor, River","Pibor, River",0.0,7.7368,33.0347
+Akobo,3,hydroweb:7937,Pibor km 4485,Pibor km 4485,0.0,7.7374,33.0339
+Akobo,4,dahiti:23353,"Pipor, River","Pipor, River",0.0,7.8554,33.0077
+Akobo,5,hydroweb:7936,Nyanding km 4459,Nyanding km 4459,0.0,7.8553,33.0081
+Akobo,6,hydroweb:102319,Baro Trib 01 km 4483,Baro Trib 01 km 4483,12.8,7.868,33.4725
+Akobo,7,dahiti:8313,"Sobat, River","Sobat, River",23.0,8.6337,32.7122
+Akobo,8,dahiti:3764,"Unknown, River","Unknown, River",26.5,8.1425,33.2165
+Aweil Centre,1,hydroweb:102143,Chel km 4942,Chel km 4942,0.0,8.5769,26.7678
+Aweil Centre,2,hydroweb:101700,Chel km 4862,Chel km 4862,0.0,8.8477,26.9252
+Aweil Centre,3,hydroweb:107358,Chel km 5070,Chel km 5070,0.0,8.1432,26.398
+Aweil Centre,4,hydroweb:107357,Chel km 5095,Chel km 5095,10.0,8.0158,26.4266
+Aweil Centre,5,hydroweb:7813,Bahr km 4651,Bahr km 4651,20.1,8.6897,27.6767
+Aweil Centre,6,dahiti:23343,"Wadi Boro, River","Wadi Boro, River",20.1,9.0303,26.5003
+Aweil Centre,7,hydroweb:7907,Lol km 4861,Lol km 4861,20.2,9.0304,26.4986
+Aweil Centre,8,hydroweb:107675,Lol km 4692,Lol km 4692,21.2,8.9459,27.4148
+Aweil East,1,hydroweb:203695,Lol km 4620,Lol km 4620,0.0,8.9499,27.8424
+Aweil East,2,hydroweb:200088,Lol km 4696,Lol km 4696,0.0,8.9436,27.3787
+Aweil East,3,hydroweb:107675,Lol km 4692,Lol km 4692,0.0,8.9459,27.4148
+Aweil East,4,hydroweb:7813,Bahr km 4651,Bahr km 4651,10.7,8.6897,27.6767
+Aweil East,5,hydroweb:111156,Lol km 4729,Lol km 4729,16.9,9.042,27.2164
+Aweil East,6,hydroweb:7905,Lol km 4782,Lol km 4782,32.0,9.1611,26.9961
+Aweil East,7,dahiti:23342,"Wadi Boro, River","Wadi Boro, River",32.1,9.1608,26.9957
+Aweil East,8,hydroweb:101700,Chel km 4862,Chel km 4862,48.5,8.8477,26.9252
+Aweil North,1,hydroweb:111156,Lol km 4729,Lol km 4729,0.0,9.042,27.2164
+Aweil North,2,dahiti:19749,"Lol, River","Lol, River",0.0,9.1077,26.6462
+Aweil North,3,hydroweb:7906,Lol km 4838,Lol km 4838,0.0,9.1074,26.6474
+Aweil North,4,hydroweb:113744,Lol km 4833,Lol km 4833,0.2,9.1147,26.6746
+Aweil North,5,dahiti:23342,"Wadi Boro, River","Wadi Boro, River",1.0,9.1608,26.9957
+Aweil North,6,hydroweb:7905,Lol km 4782,Lol km 4782,1.0,9.1611,26.9961
+Aweil North,7,hydroweb:200088,Lol km 4696,Lol km 4696,1.7,8.9436,27.3787
+Aweil North,8,hydroweb:107675,Lol km 4692,Lol km 4692,5.5,8.9459,27.4148
+Aweil South,1,hydroweb:7813,Bahr km 4651,Bahr km 4651,0.0,8.6897,27.6767
+Aweil South,2,hydroweb:203695,Lol km 4620,Lol km 4620,6.6,8.9499,27.8424
+Aweil South,3,hydroweb:107675,Lol km 4692,Lol km 4692,22.2,8.9459,27.4148
+Aweil South,4,hydroweb:200088,Lol km 4696,Lol km 4696,22.8,8.9436,27.3787
+Aweil South,5,hydroweb:111156,Lol km 4729,Lol km 4729,40.8,9.042,27.2164
+Aweil South,6,hydroweb:101700,Chel km 4862,Chel km 4862,55.0,8.8477,26.9252
+Aweil South,7,hydroweb:203777,Nahr Al Jur km 4456,Nahr Al Jur km 4456,64.1,8.7242,28.5795
+Aweil South,8,hydroweb:7824,Lol km 4471,Lol km 4471,65.1,8.9862,28.5451
+Aweil West,1,hydroweb:113744,Lol km 4833,Lol km 4833,0.0,9.1147,26.6746
+Aweil West,2,dahiti:23342,"Wadi Boro, River","Wadi Boro, River",0.0,9.1608,26.9957
+Aweil West,3,hydroweb:7905,Lol km 4782,Lol km 4782,0.0,9.1611,26.9961
+Aweil West,4,hydroweb:7908,Lol km 4904,Lol km 4904,0.0,8.8979,26.2285
+Aweil West,5,hydroweb:7907,Lol km 4861,Lol km 4861,0.0,9.0304,26.4986
+Aweil West,6,dahiti:23343,"Wadi Boro, River","Wadi Boro, River",0.0,9.0303,26.5003
+Aweil West,7,dahiti:23344,"Wadi Boro, River","Wadi Boro, River",0.0,8.898,26.2288
+Aweil West,8,hydroweb:111156,Lol km 4729,Lol km 4729,0.6,9.042,27.2164
+Awerial,1,hydroweb:112358,Nile km 4919,Nile km 4919,0.0,6.1299,31.2539
+Awerial,2,hydroweb:105858,Nile km 4725,Nile km 4725,0.0,6.2601,31.4949
+Awerial,3,dahiti:17753,"White Nile, River","White Nile, River",0.0,6.28,31.4927
+Awerial,4,dahiti:17754,"White Nile, River","White Nile, River",0.0,6.3377,31.4757
+Awerial,5,hydroweb:7894,White Nile km 4725,White Nile km 4725,0.0,6.2818,31.4929
+Awerial,6,hydroweb:7891,White Nile km 4721,White Nile km 4721,0.0,6.3071,31.4848
+Awerial,7,hydroweb:7890,White Nile km 4716,White Nile km 4716,0.1,6.3391,31.4772
+Awerial,8,hydroweb:112359,Lnyl L Byd km 4670,Lnyl L Byd km 4670,5.9,6.5498,31.4061
+Ayod,1,hydroweb:7874,White Nile km 4336,White Nile km 4336,0.0,8.235,30.3414
+Ayod,2,hydroweb:7876,White Nile km 4436,White Nile km 4436,0.1,7.7264,30.5278
+Ayod,3,hydroweb:7884,White Nile km 4395,White Nile km 4395,0.2,7.9564,30.4654
+Ayod,4,hydroweb:7875,White Nile km 4371,White Nile km 4371,0.3,8.0904,30.3944
+Ayod,5,hydroweb:106719,Fulus km 4188,Fulus km 4188,29.8,8.5609,31.9145
+Ayod,6,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,30.0,9.0593,30.8673
+Ayod,7,hydroweb:7877,White Nile km 4500,White Nile km 4500,33.1,7.3975,30.6476
+Ayod,8,hydroweb:106720,Fulus km 4114,Fulus km 4114,38.7,8.8287,31.8543
+Baliet,1,hydroweb:7814,Sobat km 4133,Sobat km 4133,0.0,9.0934,32.3359
+Baliet,2,hydroweb:106720,Fulus km 4114,Fulus km 4114,0.0,8.8287,31.8543
+Baliet,3,dahiti:23357,"Sobat, River","Sobat, River",0.0,9.0714,32.2651
+Baliet,4,dahiti:18743,"Sobat, River","Sobat, River",0.0,9.2405,32.1566
+Baliet,5,hydroweb:7954,Sobat km 4095,Sobat km 4095,0.0,9.2224,32.1533
+Baliet,6,hydroweb:7953,Sobat km 4122,Sobat km 4122,0.0,9.0714,32.2661
+Baliet,7,hydroweb:7969,White Nile km 3905,White Nile km 3905,0.2,9.8654,32.0879
+Baliet,8,dahiti:5959,"Sobat, River","Sobat, River",2.9,9.3595,31.8348
+Bor South,1,hydroweb:7960,White Nile km 4677,White Nile km 4677,0.0,6.5637,31.4018
+Bor South,2,dahiti:3247,"Unnamed, River","Unnamed, River",0.0,6.672,31.4486
+Bor South,3,hydroweb:105859,Lnyl L Byd km 4673,Lnyl L Byd km 4673,0.0,6.6516,31.4074
+Bor South,4,hydroweb:112359,Lnyl L Byd km 4670,Lnyl L Byd km 4670,0.0,6.5498,31.4061
+Bor South,5,hydroweb:7894,White Nile km 4725,White Nile km 4725,0.0,6.2818,31.4929
+Bor South,6,hydroweb:7889,White Nile km 4681,White Nile km 4681,0.0,6.553,31.4296
+Bor South,7,hydroweb:7890,White Nile km 4716,White Nile km 4716,0.0,6.3391,31.4772
+Bor South,8,dahiti:17754,"White Nile, River","White Nile, River",0.1,6.3377,31.4757
+Budi,1,hydroweb:106718,Pager km 5355,Pager km 5355,86.2,3.2302,33.1043
+Budi,2,hydroweb:102552,Pager km 5350,Pager km 5350,88.0,3.1812,33.1406
+Budi,3,hydroweb:106717,Pager Trib01 km 5350,Pager Trib01 km 5350,118.0,2.8471,33.1892
+Budi,4,hydroweb:105857,Achwa km 5095,Achwa km 5095,134.2,3.7151,32.0614
+Budi,5,hydroweb:106716,Achwa Trib01 km 5300,Achwa Trib01 km 5300,142.4,2.5944,33.2452
+Budi,6,hydroweb:112211,Bahr Al Jabal km 5093,Bahr Al Jabal km 5093,144.4,3.6244,32.0159
+Budi,7,hydroweb:107880,Achwa km 5238,Achwa km 5238,149.1,2.9133,32.6139
+Canal/Pigi,1,hydroweb:7965,White Nile km 4029,White Nile km 4029,0.0,9.393,31.2596
+Canal/Pigi,2,dahiti:12178,"White Nile, River","White Nile, River",0.0,9.3929,31.2596
+Canal/Pigi,3,hydroweb:7848,Fulus km 4029,Fulus km 4029,0.0,9.2204,31.6839
+Canal/Pigi,4,hydroweb:7886,White Nile km 4030,White Nile km 4030,0.0,9.3943,31.2561
+Canal/Pigi,5,hydroweb:201767,White Nile km 4002,White Nile km 4002,0.0,9.3446,31.484
+Canal/Pigi,6,dahiti:19751,"White-nile, River","White-nile, River",0.0,9.3943,31.2573
+Canal/Pigi,7,dahiti:17743,"White Nile, River","White Nile, River",0.6,9.4049,31.254
+Canal/Pigi,8,hydroweb:7815,Sobat km 4023,Sobat km 4023,1.0,9.2934,31.7009
+Cueibet,1,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,25.6,7.1049,29.8067
+Cueibet,2,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,41.2,7.5975,29.7929
+Cueibet,3,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,48.8,6.8409,29.9623
+Cueibet,4,dahiti:2686,"Unknown, River","Unknown, River",79.1,6.2262,28.4526
+Cueibet,5,hydroweb:111296,Ibba km 4410,Ibba km 4410,79.1,6.2254,28.4538
+Cueibet,6,hydroweb:104992,Yei km 4546,Yei km 4546,87.5,7.0758,30.3775
+Cueibet,7,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,90.9,8.2451,29.5949
+Cueibet,8,hydroweb:102830,Jur km 4780,Jur km 4780,91.5,7.0731,28.0402
+Duk,1,hydroweb:7877,White Nile km 4500,White Nile km 4500,0.1,7.3975,30.6476
+Duk,2,hydroweb:7878,White Nile km 4515,White Nile km 4515,0.4,7.3208,30.6754
+Duk,3,hydroweb:7876,White Nile km 4436,White Nile km 4436,2.4,7.7264,30.5278
+Duk,4,hydroweb:7879,White Nile km 4528,White Nile km 4528,5.8,7.2336,30.7071
+Duk,5,hydroweb:7880,White Nile km 4536,White Nile km 4536,11.9,7.1797,30.7269
+Duk,6,hydroweb:7887,White Nile km 4541,White Nile km 4541,14.9,7.1546,30.7529
+Duk,7,dahiti:17749,"White Nile, River","White Nile, River",15.0,7.1544,30.7549
+Duk,8,hydroweb:203360,Lnyl L Byd km 4552,Lnyl L Byd km 4552,18.7,7.1247,30.8025
+Ezo,1,hydroweb:108192,Jur km 4964,Jur km 4964,0.3,5.9569,27.8223
+Ezo,2,hydroweb:108191,Jur km 4973,Jur km 4973,1.7,5.9019,27.8346
+Ezo,3,dahiti:2686,"Unknown, River","Unknown, River",2.4,6.2262,28.4526
+Ezo,4,hydroweb:111296,Ibba km 4410,Ibba km 4410,2.5,6.2254,28.4538
+Ezo,5,hydroweb:111154,Jur km 4808,Jur km 4808,69.8,6.952,27.9813
+Ezo,6,hydroweb:102830,Jur km 4780,Jur km 4780,76.2,7.0731,28.0402
+Ezo,7,hydroweb:111155,Busseri km 4772,Busseri km 4772,123.1,7.4267,27.8085
+Fangak,1,hydroweb:7971,White Nile km 4084,White Nile km 4084,0.0,9.4561,30.8026
+Fangak,2,dahiti:12138,"White Nile, River","White Nile, River",0.0,9.4561,30.8025
+Fangak,3,hydroweb:7881,White Nile km 4152,White Nile km 4152,0.0,9.3336,30.3379
+Fangak,4,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,0.0,9.0593,30.8673
+Fangak,5,hydroweb:7900,White Nile km 4218,White Nile km 4218,0.0,8.9241,30.215
+Fangak,6,dahiti:19752,"White-nile, River","White-nile, River",0.1,9.4652,30.7757
+Fangak,7,hydroweb:7888,White Nile km 4088,White Nile km 4088,0.1,9.4652,30.7756
+Fangak,8,hydroweb:7882,White Nile km 4159,White Nile km 4159,0.2,9.2874,30.3471
+Fashoda,1,hydroweb:7969,White Nile km 3905,White Nile km 3905,0.0,9.8654,32.0879
+Fashoda,2,dahiti:14196,"White Nile, River","White Nile, River",1.8,9.6715,31.7902
+Fashoda,3,hydroweb:7964,White Nile km 3947,White Nile km 3947,2.0,9.6708,31.7864
+Fashoda,4,dahiti:10179,"White Nile, River","White Nile, River",4.5,9.6551,31.7484
+Fashoda,5,hydroweb:7895,White Nile km 3961,White Nile km 3961,11.5,9.6106,31.6784
+Fashoda,6,hydroweb:107566,R Adar km 3880,R Adar km 3880,23.2,10.2257,32.474
+Fashoda,7,hydroweb:106194,R Adar km 3864,R Adar km 3864,23.7,10.3092,32.3979
+Fashoda,8,hydroweb:113243,R Adar km 3865,R Adar km 3865,24.9,10.3111,32.4151
+Gogrial East,1,hydroweb:103099,Jur km 4421,Jur km 4421,0.0,8.7262,28.768
+Gogrial East,2,hydroweb:103546,Jur km 4450,Jur km 4450,0.0,8.7431,28.6005
+Gogrial East,3,hydroweb:203777,Nahr Al Jur km 4456,Nahr Al Jur km 4456,0.0,8.7242,28.5795
+Gogrial East,4,hydroweb:7824,Lol km 4471,Lol km 4471,7.0,8.9862,28.5451
+Gogrial East,5,dahiti:23341,"Lol, River","Lol, River",7.0,8.9862,28.545
+Gogrial East,6,hydroweb:103100,Bhr Lgzl Trib 04 km 4404,Bhr Lgzl Trib 04 km 4404,16.3,9.1788,28.87
+Gogrial East,7,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,17.8,9.1201,28.5157
+Gogrial East,8,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,22.4,7.8796,28.0041
+Gogrial West,1,hydroweb:203695,Lol km 4620,Lol km 4620,2.5,8.9499,27.8424
+Gogrial West,2,hydroweb:203777,Nahr Al Jur km 4456,Nahr Al Jur km 4456,14.7,8.7242,28.5795
+Gogrial West,3,hydroweb:103546,Jur km 4450,Jur km 4450,16.2,8.7431,28.6005
+Gogrial West,4,hydroweb:7824,Lol km 4471,Lol km 4471,16.5,8.9862,28.5451
+Gogrial West,5,dahiti:23341,"Lol, River","Lol, River",16.5,8.9862,28.545
+Gogrial West,6,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,18.9,7.8796,28.0041
+Gogrial West,7,hydroweb:7813,Bahr km 4651,Bahr km 4651,27.7,8.6897,27.6767
+Gogrial West,8,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,28.8,9.1201,28.5157
+Guit,1,hydroweb:7828,Bhar El Gazal km 4206,Bhar El Gazal km 4206,0.0,9.3339,29.8656
+Guit,2,hydroweb:112212,Bhr Lgzl km 4197,Bhr Lgzl km 4197,0.0,9.3696,29.9297
+Guit,3,hydroweb:7881,White Nile km 4152,White Nile km 4152,0.0,9.3336,30.3379
+Guit,4,hydroweb:7882,White Nile km 4159,White Nile km 4159,0.0,9.2874,30.3471
+Guit,5,hydroweb:204525,Lnyl L Byd km 4196,Lnyl L Byd km 4196,0.0,9.0487,30.2933
+Guit,6,dahiti:23338,"Bhar el Ghazai, River","Bhar el Ghazai, River",0.0,9.2997,29.8327
+Guit,7,hydroweb:7899,White Nile km 4211,White Nile km 4211,0.0,8.9819,30.2277
+Guit,8,hydroweb:7900,White Nile km 4218,White Nile km 4218,0.0,8.9241,30.215
+Ibba,1,hydroweb:111296,Ibba km 4410,Ibba km 4410,70.0,6.2254,28.4538
+Ibba,2,dahiti:2686,"Unknown, River","Unknown, River",70.1,6.2262,28.4526
+Ibba,3,hydroweb:108191,Jur km 4973,Jur km 4973,100.8,5.9019,27.8346
+Ibba,4,hydroweb:108192,Jur km 4964,Jur km 4964,104.8,5.9569,27.8223
+Ibba,5,hydroweb:105342,Yei km 4779,Yei km 4779,107.6,5.3282,30.3451
+Ibba,6,hydroweb:203361,Yei km 4848,Yei km 4848,120.0,4.9664,30.4835
+Ibba,7,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,144.9,6.8409,29.9623
+Ikotos,1,hydroweb:106718,Pager km 5355,Pager km 5355,60.9,3.2302,33.1043
+Ikotos,2,hydroweb:102552,Pager km 5350,Pager km 5350,65.9,3.1812,33.1406
+Ikotos,3,hydroweb:105857,Achwa km 5095,Achwa km 5095,89.7,3.7151,32.0614
+Ikotos,4,hydroweb:112211,Bahr Al Jabal km 5093,Bahr Al Jabal km 5093,97.9,3.6244,32.0159
+Ikotos,5,hydroweb:106717,Pager Trib01 km 5350,Pager Trib01 km 5350,102.3,2.8471,33.1892
+Ikotos,6,hydroweb:107880,Achwa km 5238,Achwa km 5238,103.5,2.9133,32.6139
+Ikotos,7,hydroweb:100905,Achwa km 5264,Achwa km 5264,119.6,2.7358,32.7464
+Ikotos,8,dahiti:16098,"Unnamed, River","Unnamed, River",120.9,3.5496,31.8223
+Juba,1,hydroweb:7968,White Nile km 4909,White Nile km 4909,0.0,4.9603,31.6646
+Juba,2,hydroweb:101187,Bahr Al Jabal km 4916,Bahr Al Jabal km 4916,0.0,4.8992,31.6523
+Juba,3,hydroweb:7853,White Nile km 4934,White Nile km 4934,0.0,4.7694,31.599
+Juba,4,dahiti:967,"White Nile, River","White Nile, River",0.0,4.7817,31.6017
+Juba,5,hydroweb:7856,White Nile km 4994,White Nile km 4994,0.0,4.3036,31.5203
+Juba,6,hydroweb:203765,Nile km 5018,Nile km 5018,0.0,4.1026,31.5909
+Juba,7,hydroweb:7857,White Nile km 4884,White Nile km 4884,0.0,5.1511,31.7457
+Juba,8,hydroweb:201333,Nile km 4884,Nile km 4884,0.0,5.14,31.7429
+Jur River,1,hydroweb:102830,Jur km 4780,Jur km 4780,0.0,7.0731,28.0402
+Jur River,2,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,0.0,7.8796,28.0041
+Jur River,3,hydroweb:111154,Jur km 4808,Jur km 4808,5.9,6.952,27.9813
+Jur River,4,hydroweb:111155,Busseri km 4772,Busseri km 4772,21.3,7.4267,27.8085
+Jur River,5,hydroweb:7813,Bahr km 4651,Bahr km 4651,25.9,8.6897,27.6767
+Jur River,6,hydroweb:203695,Lol km 4620,Lol km 4620,50.1,8.9499,27.8424
+Jur River,7,dahiti:2686,"Unknown, River","Unknown, River",59.0,6.2262,28.4526
+Jur River,8,hydroweb:111296,Ibba km 4410,Ibba km 4410,59.1,6.2254,28.4538
+Kajo-keji,1,hydroweb:203765,Nile km 5018,Nile km 5018,0.3,4.1026,31.5909
+Kajo-keji,2,hydroweb:7856,White Nile km 4994,White Nile km 4994,19.6,4.3036,31.5203
+Kajo-keji,3,hydroweb:7803,Albert Nile km 5129,Albert Nile km 5129,22.3,3.5496,31.8199
+Kajo-keji,4,dahiti:16098,"Unnamed, River","Unnamed, River",22.5,3.5496,31.8223
+Kajo-keji,5,hydroweb:7962,Albert Nile km 5156,Albert Nile km 5156,27.1,3.4376,31.6549
+Kajo-keji,6,hydroweb:105857,Achwa km 5095,Achwa km 5095,30.4,3.7151,32.0614
+Kajo-keji,7,hydroweb:112211,Bahr Al Jabal km 5093,Bahr Al Jabal km 5093,30.9,3.6244,32.0159
+Kajo-keji,8,hydroweb:7853,White Nile km 4934,White Nile km 4934,70.9,4.7694,31.599
+Kapoeta East,1,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,129.6,6.6836,32.9886
+Kapoeta East,2,hydroweb:106718,Pager km 5355,Pager km 5355,140.0,3.2302,33.1043
+Kapoeta East,3,hydroweb:102552,Pager km 5350,Pager km 5350,141.6,3.1812,33.1406
+Kapoeta North,1,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,99.8,6.6836,32.9886
+Kapoeta North,2,hydroweb:101872,Pibor km 4625,Pibor km 4625,127.0,6.9585,33.0467
+Kapoeta South,1,hydroweb:106718,Pager km 5355,Pager km 5355,133.7,3.2302,33.1043
+Kapoeta South,2,hydroweb:102552,Pager km 5350,Pager km 5350,136.0,3.1812,33.1406
+Koch,1,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,0.5,8.7148,29.3618
+Koch,2,hydroweb:7900,White Nile km 4218,White Nile km 4218,1.0,8.9241,30.215
+Koch,3,dahiti:2688,"Jur, River","Jur, River",4.4,8.7531,29.3736
+Koch,4,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,6.2,8.2347,29.6499
+Koch,5,hydroweb:111297,Bahr Al Arab Trib 02 km 4355,Bahr Al Arab Trib 02 km 4355,7.1,8.5843,29.3139
+Koch,6,hydroweb:7899,White Nile km 4211,White Nile km 4211,7.2,8.9819,30.2277
+Koch,7,dahiti:2687,"Unknown, River","Unknown, River",8.7,8.5703,29.3086
+Koch,8,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,9.3,8.2451,29.5949
+Lafon,1,hydroweb:7966,White Nile km 4826,White Nile km 4826,32.9,5.6101,31.8112
+Lafon,2,hydroweb:201328,Nile km 4826,Nile km 4826,32.9,5.6044,31.8117
+Lafon,3,hydroweb:201329,Nile km 4834,Nile km 4834,33.7,5.5371,31.8026
+Lafon,4,hydroweb:7854,White Nile km 4835,White Nile km 4835,34.3,5.5431,31.7972
+Lafon,5,hydroweb:201330,Nile km 4843,Nile km 4843,34.5,5.4725,31.7935
+Lafon,6,hydroweb:201327,Juba km 4839,Juba km 4839,35.4,5.4162,31.7847
+Lafon,7,hydroweb:201331,Nile km 4846,Nile km 4846,36.1,5.367,31.7768
+Lafon,8,dahiti:11761,"White Nile, River","White Nile, River",36.2,5.4646,31.7781
+Lainya,1,hydroweb:203361,Yei km 4848,Yei km 4848,33.0,4.9664,30.4835
+Lainya,2,hydroweb:7856,White Nile km 4994,White Nile km 4994,37.0,4.3036,31.5203
+Lainya,3,hydroweb:203765,Nile km 5018,Nile km 5018,43.4,4.1026,31.5909
+Lainya,4,hydroweb:7853,White Nile km 4934,White Nile km 4934,64.3,4.7694,31.599
+Lainya,5,dahiti:967,"White Nile, River","White Nile, River",65.4,4.7817,31.6017
+Lainya,6,hydroweb:7962,Albert Nile km 5156,Albert Nile km 5156,67.7,3.4376,31.6549
+Lainya,7,hydroweb:105342,Yei km 4779,Yei km 4779,75.2,5.3282,30.3451
+Lainya,8,hydroweb:101187,Bahr Al Jabal km 4916,Bahr Al Jabal km 4916,78.6,4.8992,31.6523
+Leer,1,hydroweb:7875,White Nile km 4371,White Nile km 4371,0.0,8.0904,30.3944
+Leer,2,hydroweb:7874,White Nile km 4336,White Nile km 4336,0.0,8.235,30.3414
+Leer,3,hydroweb:7884,White Nile km 4395,White Nile km 4395,4.2,7.9564,30.4654
+Leer,4,hydroweb:7876,White Nile km 4436,White Nile km 4436,30.1,7.7264,30.5278
+Leer,5,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,45.5,8.2347,29.6499
+Leer,6,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,46.3,7.5975,29.7929
+Leer,7,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,51.6,8.2451,29.5949
+Leer,8,hydroweb:7900,White Nile km 4218,White Nile km 4218,51.7,8.9241,30.215
+Longochuk,1,hydroweb:203704,Baro km 4388,Baro km 4388,43.9,8.4586,33.4678
+Longochuk,2,hydroweb:7818,Baro km 4370,Baro km 4370,45.5,8.4489,33.3424
+Longochuk,3,dahiti:19747,"Baro, River","Baro, River",45.5,8.4488,33.3408
+Longochuk,4,hydroweb:7817,Baro km 4375,Baro km 4375,46.1,8.4381,33.3784
+Longochuk,5,dahiti:11683,"Baro, River","Baro, River",46.2,8.4374,33.3778
+Longochuk,6,hydroweb:113242,Sobat km 4301,Sobat km 4301,49.8,8.5968,33.049
+Longochuk,7,hydroweb:7956,Sobat km 4281,Sobat km 4281,59.4,8.5934,32.9458
+Longochuk,8,hydroweb:7821,Baro km 4450,Baro km 4450,59.5,8.3256,33.8203
+Luakpiny/Nasir,1,hydroweb:203704,Baro km 4388,Baro km 4388,0.0,8.4586,33.4678
+Luakpiny/Nasir,2,hydroweb:113242,Sobat km 4301,Sobat km 4301,0.0,8.5968,33.049
+Luakpiny/Nasir,3,hydroweb:7818,Baro km 4370,Baro km 4370,0.1,8.4489,33.3424
+Luakpiny/Nasir,4,hydroweb:7817,Baro km 4375,Baro km 4375,0.1,8.4381,33.3784
+Luakpiny/Nasir,5,dahiti:19747,"Baro, River","Baro, River",0.1,8.4488,33.3408
+Luakpiny/Nasir,6,dahiti:11683,"Baro, River","Baro, River",0.2,8.4374,33.3778
+Luakpiny/Nasir,7,dahiti:23359,"Sobat, River","Sobat, River",4.2,8.5927,32.9457
+Luakpiny/Nasir,8,hydroweb:7956,Sobat km 4281,Sobat km 4281,4.2,8.5934,32.9458
+Maban,1,hydroweb:107566,R Adar km 3880,R Adar km 3880,54.8,10.2257,32.474
+Maban,2,hydroweb:113243,R Adar km 3865,R Adar km 3865,59.7,10.3111,32.4151
+Maban,3,hydroweb:106194,R Adar km 3864,R Adar km 3864,61.6,10.3092,32.3979
+Maban,4,hydroweb:202026,White Nile km 3728,White Nile km 3728,65.3,10.9773,32.619
+Maban,5,hydroweb:7893,White Nile km 3739,White Nile km 3739,70.0,10.9464,32.5424
+Maban,6,hydroweb:201707,White Nile km 3750,White Nile km 3750,71.2,10.8613,32.4832
+Maban,7,hydroweb:7896,White Nile km 3769,White Nile km 3769,80.8,10.7826,32.3499
+Maban,8,dahiti:16323,"White Nile, River","White Nile, River",81.2,10.7876,32.3486
+Magwi,1,hydroweb:112211,Bahr Al Jabal km 5093,Bahr Al Jabal km 5093,0.0,3.6244,32.0159
+Magwi,2,hydroweb:105857,Achwa km 5095,Achwa km 5095,0.0,3.7151,32.0614
+Magwi,3,dahiti:16098,"Unnamed, River","Unnamed, River",15.9,3.5496,31.8223
+Magwi,4,hydroweb:7803,Albert Nile km 5129,Albert Nile km 5129,16.2,3.5496,31.8199
+Magwi,5,hydroweb:203765,Nile km 5018,Nile km 5018,18.6,4.1026,31.5909
+Magwi,6,hydroweb:7962,Albert Nile km 5156,Albert Nile km 5156,37.8,3.4376,31.6549
+Magwi,7,hydroweb:7856,White Nile km 4994,White Nile km 4994,40.4,4.3036,31.5203
+Magwi,8,hydroweb:7853,White Nile km 4934,White Nile km 4934,68.3,4.7694,31.599
+Maiwut,1,hydroweb:7821,Baro km 4450,Baro km 4450,7.2,8.3256,33.8203
+Maiwut,2,dahiti:23333,"Baro, River","Baro, River",7.3,8.3256,33.822
+Maiwut,3,dahiti:23334,"Baro, River","Baro, River",10.8,8.3018,33.8427
+Maiwut,4,hydroweb:7822,Baro km 4454,Baro km 4454,10.8,8.3018,33.8429
+Maiwut,5,hydroweb:203704,Baro km 4388,Baro km 4388,14.9,8.4586,33.4678
+Maiwut,6,hydroweb:7817,Baro km 4375,Baro km 4375,23.4,8.4381,33.3784
+Maiwut,7,dahiti:11683,"Baro, River","Baro, River",23.5,8.4374,33.3778
+Maiwut,8,hydroweb:7818,Baro km 4370,Baro km 4370,25.4,8.4489,33.3424
+Malakal,1,dahiti:10179,"White Nile, River","White Nile, River",0.0,9.6551,31.7484
+Malakal,2,dahiti:14196,"White Nile, River","White Nile, River",0.0,9.6715,31.7902
+Malakal,3,hydroweb:7964,White Nile km 3947,White Nile km 3947,0.0,9.6708,31.7864
+Malakal,4,hydroweb:7895,White Nile km 3961,White Nile km 3961,0.0,9.6106,31.6784
+Malakal,5,hydroweb:7815,Sobat km 4023,Sobat km 4023,18.0,9.2934,31.7009
+Malakal,6,dahiti:11815,"Sobat, River","Sobat, River",18.0,9.2934,31.7009
+Malakal,7,dahiti:5959,"Sobat, River","Sobat, River",18.2,9.3595,31.8348
+Malakal,8,dahiti:18043,"Sobat, River","Sobat, River",20.2,9.2932,31.7492
+Manyo,1,hydroweb:7961,White Nile km 3783,White Nile km 3783,0.0,10.6871,32.2775
+Manyo,2,dahiti:16323,"White Nile, River","White Nile, River",0.0,10.7876,32.3486
+Manyo,3,hydroweb:201337,White Nile km 3670,White Nile km 3670,0.0,11.4627,32.6936
+Manyo,4,hydroweb:201336,White Nile km 3623,White Nile km 3623,0.0,11.8354,32.7512
+Manyo,5,hydroweb:202025,White Nile km 3699,White Nile km 3699,0.0,11.2248,32.6573
+Manyo,6,hydroweb:202026,White Nile km 3728,White Nile km 3728,0.0,10.9773,32.619
+Manyo,7,hydroweb:7896,White Nile km 3769,White Nile km 3769,0.0,10.7826,32.3499
+Manyo,8,hydroweb:7893,White Nile km 3739,White Nile km 3739,0.0,10.9464,32.5424
+Maridi,1,hydroweb:203361,Yei km 4848,Yei km 4848,40.5,4.9664,30.4835
+Maridi,2,hydroweb:105342,Yei km 4779,Yei km 4779,41.3,5.3282,30.3451
+Maridi,3,hydroweb:111296,Ibba km 4410,Ibba km 4410,114.3,6.2254,28.4538
+Maridi,4,dahiti:2686,"Unknown, River","Unknown, River",114.5,6.2262,28.4526
+Maridi,5,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,132.3,6.8409,29.9623
+Mayendit,1,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,2.3,8.2347,29.6499
+Mayendit,2,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,8.3,8.2451,29.5949
+Mayendit,3,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,22.3,7.5975,29.7929
+Mayendit,4,hydroweb:7874,White Nile km 4336,White Nile km 4336,24.3,8.235,30.3414
+Mayendit,5,hydroweb:7875,White Nile km 4371,White Nile km 4371,30.8,8.0904,30.3944
+Mayendit,6,hydroweb:7884,White Nile km 4395,White Nile km 4395,40.8,7.9564,30.4654
+Mayendit,7,hydroweb:7900,White Nile km 4218,White Nile km 4218,40.9,8.9241,30.215
+Mayendit,8,hydroweb:7899,White Nile km 4211,White Nile km 4211,47.1,8.9819,30.2277
+Mayom,1,hydroweb:7830,Bhar El Gazal km 4278,Bhar El Gazal km 4278,0.0,9.0862,29.4576
+Mayom,2,dahiti:2688,"Jur, River","Jur, River",0.0,8.7531,29.3736
+Mayom,3,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,0.0,8.7148,29.3618
+Mayom,4,hydroweb:103101,Bhr Lgzl Trib 04 km 4385,Bhr Lgzl Trib 04 km 4385,0.0,9.2613,28.8886
+Mayom,5,hydroweb:103100,Bhr Lgzl Trib 04 km 4404,Bhr Lgzl Trib 04 km 4404,0.0,9.1788,28.87
+Mayom,6,dahiti:18741,"Bhar-al-arab, River","Bhar-al-arab, River",0.0,9.3144,28.9005
+Mayom,7,hydroweb:109367,Bhr Lgzl Trib 02 km 4306,Bhr Lgzl Trib 02 km 4306,0.0,9.1503,29.3309
+Mayom,8,hydroweb:109899,Bhr Lgzl Trib 02 km 4375,Bhr Lgzl Trib 02 km 4375,0.0,9.2746,28.9486
+Melut,1,hydroweb:106194,R Adar km 3864,R Adar km 3864,0.0,10.3092,32.3979
+Melut,2,hydroweb:107566,R Adar km 3880,R Adar km 3880,0.0,10.2257,32.474
+Melut,3,hydroweb:113243,R Adar km 3865,R Adar km 3865,0.0,10.3111,32.4151
+Melut,4,hydroweb:7896,White Nile km 3769,White Nile km 3769,0.4,10.7826,32.3499
+Melut,5,hydroweb:7961,White Nile km 3783,White Nile km 3783,0.5,10.6871,32.2775
+Melut,6,dahiti:16323,"White Nile, River","White Nile, River",0.9,10.7876,32.3486
+Melut,7,hydroweb:201707,White Nile km 3750,White Nile km 3750,1.6,10.8613,32.4832
+Melut,8,hydroweb:7893,White Nile km 3739,White Nile km 3739,12.0,10.9464,32.5424
+Morobo,1,hydroweb:203765,Nile km 5018,Nile km 5018,65.6,4.1026,31.5909
+Morobo,2,hydroweb:7962,Albert Nile km 5156,Albert Nile km 5156,70.4,3.4376,31.6549
+Morobo,3,hydroweb:7856,White Nile km 4994,White Nile km 4994,71.1,4.3036,31.5203
+Morobo,4,hydroweb:7803,Albert Nile km 5129,Albert Nile km 5129,83.0,3.5496,31.8199
+Morobo,5,dahiti:16098,"Unnamed, River","Unnamed, River",83.3,3.5496,31.8223
+Morobo,6,hydroweb:112211,Bahr Al Jabal km 5093,Bahr Al Jabal km 5093,102.9,3.6244,32.0159
+Morobo,7,hydroweb:105857,Achwa km 5095,Achwa km 5095,107.2,3.7151,32.0614
+Morobo,8,hydroweb:7853,White Nile km 4934,White Nile km 4934,114.4,4.7694,31.599
+Mundri East,1,hydroweb:203361,Yei km 4848,Yei km 4848,0.0,4.9664,30.4835
+Mundri East,2,hydroweb:105342,Yei km 4779,Yei km 4779,8.1,5.3282,30.3451
+Mundri East,3,hydroweb:112358,Nile km 4919,Nile km 4919,66.7,6.1299,31.2539
+Mundri East,4,dahiti:967,"White Nile, River","White Nile, River",81.5,4.7817,31.6017
+Mundri East,5,hydroweb:7853,White Nile km 4934,White Nile km 4934,81.7,4.7694,31.599
+Mundri East,6,hydroweb:7968,White Nile km 4909,White Nile km 4909,82.6,4.9603,31.6646
+Mundri East,7,hydroweb:101187,Bahr Al Jabal km 4916,Bahr Al Jabal km 4916,83.6,4.8992,31.6523
+Mundri East,8,hydroweb:7855,White Nile km 4853,White Nile km 4853,84.3,5.3989,31.7637
+Mundri West,1,hydroweb:105342,Yei km 4779,Yei km 4779,0.0,5.3282,30.3451
+Mundri West,2,hydroweb:203361,Yei km 4848,Yei km 4848,1.1,4.9664,30.4835
+Mundri West,3,hydroweb:112358,Nile km 4919,Nile km 4919,102.3,6.1299,31.2539
+Mundri West,4,hydroweb:7853,White Nile km 4934,White Nile km 4934,118.0,4.7694,31.599
+Mundri West,5,dahiti:967,"White Nile, River","White Nile, River",118.3,4.7817,31.6017
+Mundri West,6,hydroweb:7856,White Nile km 4994,White Nile km 4994,118.8,4.3036,31.5203
+Mundri West,7,hydroweb:101187,Bahr Al Jabal km 4916,Bahr Al Jabal km 4916,124.3,4.8992,31.6523
+Mundri West,8,hydroweb:7968,White Nile km 4909,White Nile km 4909,126.4,4.9603,31.6646
+Mvolo,1,hydroweb:105342,Yei km 4779,Yei km 4779,32.3,5.3282,30.3451
+Mvolo,2,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,52.8,6.8409,29.9623
+Mvolo,3,hydroweb:203361,Yei km 4848,Yei km 4848,75.0,4.9664,30.4835
+Mvolo,4,hydroweb:112358,Nile km 4919,Nile km 4919,81.7,6.1299,31.2539
+Mvolo,5,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,84.0,7.1049,29.8067
+Mvolo,6,hydroweb:104992,Yei km 4546,Yei km 4546,84.9,7.0758,30.3775
+Mvolo,7,dahiti:17750,"White Nile, River","White Nile, River",110.4,7.0271,30.8572
+Mvolo,8,hydroweb:7883,White Nile km 4568,White Nile km 4568,110.7,7.0398,30.8492
+Nagero,1,hydroweb:108192,Jur km 4964,Jur km 4964,7.5,5.9569,27.8223
+Nagero,2,hydroweb:108191,Jur km 4973,Jur km 4973,13.1,5.9019,27.8346
+Nagero,3,hydroweb:111154,Jur km 4808,Jur km 4808,18.0,6.952,27.9813
+Nagero,4,dahiti:2686,"Unknown, River","Unknown, River",22.4,6.2262,28.4526
+Nagero,5,hydroweb:111296,Ibba km 4410,Ibba km 4410,22.6,6.2254,28.4538
+Nagero,6,hydroweb:102830,Jur km 4780,Jur km 4780,32.8,7.0731,28.0402
+Nagero,7,hydroweb:111155,Busseri km 4772,Busseri km 4772,70.8,7.4267,27.8085
+Nagero,8,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,120.3,7.8796,28.0041
+Nyirol,1,hydroweb:106720,Fulus km 4114,Fulus km 4114,0.0,8.8287,31.8543
+Nyirol,2,hydroweb:106719,Fulus km 4188,Fulus km 4188,0.0,8.5609,31.9145
+Nyirol,3,hydroweb:106193,Fulus km 4165,Fulus km 4165,0.0,8.6543,32.0244
+Nyirol,4,dahiti:23358,"Sobat, River","Sobat, River",0.0,8.8487,32.5357
+Nyirol,5,hydroweb:7952,Sobat km 4187,Sobat km 4187,0.1,8.8488,32.5364
+Nyirol,6,hydroweb:7814,Sobat km 4133,Sobat km 4133,4.5,9.0934,32.3359
+Nyirol,7,dahiti:23357,"Sobat, River","Sobat, River",9.1,9.0714,32.2651
+Nyirol,8,hydroweb:7953,Sobat km 4122,Sobat km 4122,9.1,9.0714,32.2661
+Nzara,1,hydroweb:111296,Ibba km 4410,Ibba km 4410,0.0,6.2254,28.4538
+Nzara,2,dahiti:2686,"Unknown, River","Unknown, River",0.0,6.2262,28.4526
+Nzara,3,hydroweb:108191,Jur km 4973,Jur km 4973,23.4,5.9019,27.8346
+Nzara,4,hydroweb:108192,Jur km 4964,Jur km 4964,27.0,5.9569,27.8223
+Nzara,5,hydroweb:111154,Jur km 4808,Jur km 4808,87.9,6.952,27.9813
+Nzara,6,hydroweb:102830,Jur km 4780,Jur km 4780,97.4,7.0731,28.0402
+Nzara,7,hydroweb:111155,Busseri km 4772,Busseri km 4772,143.6,7.4267,27.8085
+Panyijiar,1,hydroweb:7879,White Nile km 4528,White Nile km 4528,0.0,7.2336,30.7071
+Panyijiar,2,hydroweb:7878,White Nile km 4515,White Nile km 4515,0.0,7.3208,30.6754
+Panyijiar,3,hydroweb:7877,White Nile km 4500,White Nile km 4500,0.0,7.3975,30.6476
+Panyijiar,4,hydroweb:7884,White Nile km 4395,White Nile km 4395,0.0,7.9564,30.4654
+Panyijiar,5,hydroweb:7876,White Nile km 4436,White Nile km 4436,0.0,7.7264,30.5278
+Panyijiar,6,hydroweb:104992,Yei km 4546,Yei km 4546,0.6,7.0758,30.3775
+Panyijiar,7,hydroweb:7880,White Nile km 4536,White Nile km 4536,4.1,7.1797,30.7269
+Panyijiar,8,hydroweb:7887,White Nile km 4541,White Nile km 4541,8.0,7.1546,30.7529
+Panyikang,1,dahiti:11815,"Sobat, River","Sobat, River",0.0,9.2934,31.7009
+Panyikang,2,dahiti:12138,"White Nile, River","White Nile, River",0.0,9.4561,30.8025
+Panyikang,3,hydroweb:7971,White Nile km 4084,White Nile km 4084,0.0,9.4561,30.8026
+Panyikang,4,dahiti:15557,"White Nile, River","White Nile, River",0.0,9.5089,30.7703
+Panyikang,5,dahiti:5959,"Sobat, River","Sobat, River",0.0,9.3595,31.8348
+Panyikang,6,hydroweb:7815,Sobat km 4023,Sobat km 4023,0.0,9.2934,31.7009
+Panyikang,7,dahiti:17743,"White Nile, River","White Nile, River",0.0,9.4049,31.254
+Panyikang,8,dahiti:18043,"Sobat, River","Sobat, River",0.0,9.2932,31.7492
+Pariang,1,hydroweb:7826,Bhar El Gazal km 4147,Bhar El Gazal km 4147,0.0,9.4431,30.3121
+Pariang,2,hydroweb:7829,Bhar El Gazal km 4143,Bhar El Gazal km 4143,0.0,9.4609,30.3404
+Pariang,3,dahiti:23336,"Bhar-el-gazal, River","Bhar-el-gazal, River",0.0,9.461,30.3372
+Pariang,4,dahiti:23337,"Bhar-el-gazal, River","Bhar-el-gazal, River",0.0,9.443,30.312
+Pariang,5,dahiti:15557,"White Nile, River","White Nile, River",1.4,9.5089,30.7703
+Pariang,6,dahiti:19752,"White-nile, River","White-nile, River",2.4,9.4652,30.7757
+Pariang,7,hydroweb:7888,White Nile km 4088,White Nile km 4088,2.4,9.4652,30.7756
+Pariang,8,dahiti:12138,"White Nile, River","White Nile, River",5.5,9.4561,30.8025
+Pibor,1,hydroweb:101872,Pibor km 4625,Pibor km 4625,0.0,6.9585,33.0467
+Pibor,2,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,0.0,6.6836,32.9886
+Pibor,3,hydroweb:7938,Pibor km 4497,Pibor km 4497,35.1,7.6798,33.0476
+Pibor,4,dahiti:23354,"Pibor, River","Pibor, River",40.9,7.7368,33.0347
+Pibor,5,hydroweb:7937,Pibor km 4485,Pibor km 4485,40.9,7.7374,33.0339
+Pibor,6,hydroweb:7936,Nyanding km 4459,Nyanding km 4459,53.4,7.8553,33.0081
+Pibor,7,dahiti:23353,"Pipor, River","Pipor, River",53.4,7.8554,33.0077
+Pibor,8,hydroweb:113376,Baro Trib 01 km 4745,Baro Trib 01 km 4745,75.2,7.4385,34.5641
+Pochalla,1,hydroweb:102319,Baro Trib 01 km 4483,Baro Trib 01 km 4483,14.8,7.868,33.4725
+Pochalla,2,hydroweb:107881,Baro Trib 01 km 4543,Baro Trib 01 km 4543,17.2,7.8486,33.7136
+Pochalla,3,hydroweb:108418,Baro Trib 01 km 4588,Baro Trib 01 km 4588,22.6,7.7299,33.9713
+Pochalla,4,hydroweb:101872,Pibor km 4625,Pibor km 4625,22.6,6.9585,33.0467
+Pochalla,5,hydroweb:102553,Baro Trib 01 km 4652,Baro Trib 01 km 4652,24.1,7.6279,34.1318
+Pochalla,6,hydroweb:204229,Baro Trib 01 km 4671,Baro Trib 01 km 4671,31.4,7.625,34.2091
+Pochalla,7,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,48.7,6.6836,32.9886
+Pochalla,8,hydroweb:7938,Pibor km 4497,Pibor km 4497,49.7,7.6798,33.0476
+Raja,1,hydroweb:107357,Chel km 5095,Chel km 5095,0.0,8.0158,26.4266
+Raja,2,hydroweb:107358,Chel km 5070,Chel km 5070,0.4,8.1432,26.398
+Raja,3,hydroweb:7908,Lol km 4904,Lol km 4904,6.9,8.8979,26.2285
+Raja,4,dahiti:23344,"Wadi Boro, River","Wadi Boro, River",6.9,8.898,26.2288
+Raja,5,hydroweb:7907,Lol km 4861,Lol km 4861,38.8,9.0304,26.4986
+Raja,6,dahiti:23343,"Wadi Boro, River","Wadi Boro, River",39.0,9.0303,26.5003
+Raja,7,dahiti:19749,"Lol, River","Lol, River",55.7,9.1077,26.6462
+Raja,8,hydroweb:7906,Lol km 4838,Lol km 4838,55.8,9.1074,26.6474
+Renk,1,hydroweb:7970,White Nile km 3679,White Nile km 3679,0.0,11.3859,32.677
+Renk,2,hydroweb:201707,White Nile km 3750,White Nile km 3750,0.0,10.8613,32.4832
+Renk,3,hydroweb:201337,White Nile km 3670,White Nile km 3670,0.0,11.4627,32.6936
+Renk,4,hydroweb:7892,White Nile km 3622,White Nile km 3622,0.0,11.8536,32.7487
+Renk,5,hydroweb:202025,White Nile km 3699,White Nile km 3699,0.1,11.2248,32.6573
+Renk,6,hydroweb:201336,White Nile km 3623,White Nile km 3623,0.5,11.8354,32.7512
+Renk,7,hydroweb:202026,White Nile km 3728,White Nile km 3728,0.6,10.9773,32.619
+Renk,8,hydroweb:7893,White Nile km 3739,White Nile km 3739,1.8,10.9464,32.5424
+Rubkona,1,hydroweb:7827,Bhar El Gazal km 4212,Bhar El Gazal km 4212,0.0,9.2997,29.826
+Rubkona,2,hydroweb:111300,Bahr Al Arab km 4263,Bahr Al Arab km 4263,0.0,9.4102,29.6182
+Rubkona,3,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,0.1,9.0665,29.4913
+Rubkona,4,hydroweb:109368,Bahr Al Arab km 4307,Bahr Al Arab km 4307,0.6,9.5869,29.4294
+Rubkona,5,dahiti:23338,"Bhar el Ghazai, River","Bhar el Ghazai, River",0.6,9.2997,29.8327
+Rubkona,6,hydroweb:7830,Bhar El Gazal km 4278,Bhar El Gazal km 4278,3.9,9.0862,29.4576
+Rubkona,7,hydroweb:7828,Bhar El Gazal km 4206,Bhar El Gazal km 4206,5.0,9.3339,29.8656
+Rubkona,8,hydroweb:112212,Bhr Lgzl km 4197,Bhr Lgzl km 4197,11.4,9.3696,29.9297
+Rumbek Centre,1,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,0.0,7.1049,29.8067
+Rumbek Centre,2,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,2.9,6.8409,29.9623
+Rumbek Centre,3,hydroweb:104992,Yei km 4546,Yei km 4546,17.6,7.0758,30.3775
+Rumbek Centre,4,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,33.2,7.5975,29.7929
+Rumbek Centre,5,hydroweb:7878,White Nile km 4515,White Nile km 4515,55.0,7.3208,30.6754
+Rumbek Centre,6,hydroweb:7879,White Nile km 4528,White Nile km 4528,55.1,7.2336,30.7071
+Rumbek Centre,7,hydroweb:7877,White Nile km 4500,White Nile km 4500,55.5,7.3975,30.6476
+Rumbek Centre,8,hydroweb:7880,White Nile km 4536,White Nile km 4536,56.2,7.1797,30.7269
+Rumbek East,1,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,0.0,6.8409,29.9623
+Rumbek East,2,hydroweb:104992,Yei km 4546,Yei km 4546,1.2,7.0758,30.3775
+Rumbek East,3,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,29.6,7.1049,29.8067
+Rumbek East,4,hydroweb:7880,White Nile km 4536,White Nile km 4536,41.1,7.1797,30.7269
+Rumbek East,5,hydroweb:7879,White Nile km 4528,White Nile km 4528,41.1,7.2336,30.7071
+Rumbek East,6,hydroweb:7878,White Nile km 4515,White Nile km 4515,43.0,7.3208,30.6754
+Rumbek East,7,hydroweb:7887,White Nile km 4541,White Nile km 4541,43.3,7.1546,30.7529
+Rumbek East,8,dahiti:17749,"White Nile, River","White Nile, River",43.5,7.1544,30.7549
+Rumbek North,1,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,0.0,7.5975,29.7929
+Rumbek North,2,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,20.7,7.1049,29.8067
+Rumbek North,3,hydroweb:104992,Yei km 4546,Yei km 4546,35.6,7.0758,30.3775
+Rumbek North,4,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,45.2,8.2347,29.6499
+Rumbek North,5,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,45.6,6.8409,29.9623
+Rumbek North,6,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,47.3,8.2451,29.5949
+Rumbek North,7,hydroweb:7877,White Nile km 4500,White Nile km 4500,56.8,7.3975,30.6476
+Rumbek North,8,hydroweb:7876,White Nile km 4436,White Nile km 4436,58.0,7.7264,30.5278
+Tambura,1,hydroweb:108192,Jur km 4964,Jur km 4964,0.0,5.9569,27.8223
+Tambura,2,hydroweb:108191,Jur km 4973,Jur km 4973,0.0,5.9019,27.8346
+Tambura,3,dahiti:2686,"Unknown, River","Unknown, River",69.8,6.2262,28.4526
+Tambura,4,hydroweb:111296,Ibba km 4410,Ibba km 4410,69.9,6.2254,28.4538
+Tambura,5,hydroweb:111154,Jur km 4808,Jur km 4808,104.5,6.952,27.9813
+Tambura,6,hydroweb:102830,Jur km 4780,Jur km 4780,119.0,7.0731,28.0402
+Terekeka,1,hydroweb:7967,White Nile km 4845,White Nile km 4845,0.0,5.4648,31.7781
+Terekeka,2,hydroweb:7966,White Nile km 4826,White Nile km 4826,0.0,5.6101,31.8112
+Terekeka,3,dahiti:11761,"White Nile, River","White Nile, River",0.0,5.4646,31.7781
+Terekeka,4,hydroweb:7855,White Nile km 4853,White Nile km 4853,0.0,5.3989,31.7637
+Terekeka,5,hydroweb:7854,White Nile km 4835,White Nile km 4835,0.0,5.5431,31.7972
+Terekeka,6,hydroweb:201329,Nile km 4834,Nile km 4834,0.0,5.5371,31.8026
+Terekeka,7,hydroweb:201328,Nile km 4826,Nile km 4826,0.0,5.6044,31.8117
+Terekeka,8,hydroweb:201327,Juba km 4839,Juba km 4839,0.0,5.4162,31.7847
+Tonj East,1,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,9.2,8.2347,29.6499
+Tonj East,2,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,9.8,8.2451,29.5949
+Tonj East,3,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,26.9,7.5975,29.7929
+Tonj East,4,dahiti:2687,"Unknown, River","Unknown, River",43.5,8.5703,29.3086
+Tonj East,5,hydroweb:111297,Bahr Al Arab Trib 02 km 4355,Bahr Al Arab Trib 02 km 4355,45.0,8.5843,29.3139
+Tonj East,6,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,59.4,8.7148,29.3618
+Tonj East,7,dahiti:2688,"Jur, River","Jur, River",63.7,8.7531,29.3736
+Tonj East,8,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,72.7,7.1049,29.8067
+Tonj North,1,dahiti:2687,"Unknown, River","Unknown, River",0.0,8.5703,29.3086
+Tonj North,2,hydroweb:103843,Bahr Al Arab Trib 02 km 4426,Bahr Al Arab Trib 02 km 4426,0.0,8.2451,29.5949
+Tonj North,3,hydroweb:111297,Bahr Al Arab Trib 02 km 4355,Bahr Al Arab Trib 02 km 4355,0.0,8.5843,29.3139
+Tonj North,4,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,0.0,8.2347,29.6499
+Tonj North,5,hydroweb:103099,Jur km 4421,Jur km 4421,0.5,8.7262,28.768
+Tonj North,6,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,7.6,8.7148,29.3618
+Tonj North,7,hydroweb:103546,Jur km 4450,Jur km 4450,9.7,8.7431,28.6005
+Tonj North,8,hydroweb:203777,Nahr Al Jur km 4456,Nahr Al Jur km 4456,10.1,8.7242,28.5795
+Tonj South,1,hydroweb:111296,Ibba km 4410,Ibba km 4410,30.2,6.2254,28.4538
+Tonj South,2,dahiti:2686,"Unknown, River","Unknown, River",30.2,6.2262,28.4526
+Tonj South,3,hydroweb:102830,Jur km 4780,Jur km 4780,50.0,7.0731,28.0402
+Tonj South,4,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,52.2,7.8796,28.0041
+Tonj South,5,hydroweb:111154,Jur km 4808,Jur km 4808,56.7,6.952,27.9813
+Tonj South,6,hydroweb:111155,Busseri km 4772,Busseri km 4772,65.3,7.4267,27.8085
+Tonj South,7,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,71.6,7.5975,29.7929
+Tonj South,8,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,84.1,7.1049,29.8067
+Torit,1,hydroweb:7853,White Nile km 4934,White Nile km 4934,53.2,4.7694,31.599
+Torit,2,dahiti:967,"White Nile, River","White Nile, River",53.6,4.7817,31.6017
+Torit,3,hydroweb:105857,Achwa km 5095,Achwa km 5095,56.4,3.7151,32.0614
+Torit,4,hydroweb:101187,Bahr Al Jabal km 4916,Bahr Al Jabal km 4916,57.7,4.8992,31.6523
+Torit,5,hydroweb:7856,White Nile km 4994,White Nile km 4994,59.0,4.3036,31.5203
+Torit,6,hydroweb:203765,Nile km 5018,Nile km 5018,60.8,4.1026,31.5909
+Torit,7,hydroweb:7968,White Nile km 4909,White Nile km 4909,62.0,4.9603,31.6646
+Torit,8,hydroweb:112211,Bahr Al Jabal km 5093,Bahr Al Jabal km 5093,67.7,3.6244,32.0159
+Twic,1,hydroweb:7824,Lol km 4471,Lol km 4471,0.0,8.9862,28.5451
+Twic,2,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,0.0,9.1201,28.5157
+Twic,3,dahiti:23341,"Lol, River","Lol, River",0.0,8.9862,28.545
+Twic,4,hydroweb:103100,Bhr Lgzl Trib 04 km 4404,Bhr Lgzl Trib 04 km 4404,8.3,9.1788,28.87
+Twic,5,hydroweb:203777,Nahr Al Jur km 4456,Nahr Al Jur km 4456,9.1,8.7242,28.5795
+Twic,6,hydroweb:103546,Jur km 4450,Jur km 4450,9.3,8.7431,28.6005
+Twic,7,hydroweb:103101,Bhr Lgzl Trib 04 km 4385,Bhr Lgzl Trib 04 km 4385,9.4,9.2613,28.8886
+Twic,8,hydroweb:7825,Bhar Al Arab km 4390,Bhar Al Arab km 4390,10.1,9.3144,28.8988
+Twic East,1,hydroweb:7880,White Nile km 4536,White Nile km 4536,0.0,7.1797,30.7269
+Twic East,2,hydroweb:7879,White Nile km 4528,White Nile km 4528,0.0,7.2336,30.7071
+Twic East,3,dahiti:17752,"White Nile, River","White Nile, River",0.0,6.8445,31.1528
+Twic East,4,dahiti:17749,"White Nile, River","White Nile, River",0.0,7.1544,30.7549
+Twic East,5,hydroweb:203360,Lnyl L Byd km 4552,Lnyl L Byd km 4552,0.1,7.1247,30.8025
+Twic East,6,hydroweb:7887,White Nile km 4541,White Nile km 4541,0.1,7.1546,30.7529
+Twic East,7,hydroweb:7878,White Nile km 4515,White Nile km 4515,4.8,7.3208,30.6754
+Twic East,8,hydroweb:7883,White Nile km 4568,White Nile km 4568,4.8,7.0398,30.8492
+Ulang,1,dahiti:8313,"Sobat, River","Sobat, River",0.0,8.6337,32.7122
+Ulang,2,dahiti:23358,"Sobat, River","Sobat, River",0.0,8.8487,32.5357
+Ulang,3,dahiti:23359,"Sobat, River","Sobat, River",0.0,8.5927,32.9457
+Ulang,4,hydroweb:201706,Sobat km 4264,Sobat km 4264,0.0,8.6171,32.8242
+Ulang,5,hydroweb:7956,Sobat km 4281,Sobat km 4281,0.0,8.5934,32.9458
+Ulang,6,hydroweb:7952,Sobat km 4187,Sobat km 4187,0.0,8.8488,32.5364
+Ulang,7,hydroweb:113241,Sobat Trib 01 km 4390,Sobat Trib 01 km 4390,0.1,8.2113,33.1905
+Ulang,8,dahiti:3764,"Unknown, River","Unknown, River",3.0,8.1425,33.2165
+Uror,1,hydroweb:106719,Fulus km 4188,Fulus km 4188,25.3,8.5609,31.9145
+Uror,2,hydroweb:106193,Fulus km 4165,Fulus km 4165,34.3,8.6543,32.0244
+Uror,3,hydroweb:7938,Pibor km 4497,Pibor km 4497,41.0,7.6798,33.0476
+Uror,4,dahiti:23353,"Pipor, River","Pipor, River",44.2,7.8554,33.0077
+Uror,5,hydroweb:7936,Nyanding km 4459,Nyanding km 4459,44.2,7.8553,33.0081
+Uror,6,dahiti:23354,"Pibor, River","Pibor, River",44.3,7.7368,33.0347
+Uror,7,hydroweb:7937,Pibor km 4485,Pibor km 4485,44.3,7.7374,33.0339
+Uror,8,hydroweb:101872,Pibor km 4625,Pibor km 4625,52.2,6.9585,33.0467
+Wau,1,hydroweb:111154,Jur km 4808,Jur km 4808,0.0,6.952,27.9813
+Wau,2,hydroweb:111155,Busseri km 4772,Busseri km 4772,0.0,7.4267,27.8085
+Wau,3,hydroweb:102830,Jur km 4780,Jur km 4780,7.6,7.0731,28.0402
+Wau,4,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,16.1,7.8796,28.0041
+Wau,5,hydroweb:107357,Chel km 5095,Chel km 5095,55.8,8.0158,26.4266
+Wau,6,hydroweb:107358,Chel km 5070,Chel km 5070,62.0,8.1432,26.398
+Wau,7,hydroweb:102143,Chel km 4942,Chel km 4942,67.9,8.5769,26.7678
+Wau,8,dahiti:2686,"Unknown, River","Unknown, River",74.3,6.2262,28.4526
+Wulu,1,dahiti:2686,"Unknown, River","Unknown, River",7.0,6.2262,28.4526
+Wulu,2,hydroweb:111296,Ibba km 4410,Ibba km 4410,7.0,6.2254,28.4538
+Wulu,3,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,44.2,6.8409,29.9623
+Wulu,4,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,53.3,7.1049,29.8067
+Wulu,5,hydroweb:111154,Jur km 4808,Jur km 4808,74.7,6.952,27.9813
+Wulu,6,hydroweb:108192,Jur km 4964,Jur km 4964,80.6,5.9569,27.8223
+Wulu,7,hydroweb:102830,Jur km 4780,Jur km 4780,80.6,7.0731,28.0402
+Wulu,8,hydroweb:108191,Jur km 4973,Jur km 4973,82.4,5.9019,27.8346
+Yambio,1,hydroweb:111296,Ibba km 4410,Ibba km 4410,21.3,6.2254,28.4538
+Yambio,2,dahiti:2686,"Unknown, River","Unknown, River",21.4,6.2262,28.4526
+Yambio,3,hydroweb:108191,Jur km 4973,Jur km 4973,60.3,5.9019,27.8346
+Yambio,4,hydroweb:108192,Jur km 4964,Jur km 4964,65.3,5.9569,27.8223
+Yambio,5,hydroweb:111154,Jur km 4808,Jur km 4808,117.3,6.952,27.9813
+Yambio,6,hydroweb:102830,Jur km 4780,Jur km 4780,125.5,7.0731,28.0402
+Yei,1,hydroweb:203361,Yei km 4848,Yei km 4848,35.3,4.9664,30.4835
+Yei,2,hydroweb:105342,Yei km 4779,Yei km 4779,70.2,5.3282,30.3451
+Yei,3,hydroweb:7856,White Nile km 4994,White Nile km 4994,73.8,4.3036,31.5203
+Yei,4,hydroweb:203765,Nile km 5018,Nile km 5018,75.8,4.1026,31.5909
+Yei,5,hydroweb:7962,Albert Nile km 5156,Albert Nile km 5156,97.1,3.4376,31.6549
+Yei,6,hydroweb:7803,Albert Nile km 5129,Albert Nile km 5129,107.4,3.5496,31.8199
+Yei,7,dahiti:16098,"Unnamed, River","Unnamed, River",107.6,3.5496,31.8223
+Yei,8,hydroweb:7853,White Nile km 4934,White Nile km 4934,110.5,4.7694,31.599
+Yirol East,1,hydroweb:203360,Lnyl L Byd km 4552,Lnyl L Byd km 4552,0.0,7.1247,30.8025
+Yirol East,2,hydroweb:104992,Yei km 4546,Yei km 4546,0.0,7.0758,30.3775
+Yirol East,3,hydroweb:7880,White Nile km 4536,White Nile km 4536,0.0,7.1797,30.7269
+Yirol East,4,dahiti:17749,"White Nile, River","White Nile, River",0.0,7.1544,30.7549
+Yirol East,5,hydroweb:7883,White Nile km 4568,White Nile km 4568,0.0,7.0398,30.8492
+Yirol East,6,hydroweb:7887,White Nile km 4541,White Nile km 4541,0.0,7.1546,30.7529
+Yirol East,7,dahiti:17750,"White Nile, River","White Nile, River",0.0,7.0271,30.8572
+Yirol East,8,dahiti:17752,"White Nile, River","White Nile, River",0.5,6.8445,31.1528
+Yirol West,1,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,33.2,6.8409,29.9623
+Yirol West,2,hydroweb:112358,Nile km 4919,Nile km 4919,33.6,6.1299,31.2539
+Yirol West,3,dahiti:17750,"White Nile, River","White Nile, River",39.3,7.0271,30.8572
+Yirol West,4,hydroweb:7883,White Nile km 4568,White Nile km 4568,40.5,7.0398,30.8492
+Yirol West,5,dahiti:17752,"White Nile, River","White Nile, River",41.9,6.8445,31.1528
+Yirol West,6,hydroweb:104992,Yei km 4546,Yei km 4546,43.7,7.0758,30.3775
+Yirol West,7,hydroweb:203360,Lnyl L Byd km 4552,Lnyl L Byd km 4552,48.6,7.1247,30.8025
+Yirol West,8,hydroweb:112359,Lnyl L Byd km 4670,Lnyl L Byd km 4670,49.7,6.5498,31.4061
