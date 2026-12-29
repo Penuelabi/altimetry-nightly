@@ -112,6 +112,8 @@ def rich_message(doc, out, sender, to, bcc, kind, today=None, pdf=None, label=''
         if chart:
             lake_h = ('<div style="margin:12px 0"><img src="cid:lakechart" alt="Lake Victoria, last 10 observations (m)" '
                       'style="max-width:100%;height:auto"></div>')
+        elif lake_t:                                  # no chart: still show the 10 observations in the HTML body
+            lake_h = f'<pre style="font-family:inherit;font-size:13px;margin:12px 0">{lake_t}</pre>'
     except Exception as e:
         print(f'WARNING: Lake Victoria chart skipped: {type(e).__name__}: {e}')
         chart = None
