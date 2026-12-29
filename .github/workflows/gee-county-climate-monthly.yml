@@ -1,0 +1,35 @@
+name: County monthly climate record 2005 to now (manual, no repo writes)
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: 'First month, YYYY-MM'
+        required: false
+        default: '2005-01'
+      counties:
+        description: 'Comma-separated county names to limit the run to (blank = all)'
+        required: false
+        default: ''
+jobs:
+  climate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+      CLIMATE_OUT_DIR: ${{ github.workspace }}/climate_out
+      CLIMATE_START: ${{ github.event.inputs.start }}
+      CLIMATE_COUNTIES: ${{ github.event.inputs.counties }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install earthengine-api pandas
+      - run: python gee_county_climate_monthly.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: county-climate-monthly
+          path: climate_out/
+# Uploads a run artifact for download only. It never commits to the repository, never emails and never posts.
