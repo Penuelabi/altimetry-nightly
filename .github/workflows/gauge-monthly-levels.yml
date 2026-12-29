@@ -1,6 +1,8 @@
-name: Monthly gauge levels for county-linked stations (manual, no repo writes)
+name: Monthly gauge levels for county-linked stations (manual, writes climate-data-gauges branch only)
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   gauges:
     runs-on: ubuntu-24.04
@@ -18,6 +20,18 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python gauge_monthly_levels.py
+      - name: Publish the CSVs to the climate-data-gauges branch (never main)
+        if: success()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp gauge_out/*.csv "$RUNNER_TEMP/out/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan climate-data-gauges
+          git rm -rf -q . || true
+          mkdir -p data/climate && cp "$RUNNER_TEMP"/out/*.csv data/climate/
+          git add -f data/climate
+          git commit -q -m "gauge CSVs from run ${{ github.run_id }} [skip ci]"
+          git push -f origin climate-data-gauges
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -25,4 +39,4 @@ jobs:
           path: |
             gauge_out/gauge_monthly_levels.csv
             gauge_out/gauge_coverage.csv
-# Reads the merged altimetry file from Drive and uploads two CSVs as a run artifact. It never writes to Drive or the repository.
+# Reads the merged altimetry file from Drive, uploads two CSVs as a run artifact and pushes them to the climate-data-gauges branch only. It never writes to Drive or main.

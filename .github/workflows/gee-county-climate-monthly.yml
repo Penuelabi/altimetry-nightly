@@ -1,4 +1,4 @@
-name: County monthly climate record 2005 to now (manual, no repo writes)
+name: County monthly climate record 2005 to now (manual, writes climate-data-rain branch only)
 on:
   workflow_dispatch:
     inputs:
@@ -10,6 +10,8 @@ on:
         description: 'Comma-separated county names to limit the run to (blank = all)'
         required: false
         default: ''
+permissions:
+  contents: write
 jobs:
   climate:
     runs-on: ubuntu-24.04
@@ -27,9 +29,21 @@ jobs:
           python-version: '3.12'
       - run: pip install earthengine-api pandas
       - run: python gee_county_climate_monthly.py
+      - name: Publish the CSVs to the climate-data-rain branch (never main)
+        if: success()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp climate_out/*.csv "$RUNNER_TEMP/out/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan climate-data-rain
+          git rm -rf -q . || true
+          mkdir -p data/climate && cp "$RUNNER_TEMP"/out/*.csv data/climate/
+          git add -f data/climate
+          git commit -q -m "climate CSVs from run ${{ github.run_id }} [skip ci]"
+          git push -f origin climate-data-rain
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: county-climate-monthly
           path: climate_out/
-# Uploads a run artifact for download only. It never commits to the repository, never emails and never posts.
+# Uploads a run artifact and pushes the CSVs to the climate-data-rain branch only. It never writes to main, never emails and never posts.
