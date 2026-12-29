@@ -1,0 +1,154 @@
+county,state,role,station_uid,station_name,river,km
+Abiemnhom,Unity,upstream,dahiti:18741,"Bhar-al-arab, River","Bhar-al-arab, River",0.0
+Abiemnhom,Unity,downstream,hydroweb:7827,Bhar El Gazal km 4212,Bhar El Gazal km 4212,53.2
+Abiemnhom,Unity,local,hydroweb:7830,Bhar El Gazal km 4278,Bhar El Gazal km 4278,41.2
+Abyei Region,Abyei Region,downstream,hydroweb:7825,Bhar Al Arab km 4390,Bhar Al Arab km 4390,15.0
+Akobo,Jonglei,upstream,dahiti:23353,"Pipor, River","Pipor, River",0.0
+Akobo,Jonglei,downstream,hydroweb:7895,White Nile km 3961,White Nile km 3961,147.2
+Akobo,Jonglei,local,dahiti:8313,"Sobat, River","Sobat, River",23.0
+Aweil Centre,Northern Bahr el Ghazal,downstream,hydroweb:107675,Lol km 4692,Lol km 4692,21.2
+Aweil Centre,Northern Bahr el Ghazal,local,hydroweb:101700,Chel km 4862,Chel km 4862,0.0
+Aweil East,Northern Bahr el Ghazal,downstream,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,58.4
+Aweil North,Northern Bahr el Ghazal,downstream,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,125.8
+Aweil South,Northern Bahr el Ghazal,downstream,dahiti:23341,"Lol, River","Lol, River",65.1
+Aweil South,Northern Bahr el Ghazal,local,hydroweb:7813,Bahr km 4651,Bahr km 4651,0.0
+Aweil West,Northern Bahr el Ghazal,downstream,dahiti:23342,"Wadi Boro, River","Wadi Boro, River",0.0
+Aweil West,Northern Bahr el Ghazal,local,dahiti:23343,"Wadi Boro, River","Wadi Boro, River",0.0
+Awerial,Lakes,downstream,hydroweb:112359,Lnyl L Byd km 4670,Lnyl L Byd km 4670,5.9
+Awerial,Lakes,local,hydroweb:112358,Nile km 4919,Nile km 4919,0.0
+Ayod,Jonglei,downstream,hydroweb:201767,White Nile km 4002,White Nile km 4002,61.8
+Ayod,Jonglei,local,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,30.0
+Baliet,Upper Nile,upstream,dahiti:18743,"Sobat, River","Sobat, River",0.0
+Baliet,Upper Nile,downstream,hydroweb:7961,White Nile km 3783,White Nile km 3783,79.2
+Baliet,Upper Nile,local,hydroweb:7969,White Nile km 3905,White Nile km 3905,0.2
+Bor South,Jonglei,downstream,hydroweb:201767,White Nile km 4002,White Nile km 4002,259.2
+Bor South,Jonglei,local,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,247.4
+Budi,Eastern Equatoria,downstream,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,198.5
+Canal/Pigi,Jonglei,upstream,dahiti:12178,"White Nile, River","White Nile, River",0.0
+Canal/Pigi,Jonglei,downstream,hydroweb:7895,White Nile km 3961,White Nile km 3961,28.8
+Canal/Pigi,Jonglei,local,hydroweb:201767,White Nile km 4002,White Nile km 4002,0.0
+Cueibet,Lakes,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,175.9
+Cueibet,Lakes,local,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,25.6
+Duk,Jonglei,downstream,hydroweb:201767,White Nile km 4002,White Nile km 4002,145.2
+Duk,Jonglei,local,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,135.3
+Ezo,Western Equatoria,downstream,hydroweb:108192,Jur km 4964,Jur km 4964,0.3
+Fangak,Jonglei,upstream,hydroweb:7881,White Nile km 4152,White Nile km 4152,0.0
+Fangak,Jonglei,downstream,dahiti:17743,"White Nile, River","White Nile, River",8.7
+Fangak,Jonglei,local,dahiti:12138,"White Nile, River","White Nile, River",0.0
+Fashoda,Upper Nile,downstream,hydroweb:7961,White Nile km 3783,White Nile km 3783,59.4
+Gogrial East,Warrap,downstream,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,30.2
+Gogrial East,Warrap,local,hydroweb:111297,Bahr Al Arab Trib 02 km 4355,Bahr Al Arab Trib 02 km 4355,38.9
+Gogrial West,Warrap,upstream,hydroweb:203695,Lol km 4620,Lol km 4620,2.5
+Gogrial West,Warrap,downstream,hydroweb:109367,Bhr Lgzl Trib 02 km 4306,Bhr Lgzl Trib 02 km 4306,101.3
+Gogrial West,Warrap,local,dahiti:23341,"Lol, River","Lol, River",16.5
+Guit,Unity,upstream,hydroweb:7877,White Nile km 4500,White Nile km 4500,172.4
+Guit,Unity,downstream,dahiti:19752,"White-nile, River","White-nile, River",44.6
+Guit,Unity,local,hydroweb:204525,Lnyl L Byd km 4196,Lnyl L Byd km 4196,0.0
+Ibba,Western Equatoria,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,370.4
+Ibba,Western Equatoria,local,hydroweb:111296,Ibba km 4410,Ibba km 4410,70.0
+Ikotos,Eastern Equatoria,downstream,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,250.8
+Juba,Central Equatoria,upstream,hydroweb:203765,Nile km 5018,Nile km 5018,0.0
+Juba,Central Equatoria,downstream,hydroweb:7889,White Nile km 4681,White Nile km 4681,128.1
+Juba,Central Equatoria,local,dahiti:15556,"White Nile, River","White Nile, River",0.0
+Jur River,Western Bahr el Ghazal,downstream,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,0.0
+Jur River,Western Bahr el Ghazal,local,hydroweb:102830,Jur km 4780,Jur km 4780,0.0
+Kajo-keji,Central Equatoria,downstream,hydroweb:7853,White Nile km 4934,White Nile km 4934,70.9
+Kapoeta East,Eastern Equatoria,downstream,hydroweb:101872,Pibor km 4625,Pibor km 4625,150.9
+Kapoeta North,Eastern Equatoria,downstream,hydroweb:101872,Pibor km 4625,Pibor km 4625,127.0
+Koch,Unity,upstream,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,0.5
+Koch,Unity,downstream,dahiti:23338,"Bhar el Ghazai, River","Bhar el Ghazai, River",42.7
+Koch,Unity,local,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,24.9
+Lafon,Eastern Equatoria,downstream,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,92.9
+Lainya,Central Equatoria,downstream,hydroweb:7876,White Nile km 4436,White Nile km 4436,338.2
+Lainya,Central Equatoria,local,hydroweb:203361,Yei km 4848,Yei km 4848,33.0
+Leer,Unity,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,100.7
+Leer,Unity,local,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,45.5
+Longochuk,Upper Nile,downstream,hydroweb:107566,R Adar km 3880,R Adar km 3880,73.4
+Luakpiny/Nasir,Upper Nile,downstream,hydroweb:107566,R Adar km 3880,R Adar km 3880,107.0
+Maban,Upper Nile,downstream,hydroweb:107566,R Adar km 3880,R Adar km 3880,54.8
+Magwi,Eastern Equatoria,downstream,hydroweb:203765,Nile km 5018,Nile km 5018,18.6
+Maiwut,Upper Nile,downstream,hydroweb:107566,R Adar km 3880,R Adar km 3880,178.1
+Malakal,Upper Nile,upstream,dahiti:11815,"Sobat, River","Sobat, River",18.0
+Malakal,Upper Nile,downstream,hydroweb:7961,White Nile km 3783,White Nile km 3783,120.8
+Malakal,Upper Nile,local,dahiti:10179,"White Nile, River","White Nile, River",0.0
+Manyo,Upper Nile,upstream,dahiti:16323,"White Nile, River","White Nile, River",0.0
+Manyo,Upper Nile,local,hydroweb:201336,White Nile km 3623,White Nile km 3623,0.0
+Maridi,Western Equatoria,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,372.0
+Maridi,Western Equatoria,local,hydroweb:111296,Ibba km 4410,Ibba km 4410,114.3
+Mayendit,Unity,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,82.7
+Mayendit,Unity,local,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,2.3
+Mayom,Unity,upstream,hydroweb:203695,Lol km 4620,Lol km 4620,94.4
+Mayom,Unity,downstream,hydroweb:109367,Bhr Lgzl Trib 02 km 4306,Bhr Lgzl Trib 02 km 4306,0.0
+Mayom,Unity,local,dahiti:23341,"Lol, River","Lol, River",17.1
+Melut,Upper Nile,downstream,hydroweb:7896,White Nile km 3769,White Nile km 3769,0.4
+Melut,Upper Nile,local,hydroweb:106194,R Adar km 3864,R Adar km 3864,0.0
+Morobo,Central Equatoria,downstream,hydroweb:7853,White Nile km 4934,White Nile km 4934,114.4
+Mundri East,Western Equatoria,downstream,hydroweb:112359,Lnyl L Byd km 4670,Lnyl L Byd km 4670,115.9
+Mundri East,Western Equatoria,local,hydroweb:112358,Nile km 4919,Nile km 4919,66.7
+Mundri West,Western Equatoria,downstream,hydroweb:7876,White Nile km 4436,White Nile km 4436,226.6
+Mundri West,Western Equatoria,local,hydroweb:105342,Yei km 4779,Yei km 4779,0.0
+Mvolo,Western Equatoria,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,303.9
+Mvolo,Western Equatoria,local,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,52.8
+Nagero,Western Equatoria,downstream,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,120.3
+Nagero,Western Equatoria,local,hydroweb:111155,Busseri km 4772,Busseri km 4772,70.8
+Nyirol,Jonglei,downstream,hydroweb:7895,White Nile km 3961,White Nile km 3961,83.2
+Nyirol,Jonglei,local,hydroweb:106193,Fulus km 4165,Fulus km 4165,0.0
+Nzara,Western Equatoria,downstream,hydroweb:108191,Jur km 4973,Jur km 4973,23.4
+Panyijiar,Unity,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,146.1
+Panyijiar,Unity,local,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,22.2
+Panyikang,Upper Nile,upstream,hydroweb:113241,Sobat Trib 01 km 4390,Sobat Trib 01 km 4390,148.2
+Panyikang,Upper Nile,downstream,hydroweb:7895,White Nile km 3961,White Nile km 3961,8.8
+Panyikang,Upper Nile,local,dahiti:11815,"Sobat, River","Sobat, River",0.0
+Pariang,Unity,upstream,hydroweb:111300,Bahr Al Arab km 4263,Bahr Al Arab km 4263,17.2
+Pariang,Unity,downstream,dahiti:19752,"White-nile, River","White-nile, River",2.4
+Pariang,Unity,local,dahiti:23336,"Bhar-el-gazal, River","Bhar-el-gazal, River",0.0
+Pibor,Jonglei,upstream,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,0.0
+Pibor,Jonglei,downstream,dahiti:23353,"Pipor, River","Pipor, River",53.4
+Pibor,Jonglei,local,hydroweb:101872,Pibor km 4625,Pibor km 4625,0.0
+Pochalla,Jonglei,upstream,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,48.7
+Pochalla,Jonglei,downstream,hydroweb:102319,Baro Trib 01 km 4483,Baro Trib 01 km 4483,14.8
+Pochalla,Jonglei,local,hydroweb:101872,Pibor km 4625,Pibor km 4625,22.6
+Raja,Western Bahr el Ghazal,downstream,dahiti:23344,"Wadi Boro, River","Wadi Boro, River",6.9
+Renk,Upper Nile,upstream,hydroweb:201707,White Nile km 3750,White Nile km 3750,0.0
+Renk,Upper Nile,local,hydroweb:201337,White Nile km 3670,White Nile km 3670,0.0
+Rubkona,Unity,upstream,hydroweb:104262,Bahr Al Arab km 4333,Bahr Al Arab km 4333,14.1
+Rubkona,Unity,downstream,hydroweb:7827,Bhar El Gazal km 4212,Bhar El Gazal km 4212,0.0
+Rubkona,Unity,local,hydroweb:111300,Bahr Al Arab km 4263,Bahr Al Arab km 4263,0.0
+Rumbek Centre,Lakes,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,196.8
+Rumbek Centre,Lakes,local,hydroweb:110221,Gulnam km 4631,Gulnam km 4631,0.0
+Rumbek East,Lakes,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,230.8
+Rumbek East,Lakes,local,hydroweb:104259,Gulnam km 4669,Gulnam km 4669,0.0
+Rumbek North,Lakes,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,138.8
+Rumbek North,Lakes,local,hydroweb:104260,Gulnam km 4574,Gulnam km 4574,0.0
+Tambura,Western Equatoria,downstream,hydroweb:108191,Jur km 4973,Jur km 4973,0.0
+Terekeka,Central Equatoria,downstream,hydroweb:112359,Lnyl L Byd km 4670,Lnyl L Byd km 4670,72.9
+Terekeka,Central Equatoria,local,hydroweb:112358,Nile km 4919,Nile km 4919,25.6
+Tonj East,Warrap,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,99.4
+Tonj East,Warrap,local,hydroweb:104261,Bahr Al Arab Trib 02 km 4435,Bahr Al Arab Trib 02 km 4435,9.2
+Tonj North,Warrap,downstream,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,7.6
+Tonj North,Warrap,local,dahiti:2687,"Unknown, River","Unknown, River",0.0
+Tonj South,Warrap,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,163.4
+Tonj South,Warrap,local,dahiti:2686,"Unknown, River","Unknown, River",30.2
+Torit,Eastern Equatoria,downstream,hydroweb:7909,Lotilla km 4712,Lotilla km 4712,197.4
+Twic,Warrap,downstream,hydroweb:109367,Bhr Lgzl Trib 02 km 4306,Bhr Lgzl Trib 02 km 4306,59.1
+Twic,Warrap,local,hydroweb:103547,Lol Trib01 km 4417,Lol Trib01 km 4417,0.0
+Twic East,Jonglei,downstream,hydroweb:201767,White Nile km 4002,White Nile km 4002,210.6
+Twic East,Jonglei,local,hydroweb:105860,Bahr El Zeraf km 4110,Bahr El Zeraf km 4110,190.5
+Ulang,Upper Nile,upstream,hydroweb:113241,Sobat Trib 01 km 4390,Sobat Trib 01 km 4390,0.1
+Ulang,Upper Nile,downstream,hydroweb:7969,White Nile km 3905,White Nile km 3905,93.8
+Ulang,Upper Nile,local,dahiti:23358,"Sobat, River","Sobat, River",0.0
+Uror,Jonglei,downstream,hydroweb:7895,White Nile km 3961,White Nile km 3961,137.9
+Uror,Jonglei,local,hydroweb:106719,Fulus km 4188,Fulus km 4188,25.3
+Wau,Western Bahr el Ghazal,upstream,hydroweb:111154,Jur km 4808,Jur km 4808,0.0
+Wau,Western Bahr el Ghazal,downstream,hydroweb:111298,Bhr Lgzl Trib 03 km 4333,Bhr Lgzl Trib 03 km 4333,185.1
+Wau,Western Bahr el Ghazal,local,hydroweb:203696,Nahr Al Jur km 4656,Nahr Al Jur km 4656,16.1
+Wulu,Lakes,downstream,hydroweb:111299,Bhr Lgzl Trib 01 km 4273,Bhr Lgzl Trib 01 km 4273,257.4
+Wulu,Lakes,local,dahiti:2686,"Unknown, River","Unknown, River",7.0
+Yambio,Western Equatoria,downstream,hydroweb:108191,Jur km 4973,Jur km 4973,60.3
+Yei,Central Equatoria,downstream,hydroweb:7876,White Nile km 4436,White Nile km 4436,335.8
+Yei,Central Equatoria,local,hydroweb:203361,Yei km 4848,Yei km 4848,35.3
+Yirol East,Lakes,upstream,hydroweb:7890,White Nile km 4716,White Nile km 4716,21.3
+Yirol East,Lakes,downstream,hydroweb:7876,White Nile km 4436,White Nile km 4436,59.0
+Yirol East,Lakes,local,dahiti:17749,"White Nile, River","White Nile, River",0.0
+Yirol West,Lakes,downstream,hydroweb:7876,White Nile km 4436,White Nile km 4436,116.6
+Yirol West,Lakes,local,hydroweb:104992,Yei km 4546,Yei km 4546,43.7
