@@ -1,0 +1,28 @@
+name: Monthly gauge levels for county-linked stations (manual, no repo writes)
+on:
+  workflow_dispatch:
+jobs:
+  gauges:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+      DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+      ALTIMETRY_OUT_DIR: ${{ github.workspace }}/data
+      GAUGE_OUT_DIR: ${{ github.workspace }}/gauge_out
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python gauge_monthly_levels.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gauge-monthly-levels
+          path: |
+            gauge_out/gauge_monthly_levels.csv
+            gauge_out/gauge_coverage.csv
+# Reads the merged altimetry file from Drive and uploads two CSVs as a run artifact. It never writes to Drive or the repository.
