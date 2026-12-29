@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 14:54 UTC",
+ "generated": "2026-12-29 13:57 UTC",
  "n": 79,
  "counties": [
   {
@@ -1437,7 +1437,7 @@
      "km": 0.0,
      "seasonal_pctile": 0.0,
      "flood_status": "Below 2-yr level",
-     "last_date": "2026-11-03"
+     "last_date": "2026-11-26"
     }
    ],
    "now": [],
@@ -1447,8 +1447,8 @@
    "vci": 21,
    "vci_crop": null,
    "flood_freq": 0.042,
-   "flood_type": "",
-   "flood_type_note": "gauge or rain missing or stale"
+   "flood_type": "N",
+   "flood_type_note": "gauge at 0th percentile of its season, 30-day rain 57% of normal"
   },
   {
    "county": "Luakpiny/Nasir",
@@ -1709,7 +1709,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 145 d ago)",
+     "flood_status": "Stale (last pass 146 d ago)",
      "last_date": "2026-08-04"
     }
    ],
@@ -2785,7 +2785,7 @@
      "confidence": "high",
      "km": 25.6,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 342 d ago)",
+     "flood_status": "Stale (last pass 343 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -3507,9 +3507,9 @@
      "relation": "local",
      "confidence": "high",
      "km": 0.0,
-     "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 61 d ago)",
-     "last_date": "2026-10-27"
+     "seasonal_pctile": 6.25,
+     "flood_status": "Below 2-yr level",
+     "last_date": "2026-11-23"
     }
    ],
    "now": [],
@@ -3665,7 +3665,7 @@
      "confidence": "high",
      "km": 0.0,
      "seasonal_pctile": 71.4286,
-     "flood_status": "Stale (last pass 342 d ago)",
+     "flood_status": "Stale (last pass 343 d ago)",
      "last_date": "2026-01-19"
     }
    ],
@@ -4617,7 +4617,7 @@
      "confidence": "high",
      "km": 6.9,
      "seasonal_pctile": 0.0,
-     "flood_status": "Stale (last pass 86 d ago)",
+     "flood_status": "Stale (last pass 87 d ago)",
      "last_date": "2026-10-02"
     }
    ],
