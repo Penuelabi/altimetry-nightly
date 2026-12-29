@@ -1,0 +1,38 @@
+name: County monthly ERA5-Land runoff 2005 to now (manual, one light job, writes climate-data-runoff branch only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  climate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      GEE_SERVICE_ACCOUNT_KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+      RUNOFF_OUT_DIR: ${{ github.workspace }}/runoff_out
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install earthengine-api pandas
+      - run: python gee_county_runoff_monthly.py
+      - name: Publish the CSVs to the climate-data-runoff branch (never main)
+        if: success()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp runoff_out/*.csv "$RUNNER_TEMP/out/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan climate-data-runoff
+          git rm -rf -q . || true
+          mkdir -p data/climate && cp "$RUNNER_TEMP"/out/*.csv data/climate/
+          git add -f data/climate
+          git commit -q -m "climate CSVs from run ${{ github.run_id }} [skip ci]"
+          git push -f origin climate-data-runoff
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: county-runoff-monthly
+          path: runoff_out/
+# Uploads a run artifact and pushes the CSVs to the climate-data-runoff branch only. It never writes to main, never emails and never posts.
