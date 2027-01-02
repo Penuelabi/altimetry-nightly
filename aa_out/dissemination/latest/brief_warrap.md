@@ -1,6 +1,6 @@
 # Warrap - anticipatory action situation brief
 
-Prepared 2027-01-02 02:19 UTC for the Warrap state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-01 12 UTC.
+Prepared 2027-01-02 16:37 UTC for the Warrap state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-02 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -16,7 +16,7 @@ Prepared 2027-01-02 02:19 UTC for the Warrap state TWG-AA. Rain and soil data to
 | Gogrial West | Warrap | **ORANGE** | drought / dry spell | 0 | 0% | 34,800 |
 | Tonj East | Warrap | **ORANGE** | drought / dry spell | 0 | 0% | 105 |
 | Tonj North | Warrap | **ORANGE** | drought / dry spell | 0 | 0% | 7,001 |
-| Tonj South | Warrap | **ORANGE** | drought / dry spell | 2 | 0% | 3,140 |
+| Tonj South | Warrap | **ORANGE** | drought / dry spell | 1 | 0% | 3,140 |
 | Twic | Warrap | **ORANGE** | drought / dry spell | 0 | 0% | 11,366 |
 
 ## Decisions for the group

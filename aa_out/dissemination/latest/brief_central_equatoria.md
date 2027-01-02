@@ -1,6 +1,6 @@
 # Central Equatoria - anticipatory action situation brief
 
-Prepared 2027-01-02 02:19 UTC for the Central Equatoria state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-01 12 UTC.
+Prepared 2027-01-02 16:37 UTC for the Central Equatoria state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-02 00 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -12,11 +12,11 @@ Prepared 2027-01-02 02:19 UTC for the Central Equatoria state TWG-AA. Rain and s
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
 |---|---|---|---|---|---|---|
-| Juba | Central Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 2,953 |
-| Kajo-keji | Central Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 190 |
-| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 7 | 0% | 72 |
-| Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 44 |
-| Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 4,725 |
+| Juba | Central Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 2,953 |
+| Kajo-keji | Central Equatoria | **ORANGE** | drought / dry spell | 7 | 0% | 190 |
+| Lainya | Central Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 72 |
+| Morobo | Central Equatoria | **ORANGE** | drought / dry spell | 7 | 0% | 44 |
+| Terekeka | Central Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 4,725 |
 | Yei | Central Equatoria | **ORANGE** | drought / dry spell | 7 | 0% | 154 |
 
 ## Decisions for the group
