@@ -1,6 +1,6 @@
 # Upper Nile - anticipatory action situation brief
 
-Prepared 2027-01-01 17:50 UTC for the Upper Nile state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-01 00 UTC.
+Prepared 2027-01-02 02:19 UTC for the Upper Nile state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-01 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -17,7 +17,7 @@ Prepared 2027-01-01 17:50 UTC for the Upper Nile state TWG-AA. Rain and soil dat
 | Longochuk | Upper Nile | **ORANGE** | drought / dry spell | 1 | 0% | 257 |
 | Luakpiny/Nasir | Upper Nile | **ORANGE** | drought / dry spell | 1 | 0% | 15,180 |
 | Maban | Upper Nile | **ORANGE** | drought / dry spell | 0 | 0% | 25 |
-| Maiwut | Upper Nile | **ORANGE** | drought / dry spell | 2 | 0% | 331 |
+| Maiwut | Upper Nile | **ORANGE** | drought / dry spell | 1 | 0% | 331 |
 | Malakal | Upper Nile | **ORANGE** | drought / dry spell | 0 | 0% | 6,999 |
 | Manyo | Upper Nile | **ORANGE** | drought / dry spell | 0 | 0% | 2,021 |
 | Melut | Upper Nile | **ORANGE** | drought / dry spell | 0 | 0% | 5,600 |

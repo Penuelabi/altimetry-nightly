@@ -1,6 +1,6 @@
 # Eastern Equatoria - anticipatory action situation brief
 
-Prepared 2027-01-01 17:50 UTC for the Eastern Equatoria state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-01 00 UTC.
+Prepared 2027-01-02 02:19 UTC for the Eastern Equatoria state TWG-AA. Rain and soil data to 2026-12-29; ECMWF run 2027-01-01 12 UTC.
 
 > Decision support from the hydro-climate platform (satellite rain, soil, river levels and the ECMWF ensemble). Official warnings are issued by SSMS; plans are activated by the TWG-AA.
 
@@ -12,12 +12,12 @@ Prepared 2027-01-01 17:50 UTC for the Eastern Equatoria state TWG-AA. Rain and s
 ## Counties with an alert
 | County | State | Level | Hazard | Week-1 rain (mm) | Heavy-rain chance | People on flood-prone ground |
 |---|---|---|---|---|---|---|
-| Lafon | Eastern Equatoria | **RED** | drought / dry spell | 5 | 0% | 1,795 |
-| Budi | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 4 |
-| Ikotos | Eastern Equatoria | **ORANGE** | drought / dry spell | 6 | 0% | 42 |
-| Kapoeta East | Eastern Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 631 |
+| Lafon | Eastern Equatoria | **RED** | drought / dry spell | 3 | 0% | 1,795 |
+| Budi | Eastern Equatoria | **ORANGE** | drought / dry spell | 4 | 0% | 4 |
+| Ikotos | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 42 |
+| Kapoeta East | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 631 |
 | Kapoeta North | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 403 |
-| Kapoeta South | Eastern Equatoria | **ORANGE** | drought / dry spell | 3 | 0% | 3 |
+| Kapoeta South | Eastern Equatoria | **ORANGE** | drought / dry spell | 2 | 0% | 3 |
 | Magwi | Eastern Equatoria | **ORANGE** | drought / dry spell | 5 | 0% | 843 |
 | Torit | Eastern Equatoria | **YELLOW** | drought / dry spell | 5 | 0% | 14 |
 
